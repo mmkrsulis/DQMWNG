@@ -31,11 +31,15 @@
       },
       {
         "file": "data/residu-live.json",
-        "count": 309
+        "count": 308
+      },
+      {
+        "file": "data/dqm-live.json",
+        "count": 1769
       }
     ],
-    "fetched_at_utc": "2026-11-23T09:34:57.652Z",
-    "fetched_at_wib": "2026-11-23T16:34:57+07:00",
+    "fetched_at_utc": "2026-11-30T02:51:33.389Z",
+    "fetched_at_wib": "2026-11-30T09:51:33+07:00",
     "total_semua_satpen": 2069,
     "total_binaan_disdik": 1804,
     "total_binaan_paud_sd_smp": 1769

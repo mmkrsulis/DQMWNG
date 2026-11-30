@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-11-23T09:31:19.107Z",
-  "synced_at_wib": "2026-11-23T16:31:19+07:00",
+  "synced_at": "2026-11-30T02:50:42.904Z",
+  "synced_at_wib": "2026-11-30T09:50:42+07:00",
   "provinsi": "Prov. Jawa Tengah",
   "kabupaten": "Kab. Wonogiri",
   "cakupan_jenjang": [
@@ -336,7 +336,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Manyaran",
+      "kecamatan": "Kec. Manyaran",
       "desa_kelurahan": "Kepuhsari",
       "kode_kecamatan": "031212",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -354,7 +354,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Jatipurno",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -552,7 +552,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Pondok",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -786,7 +786,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Mangunharjo",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -930,7 +930,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Gemawang",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -1074,7 +1074,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Jatirejo",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -1182,7 +1182,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Giriwarno",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -1272,7 +1272,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giritirto",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -1326,7 +1326,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Batuwarno",
+      "kecamatan": "Kec. Batuwarno",
       "desa_kelurahan": "Sumberagung",
       "kode_kecamatan": "031205",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -1686,7 +1686,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Pulutankulon",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -1974,7 +1974,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Made",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2010,7 +2010,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Slogohimo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2136,7 +2136,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Sumberejo",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2226,7 +2226,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Jatisari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2370,7 +2370,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Sukoharjo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2442,7 +2442,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Slogoretno",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2496,7 +2496,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Karangtengah",
+      "kecamatan": "Kec. Karangtengah",
       "desa_kelurahan": "Purwoharjo",
       "kode_kecamatan": "031206",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2532,7 +2532,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Wuryorejo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2568,7 +2568,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Ngroto",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2712,7 +2712,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Manyaran",
+      "kecamatan": "Kec. Manyaran",
       "desa_kelurahan": "Punduhsari",
       "kode_kecamatan": "031212",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2856,7 +2856,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giriwono",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2964,7 +2964,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Baturetno",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -2982,7 +2982,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Giriwoyo",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3144,7 +3144,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Tanjungsari",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3198,7 +3198,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Conto",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3270,7 +3270,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Tirtomoyo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3306,7 +3306,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Tasikhargo",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3342,7 +3342,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Pandan",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3360,7 +3360,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Setrorejo",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3414,7 +3414,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Suci",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3522,7 +3522,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Bubakan",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3720,7 +3720,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Kembang",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3756,7 +3756,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Sembukan",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -3990,7 +3990,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Krandegan",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4080,7 +4080,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjolor",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4188,7 +4188,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Pasekan",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4206,7 +4206,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Kismantoro",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4242,7 +4242,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Gunungsari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4548,7 +4548,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Pondok",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4764,7 +4764,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Kismantoro",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4782,7 +4782,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Sejati",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4836,7 +4836,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Sedayu",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4872,7 +4872,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Sendangrejo",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -4944,7 +4944,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Puhpelem",
+      "kecamatan": "Kec. Puhpelem",
       "desa_kelurahan": "Tengger",
       "kode_kecamatan": "031225",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -5250,7 +5250,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Paranggupito",
+      "kecamatan": "Kec. Paranggupito",
       "desa_kelurahan": "Ketos",
       "kode_kecamatan": "031202",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -5574,7 +5574,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Watangsono",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -5664,7 +5664,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Biting",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -5772,7 +5772,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Made",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -5844,7 +5844,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Slogohimo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6096,7 +6096,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Setrorejo",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6132,7 +6132,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kayuloko",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6204,7 +6204,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Wonoharjo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6222,7 +6222,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Panekan",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6258,7 +6258,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Pucanganom",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6474,7 +6474,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Domas",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6744,7 +6744,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Pokohkidul",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6780,7 +6780,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Sindukarta",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6816,7 +6816,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Pondok",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6834,7 +6834,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Nguntoronadi",
+      "kecamatan": "Kec. Nguntoronadi",
       "desa_kelurahan": "Kulurejo",
       "kode_kecamatan": "031208",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6852,7 +6852,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Mlokomaniswetan",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6906,7 +6906,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Jatisari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -6996,7 +6996,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Puhpelem",
+      "kecamatan": "Kec. Puhpelem",
       "desa_kelurahan": "Puhpelem",
       "kode_kecamatan": "031225",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7068,7 +7068,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Balepanjang",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7104,7 +7104,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Temon",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7194,7 +7194,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Karangtengah",
+      "kecamatan": "Kec. Karangtengah",
       "desa_kelurahan": "Ngambarsari",
       "kode_kecamatan": "031206",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7248,7 +7248,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Puhpelem",
+      "kecamatan": "Kec. Puhpelem",
       "desa_kelurahan": "Nguneng",
       "kode_kecamatan": "031225",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7464,7 +7464,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Padarangin",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7554,7 +7554,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Joho",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7716,7 +7716,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Manyaran",
+      "kecamatan": "Kec. Manyaran",
       "desa_kelurahan": "Pagutan",
       "kode_kecamatan": "031212",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -7896,7 +7896,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Pucanganom",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8004,7 +8004,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Selomarto",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8094,7 +8094,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Selomarto",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8202,7 +8202,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Puhpelem",
+      "kecamatan": "Kec. Puhpelem",
       "desa_kelurahan": "Puhpelem",
       "kode_kecamatan": "031225",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8256,7 +8256,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Mlopoharjo",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8346,7 +8346,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Kaliancar",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8364,7 +8364,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Gunungsari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8382,7 +8382,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Hargorejo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8454,7 +8454,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Lemahbang",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8508,7 +8508,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Nguntoronadi",
+      "kecamatan": "Kec. Nguntoronadi",
       "desa_kelurahan": "Bumiharjo",
       "kode_kecamatan": "031208",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8526,7 +8526,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Soco",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8580,7 +8580,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Gondangsari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8886,7 +8886,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Purwantoro",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -8922,7 +8922,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Minggarharjo",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9012,7 +9012,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjokidul",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9030,7 +9030,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Doho",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9066,7 +9066,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Paranggupito",
+      "kecamatan": "Kec. Paranggupito",
       "desa_kelurahan": "Songbledeg",
       "kode_kecamatan": "031202",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9102,7 +9102,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Bayemharjo",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9246,7 +9246,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kayuloko",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9462,7 +9462,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Sokoboyo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9588,7 +9588,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Tempursari",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -9624,7 +9624,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Tempurharjo",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -10290,7 +10290,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Bulukerto",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -10362,7 +10362,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Tasikhargo",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -10632,7 +10632,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Conto",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -10866,7 +10866,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Manyaran",
+      "kecamatan": "Kec. Manyaran",
       "desa_kelurahan": "Bero",
       "kode_kecamatan": "031212",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -10956,7 +10956,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Rejosari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11154,7 +11154,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Talunombo",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11208,7 +11208,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Semen",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11442,7 +11442,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Jatimarto",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11460,7 +11460,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Bulurejo",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11550,7 +11550,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Baturetno",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11748,7 +11748,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SPS",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Girimarto",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11838,7 +11838,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Nguntoronadi",
+      "kecamatan": "Kec. Nguntoronadi",
       "desa_kelurahan": "Bulurejo",
       "kode_kecamatan": "031208",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11874,7 +11874,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Pracimantoro",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11910,7 +11910,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Jatipurwo",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -11964,7 +11964,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Girimarto",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12144,7 +12144,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Mojoreno",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12180,7 +12180,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Kenteng",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12342,7 +12342,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Nguntoronadi",
+      "kecamatan": "Kec. Nguntoronadi",
       "desa_kelurahan": "Kedungrejo",
       "kode_kecamatan": "031208",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12450,7 +12450,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Tambakmerang",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12684,7 +12684,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Giritontro",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12774,7 +12774,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Gunan",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12828,7 +12828,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Jatiroto",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12864,7 +12864,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Sukoharjo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -12900,7 +12900,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Bangsri",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13026,7 +13026,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Ngabeyan",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13044,7 +13044,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Pandeyan",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13098,7 +13098,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Klunggen",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13224,7 +13224,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Giritontro",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13278,7 +13278,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Tubokarto",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13314,7 +13314,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Ngarjosari",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13404,7 +13404,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Pandeyan",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13746,7 +13746,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Tawangrejo",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13872,7 +13872,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Hargosari",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -13980,7 +13980,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Bulukerto",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -14286,7 +14286,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giripurwo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -14304,7 +14304,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Brenggolo",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -14322,7 +14322,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Bulusari",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -14430,7 +14430,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Bulusari",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -14844,7 +14844,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Sidorejo",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -14880,7 +14880,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Wuryantoro",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15024,7 +15024,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Purwantoro",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15096,7 +15096,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Randusari",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15132,7 +15132,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Waleng",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15276,7 +15276,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjokidul",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15294,7 +15294,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Wonoboyo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15312,7 +15312,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Selomarto",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15330,7 +15330,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Dawungan",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15384,7 +15384,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Giriwoyo",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15402,7 +15402,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Gambiranom",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15456,7 +15456,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Mlokomaniswetan",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15492,7 +15492,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Tirtomoyo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15546,7 +15546,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giripurwo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15600,7 +15600,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Puhpelem",
+      "kecamatan": "Kec. Puhpelem",
       "desa_kelurahan": "Puhpelem",
       "kode_kecamatan": "031225",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15654,7 +15654,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Selomarto",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15672,7 +15672,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TPA",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Ngadirojolor",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -15762,7 +15762,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Sejati",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16086,7 +16086,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TPA",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Sendang",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16122,7 +16122,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Baturetno",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16212,7 +16212,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giritirto",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16248,7 +16248,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giritirto",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16284,7 +16284,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Kismantoro",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16338,7 +16338,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Karangtengah",
+      "kecamatan": "Kec. Karangtengah",
       "desa_kelurahan": "Purwoharjo",
       "kode_kecamatan": "031206",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16608,7 +16608,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Wonoboyo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16626,7 +16626,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Watusomo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16680,7 +16680,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Sindukarta",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16716,7 +16716,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Giriwarno",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16770,7 +16770,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TPA",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giriwono",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16806,7 +16806,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giritirto",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16860,7 +16860,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Jatinom",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -16878,7 +16878,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Singodutan",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17202,7 +17202,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Bulusari",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17292,7 +17292,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Tubokarto",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17310,7 +17310,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Gunan",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17364,7 +17364,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Sumber",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17400,7 +17400,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Baturetno",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17562,7 +17562,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Semen",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17598,7 +17598,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Sukoharjo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -17886,7 +17886,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Mangunharjo",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18011,8 +18011,8 @@
       "total": 82.60313945578213,
       "cocok_master": true,
       "binaan_disdik": true,
-      "bentuk_pendidikan": "TK",
-      "kecamatan": "Kismantoro",
+      "bentuk_pendidikan": "KB",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Bugelan",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18066,7 +18066,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Eromoko",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18372,7 +18372,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Sendangmulyo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18552,7 +18552,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Jatirejo",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18570,7 +18570,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Purworejo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18606,7 +18606,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Purworejo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18678,7 +18678,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Ngabeyan",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -18984,7 +18984,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Lebak",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19182,7 +19182,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Bulusulur",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19326,7 +19326,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Pracimantoro",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19416,7 +19416,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Soco",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19560,7 +19560,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Sugihan",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19596,7 +19596,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Giriwoyo",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19740,7 +19740,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Ngadirojokidul",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19866,7 +19866,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Banyakprodo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -19884,7 +19884,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Miri",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20010,7 +20010,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Bulurejo",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20100,7 +20100,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjokidul",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20262,7 +20262,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giripurwo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20280,7 +20280,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Sempukerep",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20514,7 +20514,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Sanan",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20622,7 +20622,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Manyaran",
+      "kecamatan": "Kec. Manyaran",
       "desa_kelurahan": "Pijiharjo",
       "kode_kecamatan": "031212",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20658,7 +20658,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Geneng",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20694,7 +20694,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Wonoharjo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20712,7 +20712,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Jatirejo",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -20874,7 +20874,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Gambiranom",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -21000,7 +21000,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Jatiroto",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -21018,7 +21018,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Karang",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -21180,7 +21180,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Wuryantoro",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -21504,7 +21504,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Balepanjang",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -21540,7 +21540,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Baturetno",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22044,7 +22044,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Sonoharjo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22062,7 +22062,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Genukharjo",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22098,7 +22098,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Mlokomaniswetan",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22134,7 +22134,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Krandegan",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22296,7 +22296,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kebonagung",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22458,7 +22458,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giritirto",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22494,7 +22494,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giripurwo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22620,7 +22620,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Pulutanwetan",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22638,7 +22638,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Sembukan",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22674,7 +22674,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Mlokomaniswetan",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22692,7 +22692,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Eromoko",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22782,7 +22782,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kayuloko",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22836,7 +22836,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Ngroto",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22872,7 +22872,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Waru",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -22908,7 +22908,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Karangtengah",
+      "kecamatan": "Kec. Karangtengah",
       "desa_kelurahan": "Jeblogan",
       "kode_kecamatan": "031206",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23052,7 +23052,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Conto",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23106,7 +23106,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Jatisrono",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23160,7 +23160,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Gemantar",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23196,7 +23196,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjolor",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23268,7 +23268,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Manjung",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23286,7 +23286,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Sendangijo",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23304,7 +23304,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Tubokarto",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23322,7 +23322,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Randusari",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23376,7 +23376,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Widoro",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23466,7 +23466,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Nungkulan",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23628,7 +23628,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Ngarjosari",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23664,7 +23664,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Gebangharjo",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23736,7 +23736,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kayuloko",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -23916,7 +23916,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Sugihan",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24024,7 +24024,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Belikurip",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24132,7 +24132,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Nguntoronadi",
+      "kecamatan": "Kec. Nguntoronadi",
       "desa_kelurahan": "Pondoksari",
       "kode_kecamatan": "031208",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24204,7 +24204,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kebonagung",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24312,7 +24312,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Nguntoronadi",
+      "kecamatan": "Kec. Nguntoronadi",
       "desa_kelurahan": "Ngadipiro",
       "kode_kecamatan": "031208",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24402,7 +24402,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Sokoboyo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24492,7 +24492,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Ngadirojolor",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24600,7 +24600,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Sambirejo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24744,7 +24744,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Slogoretno",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24816,7 +24816,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Tempursari",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24870,7 +24870,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Jatisrono",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -24906,7 +24906,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Geneng",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25176,7 +25176,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjokidul",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25194,7 +25194,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Keloran",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25230,7 +25230,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Genengharjo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25302,7 +25302,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Jatimarto",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25554,7 +25554,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Sembukan",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25626,7 +25626,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Wonoboyo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25734,7 +25734,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Guwotirto",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25752,7 +25752,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Biting",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25806,7 +25806,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kebonagung",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -25860,7 +25860,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Jatisari",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26022,7 +26022,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Batuwarno",
+      "kecamatan": "Kec. Batuwarno",
       "desa_kelurahan": "Batuwarno",
       "kode_kecamatan": "031205",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26202,7 +26202,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Jatirejo",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26454,7 +26454,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Pulutankulon",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26562,7 +26562,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Sendangmulyo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26688,7 +26688,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Kerjolor",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26706,7 +26706,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giritirto",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26742,7 +26742,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Pucanganom",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -26922,7 +26922,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Sumber",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27030,7 +27030,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Sambirejo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27246,7 +27246,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Ngadirejo",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27354,7 +27354,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Gondang",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27390,7 +27390,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Jatisrono",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27462,7 +27462,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Pracimantoro",
+      "kecamatan": "Kec. Pracimantoro",
       "desa_kelurahan": "Sambiroto",
       "kode_kecamatan": "031201",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27480,7 +27480,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Puhpelem",
+      "kecamatan": "Kec. Puhpelem",
       "desa_kelurahan": "Sukorejo",
       "kode_kecamatan": "031225",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27498,7 +27498,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Ngarjosari",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27804,7 +27804,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Ngroto",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -27858,7 +27858,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Paranggupito",
+      "kecamatan": "Kec. Paranggupito",
       "desa_kelurahan": "Gunturharjo",
       "kode_kecamatan": "031202",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28164,7 +28164,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Tawangrejo",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28182,7 +28182,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Sidoharjo",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28200,7 +28200,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Wonogiri",
+      "kecamatan": "Kec. Wonogiri",
       "desa_kelurahan": "Giripurwo",
       "kode_kecamatan": "031214",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28362,7 +28362,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Baturetno",
+      "kecamatan": "Kec. Baturetno",
       "desa_kelurahan": "Balepanjang",
       "kode_kecamatan": "031209",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28524,7 +28524,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SPS",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Wiroko",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28560,7 +28560,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Mojoreno",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28794,7 +28794,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Tirtomoyo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -28830,7 +28830,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Gumiwanglor",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29118,7 +29118,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatipurno",
+      "kecamatan": "Kec. Jatipurno",
       "desa_kelurahan": "Tawangrejo",
       "kode_kecamatan": "031223",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29136,7 +29136,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Selorejo",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29190,7 +29190,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Kebonagung",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29262,7 +29262,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatiroto",
+      "kecamatan": "Kec. Jatiroto",
       "desa_kelurahan": "Brenggolo",
       "kode_kecamatan": "031217",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29352,7 +29352,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Pasekan",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29424,7 +29424,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Miri",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29460,7 +29460,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Manyaran",
+      "kecamatan": "Kec. Manyaran",
       "desa_kelurahan": "Bero",
       "kode_kecamatan": "031212",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29766,7 +29766,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SPS",
-      "kecamatan": "Tirtomoyo",
+      "kecamatan": "Kec. Tirtomoyo",
       "desa_kelurahan": "Banyakprodo",
       "kode_kecamatan": "031207",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29928,7 +29928,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Tempurharjo",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -29982,7 +29982,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Sumberharjo",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30000,7 +30000,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Bulukerto",
+      "kecamatan": "Kec. Bulukerto",
       "desa_kelurahan": "Krandegan",
       "kode_kecamatan": "031220",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30108,7 +30108,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giritontro",
+      "kecamatan": "Kec. Giritontro",
       "desa_kelurahan": "Tlogoharjo",
       "kode_kecamatan": "031203",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30144,7 +30144,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Pule",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30180,7 +30180,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Kaliancar",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30216,7 +30216,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Nungkulan",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30324,7 +30324,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Giriwoyo",
+      "kecamatan": "Kec. Giriwoyo",
       "desa_kelurahan": "Platarejo",
       "kode_kecamatan": "031204",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30378,7 +30378,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Girimarto",
+      "kecamatan": "Kec. Girimarto",
       "desa_kelurahan": "Doho",
       "kode_kecamatan": "031224",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30666,7 +30666,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Wuryantoro",
+      "kecamatan": "Kec. Wuryantoro",
       "desa_kelurahan": "Pulutanwetan",
       "kode_kecamatan": "031211",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30702,7 +30702,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TPA",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Kaliancar",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30756,7 +30756,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "KB",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Sukomangu",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30792,7 +30792,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Jatinom",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30864,7 +30864,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Pondok",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30882,7 +30882,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Sidoharjo",
+      "kecamatan": "Kec. Sidoharjo",
       "desa_kelurahan": "Tremes",
       "kode_kecamatan": "031216",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -30954,7 +30954,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Kepyar",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31080,7 +31080,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "TK",
-      "kecamatan": "Ngadirojo",
+      "kecamatan": "Kec. Ngadirojo",
       "desa_kelurahan": "Ngadirojolor",
       "kode_kecamatan": "031215",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31188,7 +31188,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Purwantoro",
+      "kecamatan": "Kec. Purwantoro",
       "desa_kelurahan": "Biting",
       "kode_kecamatan": "031219",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31296,7 +31296,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Kismantoro",
+      "kecamatan": "Kec. Kismantoro",
       "desa_kelurahan": "Miri",
       "kode_kecamatan": "031218",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31458,7 +31458,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SMP",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Sokoboyo",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31638,7 +31638,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SPS",
-      "kecamatan": "Karangtengah",
+      "kecamatan": "Kec. Karangtengah",
       "desa_kelurahan": "Karangtengah",
       "kode_kecamatan": "031206",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31746,7 +31746,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Selogiri",
+      "kecamatan": "Kec. Selogiri",
       "desa_kelurahan": "Keloran",
       "kode_kecamatan": "031213",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31782,7 +31782,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Eromoko",
+      "kecamatan": "Kec. Eromoko",
       "desa_kelurahan": "Ngadirejo",
       "kode_kecamatan": "031210",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -31800,7 +31800,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Jatisrono",
+      "kecamatan": "Kec. Jatisrono",
       "desa_kelurahan": "Pandeyan",
       "kode_kecamatan": "031222",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
@@ -32016,7 +32016,7 @@
       "cocok_master": true,
       "binaan_disdik": true,
       "bentuk_pendidikan": "SD",
-      "kecamatan": "Slogohimo",
+      "kecamatan": "Kec. Slogohimo",
       "desa_kelurahan": "Karang",
       "kode_kecamatan": "031221",
       "kementerian_pembina": "Kementerian Pendidikan Dasar dan Menengah"
