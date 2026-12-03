@@ -52,9 +52,9 @@ html[data-theme] .ikd-official-hero::before,html[data-theme] .ikd-official-hero:
 html[data-theme] .ikd-official-eyebrow{color:var(--sub)!important;font-size:.78rem;letter-spacing:.12em;margin-bottom:16px}
 .ikd-achievement{display:inline-flex;align-items:center;gap:9px;color:var(--teal);background:var(--mint);border-radius:6px;padding:8px 12px;font-size:1rem;font-weight:700;margin-bottom:24px}.ikd-achievement>span{color:#c78b12}
 html[data-theme] .ikd-official-score-label{color:var(--sub)!important;font-size:1rem;font-weight:500;letter-spacing:0;text-transform:none}
-html[data-theme] .ikd-official-score{display:flex;align-items:baseline;gap:6px;margin:4px 0 18px!important;line-height:1}
-html[data-theme] .ikd-official-score strong{font-size:5.8rem!important;font-weight:750;letter-spacing:-.05em;color:var(--ink)!important}
-html[data-theme] .ikd-official-score>span{font-size:2rem!important;color:var(--sub)!important;align-self:auto!important;transform:none!important}
+html[data-theme] .ikd-official-score{display:flex;align-items:center;gap:6px;margin:4px 0 18px!important;line-height:1}
+html[data-theme] .ikd-official-score strong{font-size:5.8rem;font-weight:750;letter-spacing:-.05em;color:var(--ink)}
+html[data-theme] .ikd-official-score>span{font-size:2rem;color:var(--sub);align-self:center!important}
 html[data-theme] .ikd-official-progress{display:none!important}.ikd-data-caption{font-size:.9rem;color:var(--sub);border-top:1px solid var(--line);padding-top:16px;width:100%}.ikd-data-info{margin-top:10px;font-size:.8rem;color:var(--sub)}.ikd-data-info summary{cursor:pointer;list-style:none;color:var(--blue)}.ikd-data-info>div{position:absolute;left:20px;right:20px;top:calc(100% - 8px);background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:16px;border-radius:8px;box-shadow:0 8px 24px #0002;z-index:20;line-height:1.6}
 @media(max-width:800px){html[data-theme] .ikd-official-hero{padding:22px!important}html[data-theme] .ikd-official-score strong{font-size:4.8rem!important}.ikd-data-info>div{position:static;margin-top:10px}}
 /* Section accents and trophy artwork remain legible in both themes. */
