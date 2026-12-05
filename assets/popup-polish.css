@@ -48,9 +48,17 @@ html[data-theme] .ikd-official-score strong {
   background: linear-gradient(135deg, var(--teal), var(--blue));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  font-size: clamp(2.8rem, 4.8vw, 5rem) !important;
-  font-weight: 750;
-  letter-spacing: -.05em;
+  font-size: clamp(2.4rem, 4vw, 4.5rem) !important;
+  font-weight: 600;
+  letter-spacing: 0;
+  transition: background 0.2s ease, text-shadow 0.2s ease;
+  text-shadow: 0 0 8px rgba(8, 116, 108, 0.1);
+}
+
+/* Hover state - subtle highlight intensification */
+html[data-theme] .ikd-official-score strong:hover {
+  background: linear-gradient(135deg, var(--teal), var(--blue));
+  text-shadow: 0 0 16px rgba(8, 116, 108, 0.15);
 }
 
 /* Ensure gradient takes precedence over county.css color */
