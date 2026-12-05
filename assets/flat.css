@@ -122,7 +122,6 @@ html[data-theme] body .section-symbol:not(#flat) {
 /* -------------------------------------------- 3. Permukaan kartu (netral) */
 html[data-theme] body .slide
   :is(
-    .card,
     .card.soft,
     .report-panel,
     .impact-card,
@@ -132,26 +131,7 @@ html[data-theme] body .slide
     .metric-tile,
     .quality-card,
     .quality-card-ikd,
-    .ikd-indicator-card,
-    .ikd-comp,
-    .ikd-obj-chip,
-    .policy-node,
-    .profile-result,
-    .ranking-school,
-    .nuptk-check,
-    .residu-toolbar,
-    .path-step,
-    .callout,
-    .impact-strip,
-    .interpret-band,
-    .policy-highlight,
-    .clinic-hero,
-    .ikd-score-box,
-    .dimbox,
-    .rank-mini,
-    .official-clinic,
-    .issue-report article,
-    .timeline .card
+    .ikd-indicator-card
   ):not(#flat) {
   background: var(--paper) !important;
   border: 1px solid var(--line) !important;
@@ -162,38 +142,28 @@ html[data-theme] body .slide
   transition: none !important;
 }
 
-/* Hiasan pseudo kartu: garis atas warna, cincin, lingkaran dekoratif */
-html[data-theme] body .slide
-  :is(
-    .card,
-    .split-card,
-    .mini-kpi,
-    .impact-card,
-    .policy-node,
-    .timeline .card,
-    .authority-card,
-    .quality-card,
-    .quality-card-ikd,
-    .ikd-official-hero,
-    .rank-main,
-    .rank-mini
-  ):not(#flat):before,
-html[data-theme] body .slide
-  :is(
-    .card,
-    .split-card,
-    .mini-kpi,
-    .impact-card,
-    .policy-node,
-    .timeline .card,
-    .authority-card,
-    .quality-card,
-    .quality-card-ikd,
-    .ikd-official-hero,
-    .rank-main,
-    .rank-mini
-  ):not(#flat):after {
+/* Kartu redesigned: sudut yang datar dihilangkan, radius 12px, bayangan ringan */
+html[data-theme] body .slide .card:not(#flat),
+html[data-theme] body .slide .report-panel:not(#flat),
+html[data-theme] body .slide .impact-card:not(#flat) {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+
+/* Pseudo-elements: hapus dekorasi dari kartu redesigned saja */
+html[data-theme] body .slide .card:not(#flat):before,
+html[data-theme] body .slide .card:not(#flat):after,
+html[data-theme] body .slide .report-panel:not(#flat):before,
+html[data-theme] body .slide .report-panel:not(#flat):after,
+html[data-theme] body .slide .impact-card:not(#flat):before,
+html[data-theme] body .slide .impact-card:not(#flat):after {
   display: none !important;
+}
+
+/* Kartu lama (tanpa .redesign class) tetap punya pseudo-elements */
+html[data-theme] body .slide .card:not(.card-redesign):not(#flat):before,
+html[data-theme] body .slide .card:not(.card-redesign):not(#flat):after {
+  display: block !important;
 }
 
 /* ------------------------- 4. Blok statistik: panel warna datar tanpa tepi */
@@ -417,7 +387,7 @@ html[data-theme] body .slide
     .clinic-hero,
     .dimbox
   ):not(#flat)
-  :is(h2, h3, b, strong, .bigline, .kpi) {
+  :is(h2, h3, b, strong, .bigline) {
   color: var(--ink) !important;
 }
 
@@ -451,15 +421,19 @@ html[data-theme] body .slide
   color: var(--sub) !important;
 }
 
+/* Teks KPI dikontrol oleh gaya desain editorial, bukan ditetapkan ulang warna */
+html[data-theme] body .slide .kpi,
+html[data-theme] body .slide .kpi-label {
+  color: initial !important;
+  text-shadow: none !important;
+}
+
 /* --------------------------------------------- 9. Warna pop pada angka besar */
 html[data-theme] body .slide
   :is(
-    .kpi,
     .county-kpis strong,
     .cover-evidence strong,
-    .mini-kpi strong,
     .authority-number,
-    .ikd-official-score strong,
     .stepno,
     .impact-symbol,
     .policy-highlight-number,
@@ -472,7 +446,27 @@ html[data-theme] body .slide
 
 /* Pop background pada angka highlight utama */
 html[data-theme] body .slide
-  :is(.cover-evidence strong, .county-kpis strong, .mini-kpi strong, .authority-number):not(#flat) {
+  :is(.cover-evidence strong, .county-kpis strong):not(#flat) {
+  display: inline-block;
+  padding: 0.02em 0.22em;
+  margin: -0.02em -0.22em;
+  background: color-mix(in srgb, var(--section-color) 12%, transparent);
+  border-radius: 2px;
+  line-height: 1.15;
+}
+
+/* KPI dan ikd-official-score: warna dikontrol oleh gaya desain editorial (gradient text) */
+html[data-theme] body .slide .kpi:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent),
+html[data-theme] body .slide .mini-kpi strong:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent),
+html[data-theme] body .slide .ikd-official-score strong:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent) {
+  color: initial !important;
+  text-shadow: none;
+}
+
+/* Gaya latar belakang untuk angka KPI highlight */
+html[data-theme] body .slide .kpi:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent) {
+  text-shadow: none;
+}ounty-kpis strong, .mini-kpi strong, .authority-number):not(#flat) {
   display: inline-block;
   padding: 0.02em 0.22em;
   margin: -0.02em -0.22em;
