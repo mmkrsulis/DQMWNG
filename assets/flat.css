@@ -1,0 +1,848 @@
+/* ==========================================================================
+   FLAT EDITORIAL THEME (rujukan: html-ppt-skill — swiss-grid / minimal-white)
+   Dasar bersih: tanpa gradien, tanpa bayangan, tanpa kartu bergaris tepi warna.
+   Warna pop dipakai pada angka besar, blok statistik, insight, dan badge.
+   Lapisan ini harus dimuat terakhir setelah adaptive-layout.css.
+   ========================================================================== */
+
+/* ---------------------------------------------------------------- 1. Token */
+html[data-theme=light] {
+  --page: #fbfbf9;
+  --paper: #ffffff;
+  --ink: #15181d;
+  --sub: #5f6570;
+  --line: #e3e5e9;
+  --line-strong: #c7cbd2;
+  --mint: #e7f5f0;
+  --sky: #e9f1fb;
+  --peach: #fdf0e2;
+  --lilac: #f0ebf9;
+  --wash: #f4f5f6;
+  --teal: #0f6b63;
+  --blue: #2f5f9e;
+  --gold: #8a6420;
+  --rose: #a34250;
+  --purple: #5f4b86;
+  --chart-track: #e7e9ec;
+  --solid: #15181d;
+  --solid-text: #f7f8f9;
+  --radius: 2px;
+  --shadow: none;
+}
+
+html[data-theme=dark] {
+  --page: #101114;
+  --paper: #181a1e;
+  --ink: #eceef2;
+  --sub: #a6acb8;
+  --line: #2b2f36;
+  --line-strong: #3d424b;
+  --mint: #16302b;
+  --sky: #182436;
+  --peach: #312716;
+  --lilac: #241f33;
+  --wash: #1e2126;
+  --teal: #5fd0bd;
+  --blue: #8ab4ee;
+  --gold: #d8b26a;
+  --rose: #e59aa5;
+  --purple: #b9a6e0;
+  --chart-track: #2b2f36;
+  --solid: #e9ebef;
+  --solid-text: #101114;
+  --radius: 2px;
+  --shadow: none;
+}
+
+html[data-theme] body {
+  background: var(--page) !important;
+  color: var(--ink) !important;
+}
+
+/* ------------------------------------------------------------ 2. Kanvas slide */
+html[data-theme] body .slide:not(#flat) {
+  background: transparent !important;
+  border-top: 3px solid var(--section-color) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .topbar:not(#flat) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .footer:not(#flat) {
+  background: var(--paper) !important;
+  color: var(--sub) !important;
+  border-top: 1px solid var(--line) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .logo:not(#flat) {
+  background: var(--teal) !important;
+  color: var(--paper) !important;
+  box-shadow: none !important;
+  border-radius: 2px !important;
+}
+
+html[data-theme] body :is(.filterbar, #filter-popover.filterbar):not(#flat) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body #chrome-peek:not(#flat) {
+  background: var(--paper) !important;
+  color: var(--teal) !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-theme] body .slide-no:not(#flat) {
+  background: transparent !important;
+  border: 0 !important;
+  color: var(--section-color) !important;
+  font-weight: 800 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .section-symbol:not(#flat) {
+  background: var(--section-soft) !important;
+  padding: 4px 6px !important;
+  border-radius: 2px !important;
+  color: var(--section-color) !important;
+}
+
+/* -------------------------------------------- 3. Permukaan kartu (netral) */
+html[data-theme] body .slide
+  :is(
+    .card,
+    .card.soft,
+    .report-panel,
+    .impact-card,
+    .action-card,
+    .process-step,
+    .split-card,
+    .metric-tile,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-indicator-card,
+    .ikd-comp,
+    .ikd-obj-chip,
+    .policy-node,
+    .profile-result,
+    .ranking-school,
+    .nuptk-check,
+    .residu-toolbar,
+    .path-step,
+    .callout,
+    .impact-strip,
+    .interpret-band,
+    .policy-highlight,
+    .clinic-hero,
+    .ikd-score-box,
+    .dimbox,
+    .rank-mini,
+    .official-clinic,
+    .issue-report article,
+    .timeline .card
+  ):not(#flat) {
+  background: var(--paper) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  color: var(--ink) !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* Hiasan pseudo kartu: garis atas warna, cincin, lingkaran dekoratif */
+html[data-theme] body .slide
+  :is(
+    .card,
+    .split-card,
+    .mini-kpi,
+    .impact-card,
+    .policy-node,
+    .timeline .card,
+    .authority-card,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-official-hero,
+    .rank-main,
+    .rank-mini
+  ):not(#flat):before,
+html[data-theme] body .slide
+  :is(
+    .card,
+    .split-card,
+    .mini-kpi,
+    .impact-card,
+    .policy-node,
+    .timeline .card,
+    .authority-card,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-official-hero,
+    .rank-main,
+    .rank-mini
+  ):not(#flat):after {
+  display: none !important;
+}
+
+/* ------------------------- 4. Blok statistik: panel warna datar tanpa tepi */
+html[data-theme] body .slide
+  :is(
+    .cover-evidence article,
+    .county-kpis article,
+    .mini-kpi,
+    .authority-card,
+    .source-grid .card
+  ):not(#flat) {
+  border: 0 !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  padding: 16px 16px 14px !important;
+  transform: none !important;
+}
+
+html[data-theme] body .slide .cover-evidence article:nth-child(1):not(#flat),
+html[data-theme] body .slide .county-kpis article:nth-child(4n+1):not(#flat),
+html[data-theme] body .slide .cover-kpis .mini-kpi:nth-child(3n+1):not(#flat),
+html[data-theme] body .slide .authority-card.kab:not(#flat) {
+  background: var(--mint) !important;
+}
+
+html[data-theme] body .slide .cover-evidence article:nth-child(2):not(#flat),
+html[data-theme] body .slide .county-kpis article:nth-child(4n+2):not(#flat),
+html[data-theme] body .slide .cover-kpis .mini-kpi:nth-child(3n+2):not(#flat),
+html[data-theme] body .slide .authority-card.prov:not(#flat) {
+  background: var(--sky) !important;
+}
+
+html[data-theme] body .slide .county-kpis article:nth-child(4n+3):not(#flat),
+html[data-theme] body .slide .cover-kpis .mini-kpi:nth-child(3n+3):not(#flat),
+html[data-theme] body .slide .authority-card.kemenag:not(#flat) {
+  background: var(--peach) !important;
+}
+
+html[data-theme] body .slide .county-kpis article:nth-child(4n+4):not(#flat),
+html[data-theme] body .slide .source-grid .card:nth-child(4n+4):not(#flat) {
+  background: var(--lilac) !important;
+}
+
+html[data-theme] body .slide .source-grid .card:nth-child(4n+1):not(#flat) {
+  background: var(--mint) !important;
+}
+
+html[data-theme] body .slide .source-grid .card:nth-child(4n+2):not(#flat) {
+  background: var(--sky) !important;
+}
+
+html[data-theme] body .slide .source-grid .card:nth-child(4n+3):not(#flat) {
+  background: var(--peach) !important;
+}
+
+html[data-theme] body .slide
+  :is(.cover-evidence, .county-kpis, .cover-kpis, .authority-grid, .source-grid):not(#flat) {
+  gap: 18px;
+}
+
+/* --------------------------------------------------------- 5. Emphasis gelap */
+html[data-theme] body .slide
+  :is(.card.dark, .clinic-hero > .card, .rank-main):not(#flat) {
+  background: var(--solid) !important;
+  border-color: var(--solid) !important;
+  color: var(--solid-text) !important;
+  box-shadow: none !important;
+  border-radius: 2px !important;
+}
+
+html[data-theme] body .slide
+  :is(.card.dark, .clinic-hero > .card, .rank-main):not(#flat)
+  :is(h2, h3, p, b, strong, small, .kpi, .kpi-label, .note, .muted, .lbl) {
+  color: var(--solid-text) !important;
+}
+
+html[data-theme] body .slide .rank-main:not(#flat) .rank-kicker {
+  color: var(--solid-text) !important;
+  opacity: 0.78;
+}
+
+html[data-theme] body .slide .rank-main:not(#flat) .rank-number,
+html[data-theme] body .slide .rank-main:not(#flat) .rank-number span {
+  color: var(--solid-text) !important;
+}
+
+html[data-theme] body .slide .rank-main:not(#flat) .rank-number span {
+  opacity: 0.72;
+}
+
+html[data-theme] body .slide .clinic-hero > .card :is(.card.soft, .clinic-pathline) {
+  color: var(--solid-text) !important;
+}
+
+html[data-theme] body .slide .clinic-hero > .card .card.soft {
+  background: transparent !important;
+  border-color: color-mix(in srgb, var(--solid-text) 35%, transparent) !important;
+}
+
+html[data-theme] body .slide .clinic-hero > .card .card.soft .kpi {
+  color: var(--solid-text) !important;
+}
+
+/* --------------------------------------------------- 6. Insight / catatan */
+html[data-theme] body .slide :is(.insight, .ikd-official-insight):not(#flat) {
+  background: var(--mint) !important;
+  border: 0 !important;
+  border-left: 4px solid var(--teal) !important;
+  border-radius: 2px !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide .insight.warn:not(#flat) {
+  background: var(--peach) !important;
+  border-left-color: var(--gold) !important;
+}
+
+html[data-theme] body .slide .insight:not(#flat) :is(b, strong) {
+  color: var(--ink) !important;
+}
+
+/* ------------------------------------------- 7. Badge, pill, tombol, form */
+html[data-theme] body :is(.badge, .pill):not(#flat) {
+  background: var(--wash) !important;
+  border: 1px solid transparent !important;
+  border-radius: 2px !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .badge.good:not(#flat) {
+  background: var(--mint) !important;
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .badge.warn:not(#flat) {
+  background: var(--peach) !important;
+  color: var(--gold) !important;
+}
+
+html[data-theme] body .badge.bad:not(#flat) {
+  background: color-mix(in srgb, var(--rose) 14%, var(--paper)) !important;
+  color: var(--rose) !important;
+}
+
+html[data-theme] body :is(.btn, #theme-toggle, .foot-action):not(#flat) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html[data-theme] body .btn.primary:not(#flat) {
+  background: var(--teal) !important;
+  border-color: var(--teal) !important;
+  color: var(--paper) !important;
+}
+
+html[data-theme] body .dapodik-link:not(#flat) {
+  background: var(--blue) !important;
+  border-color: var(--blue) !important;
+  color: var(--paper) !important;
+}
+
+html[data-theme] body .btn.ghost:not(#flat) {
+  background: transparent !important;
+}
+
+html[data-theme] body .mini-source-link:not(#flat) {
+  background: var(--blue) !important;
+  border-color: var(--blue) !important;
+  color: var(--paper) !important;
+}
+
+html[data-theme] body :is(input, select, textarea, .search, .clinic-input):not(#flat) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body input::placeholder,
+html[data-theme] body textarea::placeholder {
+  color: var(--sub) !important;
+  opacity: 1 !important;
+}
+
+html[data-theme] body .slide :is(.residu-toolbar, .nuptk-check):not(#flat) label,
+html[data-theme] body #filter-popover :is(strong, small, span):not(#flat) {
+  color: var(--ink) !important;
+}
+
+/* ----------------------------------------------------- 8. Teks di dalam kartu */
+html[data-theme] body .slide
+  :is(
+    .card,
+    .report-panel,
+    .impact-card,
+    .action-card,
+    .process-step,
+    .split-card,
+    .metric-tile,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-indicator-card,
+    .ikd-comp,
+    .ikd-obj-chip,
+    .policy-node,
+    .profile-result,
+    .ranking-school,
+    .rank-mini,
+    .official-clinic,
+    .callout,
+    .impact-strip,
+    .interpret-band,
+    .policy-highlight,
+    .clinic-hero,
+    .dimbox
+  ):not(#flat)
+  :is(h2, h3, b, strong, .bigline, .kpi) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide
+  :is(
+    .card,
+    .report-panel,
+    .impact-card,
+    .action-card,
+    .process-step,
+    .split-card,
+    .metric-tile,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-indicator-card,
+    .ikd-comp,
+    .ikd-obj-chip,
+    .policy-node,
+    .profile-result,
+    .ranking-school,
+    .rank-mini,
+    .official-clinic,
+    .callout,
+    .impact-strip,
+    .interpret-band,
+    .policy-highlight,
+    .clinic-hero,
+    .dimbox
+  ):not(#flat)
+  :is(p, small, .muted, .note, .kpi-label, .impact-kicker, .split-punch) {
+  color: var(--sub) !important;
+}
+
+/* --------------------------------------------- 9. Warna pop pada angka besar */
+html[data-theme] body .slide
+  :is(
+    .kpi,
+    .county-kpis strong,
+    .cover-evidence strong,
+    .mini-kpi strong,
+    .authority-number,
+    .ikd-official-score strong,
+    .stepno,
+    .impact-symbol,
+    .policy-highlight-number,
+    .policy-ico,
+    .impact-route b,
+    .split-punch
+  ):not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent) {
+  color: var(--section-color) !important;
+}
+
+/* Pop background pada angka highlight utama */
+html[data-theme] body .slide
+  :is(.cover-evidence strong, .county-kpis strong, .mini-kpi strong, .authority-number):not(#flat) {
+  display: inline-block;
+  padding: 0.02em 0.22em;
+  margin: -0.02em -0.22em;
+  background: color-mix(in srgb, var(--section-color) 12%, transparent);
+  border-radius: 2px;
+  line-height: 1.15;
+}
+
+html[data-theme] body .slide .kpi:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent) {
+  text-shadow: none;
+}
+
+html[data-theme] body .slide .card .kpi:not(#flat) {
+  padding: 2px 0;
+}
+
+html[data-theme] body .slide .metric-tile b:not(#flat),
+html[data-theme] body .slide .impact-card b:not(#flat),
+html[data-theme] body .slide .report-panel .kpi:not(#flat) {
+  color: var(--section-color) !important;
+}
+
+html[data-theme] body .slide .report-table td.num b:not(#flat),
+html[data-theme] body .slide .report-table td b.accent:not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .slide .split-icon:not(#flat) {
+  background: var(--section-soft) !important;
+  color: var(--section-color) !important;
+  border-radius: 2px !important;
+}
+
+html[data-theme] body .slide .impact-route:not(#flat),
+html[data-theme] body .slide .policy-highlight p:not(#flat),
+html[data-theme] body .slide .policy-node p:not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .slide .policy-n:not(#flat),
+html[data-theme] body .slide .policy-link:not(#flat) {
+  color: var(--section-color) !important;
+}
+
+html[data-theme] body .slide .authority-top:not(#flat) {
+  color: var(--section-color) !important;
+}
+
+html[data-theme] body .slide .authority-top b:not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide .impact-symbol:not(#flat) {
+  line-height: 1.1;
+}
+
+/* -------------------------------------------------------- 10. Slide 2 · IKD */
+html[data-theme] body .slide .ikd-official-hero:not(#flat) {
+  background: var(--paper) !important;
+  border: 1px solid var(--line) !important;
+  border-top: 3px solid var(--section-color) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide .ikd-official-score strong:not(#flat) {
+  background: none !important;
+  color: var(--teal) !important;
+  -webkit-text-fill-color: var(--teal) !important;
+}
+
+html[data-theme] body .achievement-trophy:not(#flat) {
+  background: var(--peach) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  animation: none !important;
+  transform: none !important;
+  color: var(--gold) !important;
+}
+
+html[data-theme] body .ikd-achievement:not(#flat) {
+  background: var(--mint) !important;
+  color: var(--teal) !important;
+  box-shadow: none !important;
+  border-radius: 2px !important;
+}
+
+html[data-theme] body .ikd-achievement::after {
+  display: none !important;
+}
+
+html[data-theme] body #hero-npsn-box:not(#flat) {
+  background: var(--paper) !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body #hero-npsn-box :is(#hero-npsn-input, #hero-npsn-btn):not(#flat) {
+  border-radius: 2px !important;
+}
+
+html[data-theme] body #hero-npsn-box .hero-npsn-label:not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body #hero-npsn-box .hero-npsn-hint:not(#flat) {
+  color: var(--sub) !important;
+}
+
+/* ------------------------------------------ 11. Kotak skor IKD (teks aman) */
+html[data-theme] body .ikd-caption:not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body #official-ikd-value:not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body :is(#official-ikd-source, .ikd-edit):not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .ikd-edit input:not(#flat) {
+  color: var(--ink) !important;
+  background: var(--paper) !important;
+}
+
+html[data-theme] body .ikd-edit button:not(#flat) {
+  background: var(--gold) !important;
+  color: #ffffff !important;
+}
+
+/* --------------------------------------------------- 12. Tabel & visualisasi */
+html[data-theme] body .report-table th:not(#flat) {
+  background: var(--section-soft) !important;
+  color: var(--ink) !important;
+  border-bottom: 1px solid var(--line-strong) !important;
+}
+
+html[data-theme] body .report-table td:not(#flat) {
+  background: transparent !important;
+  border-color: var(--line) !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .report-table tbody tr:nth-child(even) td:not(#flat) {
+  background: color-mix(in srgb, var(--section-soft) 45%, transparent) !important;
+}
+
+html[data-theme] body .report-table tbody tr:hover td:not(#flat) {
+  background: var(--wash) !important;
+}
+
+html[data-theme] body .tablewrap:not(#flat) {
+  border-color: var(--line) !important;
+  border-radius: 2px !important;
+}
+
+html[data-theme] body .slide .bartrack:not(#flat) {
+  background: var(--chart-track) !important;
+}
+
+html[data-theme] body .slide .barfill:not(#flat) {
+  background: var(--teal) !important;
+}
+
+html[data-theme] body .issue-report:not(#flat) {
+  border-top: 2px solid var(--section-color) !important;
+}
+
+html[data-theme] body .issue-report article:nth-child(even):not(#flat) {
+  background: var(--wash) !important;
+}
+
+/* -------------------------------------------- 13. Popover / modal / drawer */
+html[data-theme] body
+  :is(.modal-box, .suggestions, #filter-popover.filterbar, .slide-jump-drawer):not(#flat) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .modal:not(#flat) {
+  background: rgba(0, 0, 0, 0.45) !important;
+  backdrop-filter: none !important;
+}
+
+html[data-theme] body .modal-indicator p:not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .modal-indicator b:not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .metric-tile span:not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body :is(.suggestion, .slide-jump-item):hover:not(#flat) {
+  background: var(--mint) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body .suggestion :is(span, b):not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .shortcut:not(#flat) {
+  color: var(--sub) !important;
+  border-color: var(--line-strong) !important;
+}
+
+/* ---------------------------------------------------------- 14. Gerak minimal */
+html[data-theme] body .slide.active
+  :is(
+    .card,
+    .mini-kpi,
+    .split-card,
+    .process-step,
+    .impact-card,
+    .report-panel,
+    .quality-card,
+    .quality-card-ikd,
+    .rank-mini,
+    .kpi,
+    .impact-symbol
+  ):not(#flat) {
+  animation: none !important;
+  filter: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+html[data-theme] body .slide :is(.card, .report-panel, .impact-card):hover:not(#flat) {
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: var(--line-strong) !important;
+}
+
+/* --------------------------------------- 14b. Kontras: sisa warna legacy */
+/* Warna teal lama (#008d90, #038d91, dst.) terlalu terang di atas putih. */
+html[data-theme] body .slide
+  :is(.residu-guides, .flow-arrow, .path-marker, .residu-count, .nuptk-check):not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .slide .residu-guides :is(b, strong):not(#flat),
+html[data-theme] body .slide .path-marker :is(b, strong):not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide .large-symbol:not(#flat) {
+  color: var(--section-color) !important;
+}
+
+/* Gaya inline lama pada elemen turunan (i, span) masih memakai teal terang. */
+html[data-theme] body .slide
+  :is(
+    .residu-guides i,
+    .residu-guides b,
+    .path-marker span,
+    .path-marker b,
+    .residu-count b,
+    .nuptk-check span,
+    .nuptk-check b
+  ):not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .slide .residu-guides i:not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .tablewrap
+  :is(td, th):not(#flat):not(.rose):not(.bad):not(.warn):not(.good):not(.num-rose) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .tablewrap small:not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .tablewrap b:not(#flat):not(.rose):not(.bad):not(.warn):not(.good) {
+  color: var(--ink) !important;
+}
+
+/* ------------------------------------ 16. Tema gelap — paksa warna hardcode */
+/* Beberapa gaya inline di index.html memakai putih/mint terang & biru tua
+   secara hardcode; di tema gelap itu menghasilkan teks terang di latar
+   terang (atau sebaliknya). Paksa ke token tema. */
+
+html[data-theme=dark] body .slide .tablewrap:not(#flat) {
+  background: var(--paper) !important;
+}
+
+html[data-theme=dark] body .slide
+  :is(.residu-guides, .nuptk-check, .residu-toolbar, .path-marker):not(#flat) {
+  background: var(--mint) !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme=dark] body .slide .residu-guides :is(b, strong):not(#flat),
+html[data-theme=dark] body .slide .nuptk-check span:not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme=dark] body .slide .residu-guides i:not(#flat),
+html[data-theme=dark] body .slide .nuptk-check b:not(#flat) {
+  background: color-mix(in srgb, var(--teal) 18%, var(--paper)) !important;
+  color: var(--teal) !important;
+}
+
+html[data-theme=dark] body .slide .legend:not(#flat),
+html[data-theme=dark] body .slide .legend :is(span, p, small):not(#flat),
+html[data-theme=dark] body .slide .impact-strip span:not(#flat),
+html[data-theme=dark] body .slide .mini-kpi span:not(#flat),
+html[data-theme=dark] body .slide .orbital-center span:not(#flat),
+html[data-theme=dark] body .slide .nuptk-check a:not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme=dark] body .slide .legend b:not(#flat),
+html[data-theme=dark] body .slide .impact-strip strong:not(#flat),
+html[data-theme=dark] body .slide .mini-kpi strong:not(#flat),
+html[data-theme=dark] body .slide .orbital-center strong:not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme=dark] body .slide
+  :is(
+    .impact-strip,
+    .legend,
+    .mini-kpi,
+    .orbital-center,
+    .flow-arrow,
+    .large-symbol,
+    .interpret-band,
+    .policy-highlight,
+    .callout
+  ):not(#flat) {
+  color: var(--sub) !important;
+}
+
+html[data-theme=dark] body .slide
+  :is(.impact-strip, .legend, .mini-kpi, .orbital-center):not(#flat)
+  :is(b, strong, .kpi, h2, h3) {
+  color: var(--ink) !important;
+}
+
+html[data-theme=dark] body .slide
+  :is(.flow-arrow, .large-symbol, .path-marker b, .residu-count b):not(#flat) {
+  color: var(--teal) !important;
+}
+
+/* ------------------------------------------------------------- 17. Cetak */
+@media print {
+  html[data-theme] body,
+  html[data-theme] body .slide,
+  html[data-theme] body .topbar,
+  html[data-theme] body .footer {
+    background: #ffffff !important;
+  }
+
+  html[data-theme] body .slide :is(.card, .report-panel, .impact-card, .insight) {
+    box-shadow: none !important;
+  }
+}
