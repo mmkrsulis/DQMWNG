@@ -9,19 +9,19 @@
       "dashboard": "https://ats.data.kemendikdasmen.go.id/ats-v2/api/v1/publik/grafik?kode_wilayah=031200",
       "districts": "https://ats.data.kemendikdasmen.go.id/ats-v2/api/v1/publik/rekap-wilayah?id_level_wilayah=3&mst_kode_wilayah=031200&rinci=true"
     },
-    "fetched_at_utc": "2026-12-05T15:04:52.416Z",
-    "fetched_at_wib": "2026-12-05T22:04:52+07:00",
+    "fetched_at_utc": "2026-12-07T00:07:41.070Z",
+    "fetched_at_wib": "2026-12-07T07:07:41+07:00",
     "tahun_ajaran": "2026/2027",
     "cut_off": "2026-09-30",
-    "tanggal_pemutakhiran": "2026-12-05T02:38:10+07:00",
+    "tanggal_pemutakhiran": "2026-12-07T02:27:10+07:00",
     "record_count_kecamatan": 25,
     "privacy": "Agregat wilayah saja; tidak memuat identitas anak."
   },
   "totals": {
-    "total": 2536,
-    "do": 598,
-    "ltm": 1132,
-    "bpb": 806
+    "total": 2528,
+    "do": 596,
+    "ltm": 1130,
+    "bpb": 802
   },
   "kecamatan": [
     {
@@ -67,9 +67,9 @@
     {
       "kode_kecamatan": "031206",
       "kecamatan": "Kec. Karangtengah",
-      "total": 105,
+      "total": 104,
       "do": 18,
-      "ltm": 69,
+      "ltm": 68,
       "bpb": 18
     },
     {
@@ -115,8 +115,8 @@
     {
       "kode_kecamatan": "031212",
       "kecamatan": "Kec. Manyaran",
-      "total": 55,
-      "do": 10,
+      "total": 54,
+      "do": 9,
       "ltm": 18,
       "bpb": 27
     },
@@ -139,10 +139,10 @@
     {
       "kode_kecamatan": "031215",
       "kecamatan": "Kec. Ngadirojo",
-      "total": 118,
-      "do": 38,
+      "total": 116,
+      "do": 37,
       "ltm": 34,
-      "bpb": 46
+      "bpb": 45
     },
     {
       "kode_kecamatan": "031216",
@@ -155,10 +155,10 @@
     {
       "kode_kecamatan": "031217",
       "kecamatan": "Kec. Jatiroto",
-      "total": 135,
+      "total": 134,
       "do": 46,
       "ltm": 66,
-      "bpb": 23
+      "bpb": 22
     },
     {
       "kode_kecamatan": "031218",
@@ -187,10 +187,10 @@
     {
       "kode_kecamatan": "031221",
       "kecamatan": "Kec. Slogohimo",
-      "total": 137,
+      "total": 134,
       "do": 35,
-      "ltm": 49,
-      "bpb": 53
+      "ltm": 48,
+      "bpb": 51
     },
     {
       "kode_kecamatan": "031222",
@@ -231,10 +231,10 @@
     "kecamatan_count": 25,
     "district_sums_match_dashboard": true,
     "district_sums": {
-      "total": 2536,
-      "do": 598,
-      "ltm": 1132,
-      "bpb": 806
+      "total": 2528,
+      "do": 596,
+      "ltm": 1130,
+      "bpb": 802
     }
   }
 }
