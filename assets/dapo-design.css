@@ -1,0 +1,573 @@
+/* ==========================================================================
+   DAPO DESIGN LANGUAGE — diadaptasi dari dapo.kemendikdasmen.go.id
+   Sumber token: CSS resmi Dapo (variabel HSL gaya Tailwind/shadcn):
+   latar es-biru #f2f9fd, tinta navy #0b2041, biru pemerintah #1c4f8d,
+   ungu gradien #7945d3, sudut membulat .75rem (12px), bayangan halus,
+   transisi .3s, huruf Inter. File ini dimuat paling akhir setelah
+   flat.css dan opening-slide.css; selector memakai `html[data-theme] ...
+   :not(#flat)` agar menang dari flat.css saat specificity sama.
+   ========================================================================== */
+
+/* ---------------------------------------------------------------- 1. Token */
+html[data-theme=light] {
+  --page: #f2f9fd;
+  --paper: #ffffff;
+  --ink: #0b2041;
+  --sub: #3e5374;
+  --line: #c2e3f0;
+  --line-strong: #7fb8d6;
+  --mint: #dcf1f9;
+  --sky: #e7f4fd;
+  --peach: #fff3de;
+  --lilac: #eae5fc;
+  --wash: #eef7fc;
+  --teal: #1c4f8d;
+  --blue: #4987c5;
+  --gold: #f59f0a;
+  --gold-ink: #9a5b00;
+  --rose: #ef4343;
+  --purple: #7945d3;
+  --chart-track: #dceef8;
+  --solid: #1c4f8d;
+  --solid-text: #ffffff;
+  --radius: 12px;
+  --shadow: 0 4px 14px rgba(11, 32, 65, 0.1);
+  --heading-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --body-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+html[data-theme=dark] {
+  --page: #110e1b;
+  --paper: #191528;
+  --ink: #f0f1f5;
+  --sub: #98a1b3;
+  --line: #2d293d;
+  --line-strong: #423c58;
+  --mint: #232036;
+  --sky: #1c2136;
+  --peach: #2c2436;
+  --lilac: #241f3c;
+  --wash: #221e33;
+  --teal: #6ea8dd;
+  --blue: #7ab8ff;
+  --gold: #f59f0a;
+  --gold-ink: #f5b84a;
+  --rose: #ff7a7a;
+  --purple: #9b7ae8;
+  --chart-track: #2d293d;
+  --solid: #1c4f8d;
+  --solid-text: #ffffff;
+  --radius: 12px;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --heading-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --body-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* --------------------------------------------- 2. Bayangan: reset lalu
+   nyalakan kembali skala bayangan Dapo (shadow-sm/md/lg). Pseudo-element
+   tidak disentuh `*` agar cincin pulse livePulse tetap jalan. */
+html[data-theme] *:not(#flat) {
+  box-shadow: none !important;
+}
+
+/* shadow-sm — kartu utama */
+html[data-theme] body .slide
+  :is(
+    .card,
+    .card.soft,
+    .report-panel,
+    .impact-card,
+    .action-card,
+    .process-step,
+    .split-card,
+    .metric-tile,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-indicator-card,
+    .ranking-school,
+    .dimbox,
+    .policy-node,
+    .rank-mini
+  ):not(#flat) {
+  box-shadow: 0 4px 14px rgba(11, 32, 65, 0.08) !important;
+  transition: box-shadow 0.3s, border-color 0.3s !important;
+}
+
+html[data-theme] body .slide
+  :is(.card, .report-panel, .impact-card):hover:not(#flat) {
+  box-shadow: 0 10px 24px rgba(11, 32, 65, 0.14) !important;
+}
+
+/* shadow-xs — blok statistik */
+html[data-theme] body .slide
+  :is(
+    .cover-evidence article,
+    .county-kpis article,
+    .mini-kpi,
+    .authority-card,
+    .source-grid .card,
+    .kpi-card
+  ):not(#flat) {
+  box-shadow: 0 2px 8px rgba(11, 32, 65, 0.07) !important;
+}
+
+/* shadow-md — kartu penegasan gelap */
+html[data-theme] body .slide
+  :is(.card.dark, .clinic-hero > .card, .rank-main):not(#flat) {
+  box-shadow: 0 10px 26px rgba(28, 79, 141, 0.3) !important;
+}
+
+/* shadow-xl — popover, modal, drawer */
+html[data-theme] body
+  :is(.modal-box, .suggestions, #filter-popover.filterbar, .slide-jump-drawer):not(#flat) {
+  box-shadow: 0 20px 45px -12px rgba(3, 12, 32, 0.45) !important;
+}
+
+/* Kartu pencarian NPSN */
+html[data-theme] body #hero-npsn-box.npsn-card {
+  box-shadow: 0 4px 14px rgba(11, 32, 65, 0.08) !important;
+}
+
+/* ------------------------------------------------- 3. Radius Dapo (.75rem)
+   flat.css memaksa 2px; kembalikan 12px khas Dapo pada komponen yang sama. */
+html[data-theme] body .logo:not(#flat),
+html[data-theme] body :is(.filterbar, #filter-popover.filterbar):not(#flat),
+html[data-theme] body #chrome-peek:not(#flat),
+html[data-theme] body .section-symbol:not(#flat),
+html[data-theme] body .slide
+  :is(
+    .card.soft,
+    .report-panel,
+    .impact-card,
+    .action-card,
+    .process-step,
+    .split-card,
+    .metric-tile,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-indicator-card,
+    .card,
+    .ranking-school,
+    .dimbox,
+    .policy-node,
+    .rank-mini,
+    .authority-card,
+    .mini-kpi,
+    .cover-evidence article,
+    .county-kpis article,
+    .source-grid .card
+  ):not(#flat),
+html[data-theme] body .slide
+  :is(.cover-evidence article, .county-kpis article, .mini-kpi, .authority-card, .source-grid .card):not(#flat),
+html[data-theme] body .slide
+  :is(.card.dark, .clinic-hero > .card, .rank-main):not(#flat),
+html[data-theme] body .slide :is(.insight, .ikd-official-insight):not(#flat),
+html[data-theme] body :is(.btn, #theme-toggle, .foot-action):not(#flat):not(#hero-npsn-btn),
+html[data-theme] body :is(input, select, textarea, .search, .clinic-input):not(#flat):not(#hero-npsn-input),
+html[data-theme] body .slide .split-icon:not(#flat),
+html[data-theme] body .slide .ikd-official-hero:not(#flat),
+html[data-theme] body .ikd-achievement:not(#flat),
+html[data-theme] body .tablewrap:not(#flat),
+html[data-theme] body
+  :is(.modal-box, .suggestions, #filter-popover.filterbar, .slide-jump-drawer):not(#flat) {
+  border-radius: 12px !important;
+}
+
+/* Badge & pill membulat penuh (rounded-full khas Dapo) */
+html[data-theme] body :is(.badge, .pill):not(#flat) {
+  border-radius: 999px !important;
+}
+
+/* ------------------------------------------- 4. Gradien khas Dapo
+   gradien primer (biru 213° -> ungu 262°) dan kartu es-biru. */
+html[data-theme] body .btn.primary:not(#flat) {
+  background: linear-gradient(135deg, #206dcb, #7945d3) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(32, 109, 203, 0.35) !important;
+  transition: box-shadow 0.3s, filter 0.3s !important;
+}
+
+html[data-theme] body .btn.primary:not(#flat):hover {
+  filter: brightness(1.08);
+}
+
+html[data-theme] body .logo:not(#flat) {
+  background: linear-gradient(135deg, #206dcb, #7945d3) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(32, 109, 203, 0.35) !important;
+}
+
+#hero-npsn-box.npsn-card #hero-npsn-btn {
+  background: linear-gradient(135deg, #206dcb, #7945d3) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(32, 109, 203, 0.35) !important;
+}
+
+.kpi-card::before {
+  background: linear-gradient(180deg, #206dcb, #7945d3) !important;
+}
+
+/* ------------------------------------- 5. Angka besar solid, bukan teks
+   gradien (selector cermin flat.css agar menang setelah file ini dimuat). */
+html[data-theme] body .slide
+  .kpi:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent),
+html[data-theme] body .slide
+  .mini-kpi strong:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent),
+html[data-theme] body .slide
+  .ikd-official-score strong:not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent) {
+  background: none !important;
+  background-clip: border-box !important;
+  -webkit-background-clip: border-box !important;
+  -webkit-text-fill-color: var(--teal) !important;
+  color: var(--teal) !important;
+  text-shadow: none !important;
+}
+
+/* Emas terang hanya untuk latar/border; sebagai teks pakai emas tinta. */
+html[data-theme] body :is(.badge.warn, .goldtext, .rank-mini span):not(#flat) {
+  color: var(--gold-ink) !important;
+}
+
+html[data-theme] body .ikd-edit button:not(#flat),
+html[data-theme] body .btn.gold:not(#flat) {
+  color: var(--ink) !important;
+}
+
+/* Eyebrow pada slide berton amber: emas terang kurang terbaca sebagai teks. */
+html[data-theme] body .slide[data-tone=amber] .slide-header .eyebrow:not(#flat) {
+  color: var(--gold-ink) !important;
+}
+
+/* flat.css menyetel .kpi-label ke color:initial (hitam) — pakai token agar
+   tetap terbaca di kartu terang maupun gelap. */
+html[data-theme] body .slide .kpi-label:not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .slide .kpi-card:nth-of-type(2) .kpi-label:not(#flat) {
+  color: var(--blue) !important;
+}
+
+/* Kartu NPSN: gaya inline membawa gradien teal lama pada tema gelap. */
+html[data-theme] #hero-npsn-box.npsn-card {
+  background: var(--paper) !important;
+  border-color: var(--line) !important;
+}
+
+html[data-theme] #hero-npsn-box .hero-npsn-label {
+  color: var(--teal) !important;
+}
+
+html[data-theme="dark"] #hero-npsn-box.npsn-card #hero-npsn-input,
+html[data-theme] #hero-npsn-box.npsn-card #hero-npsn-input {
+  background: var(--paper) !important;
+  border-color: var(--line-strong) !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme] #hero-npsn-box.npsn-card #hero-npsn-input:focus {
+  background: var(--paper) !important;
+  border-color: var(--teal) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 25%, transparent) !important;
+  outline: none !important;
+}
+
+/* --------------------------------- 6. Sisa warna hardcode warisan lama
+   revision.css / gaya inline index.html masih membawa teal lama; paksakan
+   token Dapo. */
+html[data-theme] body .rank-heading {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .ranking-school small,
+html[data-theme] body .ranking-table td small {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .ranking-position {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .ranking-school:hover {
+  border-color: var(--teal) !important;
+}
+
+html[data-theme] body .rank-mini p,
+html[data-theme] body .rank-main p {
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .rank-mini span,
+html[data-theme] body .rank-kicker,
+html[data-theme] body .rank-number span {
+  color: var(--teal) !important;
+}
+
+/* Panel gelap (solid navy) tetap memakai teks terang. */
+html[data-theme] body .rank-main,
+html[data-theme] body .rank-main :is(h3, p, .rank-kicker, .rank-number, .rank-number span) {
+  color: var(--solid-text) !important;
+}
+
+html[data-theme] body .rank-main .rank-kicker,
+html[data-theme] body .rank-main .rank-number span {
+  color: color-mix(in srgb, var(--solid-text) 72%, transparent) !important;
+}
+
+html[data-theme] body .rank-main :is(h3, p) {
+  color: color-mix(in srgb, var(--solid-text) 86%, transparent) !important;
+}
+
+/* Tabel generik: kepala & baris memakai token es-biru. */
+html[data-theme] body .tablewrap th:not(#flat) {
+  background: var(--wash) !important;
+  border-bottom-color: var(--line-strong) !important;
+}
+
+html[data-theme] body .tablewrap td:not(#flat) {
+  border-bottom-color: var(--line) !important;
+}
+
+html[data-theme] body .tablewrap tr:hover td:not(#flat) {
+  background: color-mix(in srgb, var(--wash) 65%, transparent) !important;
+}
+
+/* Alur NUPTK. */
+html[data-theme] body .slide
+  :is(.nuptk-check, .path-step, .interpret-band):not(#flat) {
+  background: var(--paper) !important;
+  border-color: var(--line) !important;
+}
+
+html[data-theme] body .path-step:not(#flat) {
+  border-left: 3px solid var(--teal) !important;
+  color: var(--sub) !important;
+}
+
+html[data-theme] body .nuptk-check b:not(#flat) {
+  background: color-mix(in srgb, var(--teal) 12%, var(--paper)) !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide :is(.nuptk-check a, .path-marker):not(#flat) {
+  color: var(--teal) !important;
+}
+
+/* Proses & interpretasi: angka besar + palang aksen. */
+html[data-theme] body .slide
+  :is(.process-step span, .interpret-band span, .orbital-center strong):not(#flat) {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .slide .orbital-center span:not(#flat) {
+  color: var(--sub) !important;
+}
+
+/* Radar orbital (Slide Diskusi): cincin biru pemerintah. */
+html[data-theme] body .slide .orbital:not(#flat) {
+  background:
+    radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--ink) 10%, transparent) 0 18%, transparent 33%),
+    repeating-radial-gradient(circle at center, transparent 0 43px, color-mix(in srgb, var(--teal) 30%, transparent) 44px 45px, transparent 46px 87px) !important;
+}
+
+html[data-theme] body .slide .orbital::before,
+html[data-theme] body .slide .orbital::after {
+  border-color: color-mix(in srgb, var(--blue) 55%, transparent) !important;
+}
+
+html[data-theme] body .slide .sat:not(#flat) {
+  background: var(--paper) !important;
+  border-color: var(--line-strong) !important;
+  color: var(--ink) !important;
+}
+
+/* Kartu biasa: gradien nth-child milik county.css diganti blok kertas solid
+   agar seluruh kartu tampil seragam seperti Dapo. */
+html[data-theme] body .slide
+  :is(
+    .card,
+    .report-panel,
+    .impact-card,
+    .action-card,
+    .process-step,
+    .split-card,
+    .ranking-school,
+    .dimbox,
+    .policy-node,
+    .metric-tile,
+    .quality-card,
+    .quality-card-ikd,
+    .ikd-indicator-card,
+    .step
+  ):not(#flat) {
+  background: var(--paper) !important;
+  border: 1px solid var(--line) !important;
+}
+
+/* Blok inverted tetap memakai navy solid Dapo. */
+html[data-theme] body .slide
+  :is(.card.dark, .clinic-hero > .card):not(#flat) {
+  background: var(--solid) !important;
+  border-color: var(--solid) !important;
+}
+
+/* Toolbar, chart ring, dan baris panduan residu. */
+html[data-theme] body .slide
+  :is(.residu-toolbar, .ring, .residu-guides > div):not(#flat) {
+  border-color: var(--line) !important;
+}
+
+html[data-theme] body .slide .residu-toolbar:not(#flat) {
+  background: var(--paper) !important;
+}
+
+html[data-theme] body .slide .ring:not(#flat) {
+  background: conic-gradient(var(--c) calc(var(--p) * 1%), var(--chart-track) 0) !important;
+}
+
+html[data-theme] body .slide .ring::before {
+  background: var(--paper) !important;
+}
+
+html[data-theme] body .slide .ring b:not(#flat) {
+  color: var(--ink) !important;
+}
+
+html[data-theme] body .slide .residu-guides i:not(#flat) {
+  background: color-mix(in srgb, var(--teal) 14%, var(--paper)) !important;
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .slide .authority-card:not(#flat) {
+  border-color: var(--line) !important;
+}
+
+html[data-theme] body .slide .authority-card.kab:not(#flat) { --a: var(--teal); }
+html[data-theme] body .slide .authority-card.prov:not(#flat) { --a: var(--ink); }
+html[data-theme] body .slide .authority-card.kemenag:not(#flat) { --a: var(--gold-ink); }
+
+/* Grafik kategori (stackChart): segmen & titik legenda pakai biru Dapo. */
+html[data-theme] body .stack {
+  background: var(--wash) !important;
+}
+
+html[data-theme] body .stack > span:nth-child(1) { background: var(--teal) !important; }
+html[data-theme] body .stack > span:nth-child(2) { background: var(--blue) !important; }
+html[data-theme] body .stack > span:nth-child(3) { background: var(--gold) !important; }
+html[data-theme] body .stack > span:nth-child(4) { background: var(--rose) !important; }
+
+html[data-theme] body .legend > span:nth-child(1) i.dot { background: var(--teal) !important; }
+html[data-theme] body .legend > span:nth-child(2) i.dot { background: var(--blue) !important; }
+html[data-theme] body .legend > span:nth-child(3) i.dot { background: var(--gold) !important; }
+html[data-theme] body .legend > span:nth-child(4) i.dot { background: var(--rose) !important; }
+
+html[data-theme] body .slide :is(.legend span, .barrow .lbl, .barval, .mini-kpi span):not(#flat) {
+  color: var(--sub) !important;
+}
+
+/* Batang & lintasan data. */
+html[data-theme] body .slide :is(.bartrack, .ikd-mini-track):not(#flat) {
+  background: var(--chart-track) !important;
+}
+
+html[data-theme] body .ikd-indicator-card.complete .ikd-mini-track span { background: var(--teal) !important; }
+html[data-theme] body .ikd-indicator-card.valid .ikd-mini-track span { background: var(--blue) !important; }
+
+/* Sisa teal hardcode pada gaya inline (progres, panah alur, glyph pencarian). */
+html[data-theme] body .progress {
+  background: var(--chart-track) !important;
+}
+
+html[data-theme] body .progress span {
+  background: var(--teal) !important;
+}
+
+html[data-theme] body .workflow .step:not(:last-child):after {
+  color: var(--teal) !important;
+}
+
+html[data-theme] body .search-wrap:before {
+  color: var(--teal) !important;
+}
+
+/* ---------------------- 6b. Slide pembuka: hero biru ala Dapo -------------
+   Meniru section hero dapo.kemendikdasmen.go.id: gradien 135deg navy ->
+   biru pemerintah -> biru terang, mesh garis putih tipis ber-mask radial
+   (gradasi transparan), glow putih di sudut, dan fade tipis ke bawah.
+   county.css memaksa teks slide memakai tinta gelap, jadi semua teks pada
+   slide ini diganti terang. */
+html[data-theme] body .slide.opening-slide:not(#flat) {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0) 58%, color-mix(in srgb, var(--page) 55%, transparent) 100%),
+    radial-gradient(45% 60% at 92% -10%, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 62%),
+    radial-gradient(42% 42% at 4% 102%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%),
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900' preserveAspectRatio='none'><defs><pattern id='g' width='46' height='46' patternUnits='userSpaceOnUse'><path d='M46 0H0v46' fill='none' stroke='%23fff' stroke-opacity='.15' stroke-width='1'/></pattern><radialGradient id='f' cx='.7' cy='.16' r='.9'><stop offset='0' stop-color='%23fff' stop-opacity='.95'/><stop offset='.55' stop-color='%23fff' stop-opacity='.5'/><stop offset='1' stop-color='%23fff' stop-opacity='0'/></radialGradient><mask id='k'><rect width='1600' height='900' fill='url(%23f)'/></mask></defs><rect width='1600' height='900' fill='url(%23g)' mask='url(%23k)'/></svg>") center / 100% 100% no-repeat,
+    linear-gradient(135deg, #0d2854 0%, #1c4f8d 50%, #4987c5 100%) !important;
+  border-top-color: transparent !important;
+}
+
+html[data-theme] body .slide.opening-slide:not(#flat) .hero .eyebrow {
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+html[data-theme] body .slide.opening-slide:not(#flat) .hero h1 {
+  color: #ffffff !important;
+}
+
+html[data-theme] body .slide.opening-slide:not(#flat) .hero h1 .accent {
+  color: #cfe6ff !important;
+}
+
+html[data-theme] body .slide.opening-slide:not(#flat) .hero p {
+  color: rgba(255, 255, 255, 0.84) !important;
+}
+
+html[data-theme] body .slide.opening-slide:not(#flat) .note {
+  color: rgba(255, 255, 255, 0.62) !important;
+}
+
+html[data-theme] body .slide.opening-slide:not(#flat) .kpi-card-main > small {
+  color: rgba(255, 255, 255, 0.66) !important;
+}
+
+/* --------------------------------------------- 7. Fokus terlihat */
+html[data-theme] :is(button, input, select, textarea, a, [tabindex]):focus-visible {
+  outline: 2px solid var(--teal) !important;
+  outline-offset: 2px !important;
+}
+
+#hero-npsn-box.npsn-card #hero-npsn-input:focus {
+  outline: 2px solid var(--teal) !important;
+  outline-offset: 1px !important;
+}
+
+/* ------------------------------------- 8. Cetak & gerak minimal */
+@media print {
+  html[data-theme] body *:not(#flat) {
+    box-shadow: none !important;
+  }
+
+  /* Slide pembuka kembali terang saat cetak (tinta hemat, teks tetap terbaca). */
+  html[data-theme] body .slide.opening-slide:not(#flat) {
+    background: #f4f8fc !important;
+    border-top-color: var(--line) !important;
+  }
+
+  html[data-theme] body .slide.opening-slide:not(#flat) .hero :is(h1, p, .eyebrow),
+  html[data-theme] body .slide.opening-slide:not(#flat) .note {
+    color: #132538 !important;
+  }
+
+  html[data-theme] body .slide.opening-slide:not(#flat) .hero h1 .accent {
+    color: #1c4f8d !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme] *:not(#flat) {
+    animation: none !important;
+    transition: none !important;
+  }
+}

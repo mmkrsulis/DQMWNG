@@ -1,7 +1,7 @@
 # Warm Editorial redesign — design spec
 
 Date: 2026-12-08
-Status: approved by operator (direction A · Warm Editorial, full deck, full warm palette)
+Status: **SUPERSEDED (2026-12-08)** — direction dihentikan operator; gaya desain diganti ke bahasa desain dapo.kemendikdasmen.go.id (`assets/dapo-design.css`). Dokumen dipertahankan sebagai arsip keputusan.
 
 ## Goal
 

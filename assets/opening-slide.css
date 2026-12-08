@@ -1,5 +1,6 @@
 /* Opening slide — editorial KPI cards + NPSN search card.
-   Loaded after flat.css so these component styles win. */
+   Loaded after flat.css; semua warna memakai token sehingga dapo-design.css
+   dapat mewarnai ulang tanpa menyentuh file ini. */
 
 /* -------------------- KPI dua utama (kolom kanan) -------------------- */
 .kpi-card-main {
@@ -19,7 +20,6 @@
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--paper);
-  box-shadow: 0 4px 14px rgba(10, 37, 64, .06);
   overflow: hidden;
   isolation: isolate;
 }
@@ -43,15 +43,14 @@
   width: 132px;
   height: 132px;
   border-radius: 50%;
-  border: 1.5px solid color-mix(in srgb, var(--teal) 28%, transparent);
-  background: radial-gradient(circle at 36% 36%, color-mix(in srgb, var(--teal) 12%, transparent), transparent 72%);
+  border: 1.5px solid color-mix(in srgb, var(--teal) 45%, transparent);
+  background: none;
   pointer-events: none;
   z-index: -1;
 }
 
 .kpi-card:nth-of-type(2) .kpi-circle {
-  border-color: color-mix(in srgb, var(--blue) 28%, transparent);
-  background: radial-gradient(circle at 36% 36%, color-mix(in srgb, var(--blue) 12%, transparent), transparent 72%);
+  border-color: color-mix(in srgb, var(--blue) 55%, transparent);
 }
 
 .kpi-card-left,
@@ -85,18 +84,16 @@
   display: block;
   font-family: var(--heading-font);
   font-size: clamp(2.2rem, 3.2vw, 3.2rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1;
   letter-spacing: -.05em;
   font-variant-numeric: tabular-nums;
-  background: linear-gradient(135deg, var(--teal), var(--blue));
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
   color: var(--teal);
 }
 
 .kpi-number small { font-size: .55em; }
+
+.kpi-card:nth-of-type(2) .kpi-number { color: var(--gold-ink); }
 
 .kpi-card-main > small {
   font-size: .78rem;
@@ -111,15 +108,8 @@
   padding: 18px 20px 20px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 4px 14px rgba(10, 37, 64, .07);
+  background: var(--paper);
   max-width: 650px;
-}
-
-html[data-theme="dark"] #hero-npsn-box.npsn-card {
-  background: linear-gradient(135deg, #13344d, #0b2135);
-  border-color: #3f7688;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, .34);
 }
 
 #hero-npsn-box.npsn-card .hero-npsn-label {
@@ -127,11 +117,9 @@ html[data-theme="dark"] #hero-npsn-box.npsn-card {
   font-weight: 800;
   letter-spacing: .04em;
   text-transform: uppercase;
-  color: #0d746e;
+  color: var(--teal);
   margin-bottom: 10px;
 }
-
-html[data-theme="dark"] #hero-npsn-box.npsn-card .hero-npsn-label { color: #4ce7c8; }
 
 #hero-npsn-box.npsn-card .hero-npsn-row {
   display: flex;
@@ -147,33 +135,21 @@ html[data-theme="dark"] #hero-npsn-box.npsn-card .hero-npsn-label { color: #4ce7
   width: 100%;
   height: 46px;
   padding: 0 16px;
-  border: 1.5px solid #96b8ce;
+  border: 1.5px solid var(--line-strong);
   border-radius: 8px !important;
-  background: #f4f9fc;
-  color: #0e2438;
+  background: var(--paper);
+  color: var(--ink);
   font-size: .95rem;
   font-weight: 600;
   box-sizing: border-box;
-  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+  transition: border-color .18s ease, background .18s ease;
 }
 
-html[data-theme="dark"] #hero-npsn-box.npsn-card #hero-npsn-input {
-  background: #071929;
-  border-color: #487991;
-  color: #fff;
-}
+#hero-npsn-box.npsn-card #hero-npsn-input::placeholder { color: var(--sub); }
 
 #hero-npsn-box.npsn-card #hero-npsn-input:focus {
-  outline: none;
-  border-color: #0d8a82;
-  background: #fff;
-  box-shadow: 0 0 0 3px rgba(13, 138, 130, .16);
-}
-
-html[data-theme="dark"] #hero-npsn-box.npsn-card #hero-npsn-input:focus {
-  border-color: #43e5c4;
-  background: #0a2237;
-  box-shadow: 0 0 0 3px rgba(67, 229, 196, .2);
+  border-color: var(--teal);
+  background: var(--paper);
 }
 
 #hero-npsn-box.npsn-card #hero-npsn-btn {
@@ -187,13 +163,12 @@ html[data-theme="dark"] #hero-npsn-box.npsn-card #hero-npsn-input:focus {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: transform .18s cubic-bezier(.22, 1, .36, 1), box-shadow .18s ease, filter .18s ease;
+  transition: transform .18s cubic-bezier(.22, 1, .36, 1), filter .18s ease;
 }
 
 #hero-npsn-box.npsn-card #hero-npsn-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 18px -4px rgba(13, 138, 130, .45);
-  filter: brightness(1.06);
+  filter: brightness(1.08);
 }
 
 #hero-npsn-box.npsn-card #hero-npsn-btn:active { transform: translateY(0); }
@@ -202,10 +177,8 @@ html[data-theme="dark"] #hero-npsn-box.npsn-card #hero-npsn-input:focus {
   margin-top: 10px;
   font-size: .77rem;
   line-height: 1.5;
-  color: #4a667b;
+  color: var(--sub);
 }
-
-html[data-theme="dark"] #hero-npsn-box.npsn-card .hero-npsn-hint { color: #9cb6c9; }
 
 /* -------------------- Responsivitas -------------------- */
 @media (max-width: 720px) {

@@ -651,15 +651,11 @@ html[data-theme] body .shortcut:not(#flat) {
   border-color: var(--line-strong) !important;
 }
 
-/* ---------------------------------------------------------- 14. Gerak minimal */
+/* ---------------------------------------------------------- 14. Gerak minimal
+   Elemen yang punya animasi masuk (cardPopUp, staggerRise) tidak ikut
+   diblokir di sini — blok ini hanya untuk komponen statis. */
 html[data-theme] body .slide.active
   :is(
-    .card,
-    .mini-kpi,
-    .split-card,
-    .process-step,
-    .impact-card,
-    .report-panel,
     .quality-card,
     .quality-card-ikd,
     .rank-mini,
