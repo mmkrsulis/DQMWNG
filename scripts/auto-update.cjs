@@ -37,16 +37,17 @@ function gitValue(cmd) {
   }
 }
 
-// Pull remote commits that landed while we were syncing. Our freshly generated
-// snapshots win on conflict (-X ours); -s ours is the last-resort fallback.
+// Pull remote commits that landed while we were syncing. Strategy "ours" keeps
+// our freshly generated snapshots byte-for-byte; remote commits become ancestors
+// so the following push is a clean fast-forward. No conflict, no contamination.
 function mergeRemote(commitMessage) {
   git("git fetch origin main");
   const behind = Number(gitValue("git rev-list --count HEAD..origin/main") || 0);
   if (!behind) return true;
-  console.log(`\n[INFO] Remote memiliki ${behind} commit baru — digabungkan, data lokal dipertahankan.`);
-  if (git(`git merge -X ours origin/main -m "${commitMessage}"`)) return true;
+  console.log(`\n[INFO] Remote memiliki ${behind} commit baru — digabungkan (data laptop dipertahankan).`);
+  if (git(`git merge -s ours origin/main -m "${commitMessage}"`)) return true;
   git("git merge --abort");
-  return git(`git merge -s ours origin/main -m "${commitMessage}"`);
+  return false;
 }
 
 // Retry push up to 3 times if another process keeps advancing origin/main.
