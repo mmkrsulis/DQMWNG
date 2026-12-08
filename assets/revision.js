@@ -1,20 +1,12 @@
 'use strict';
 let monitoring=window.MONITOR_SNAPSHOT;
-const storageKey='wonogiri-followup-v1';
-let localRecords={followup:{}};
-try{const v=JSON.parse(localStorage.getItem(storageKey));if(v&&v.followup&&typeof v.followup==='object')localRecords={followup:v.followup};}catch{}
-function persistRecords(){try{localStorage.setItem(storageKey,JSON.stringify(localRecords));return true;}catch{alert('Penyimpanan perangkat tidak tersedia. Ekspor catatan sebelum menutup halaman.');return false;}}
 function enhanceClinic(s){
   el('modal-dapodik').hidden=!Monitor.npsn(s.n);
   document.getElementById('clinic-extra')?.remove();
   const o=monitoring.schools[s.n];
   const extra=document.createElement('div');extra.id='clinic-extra';
-  extra.innerHTML=`<div class="official-clinic"><h3>IKD resmi sekolah · terpisah dari DQM</h3><div class="grid cols4">${[['Skor IKD',o?.score],['Kelengkapan',o?.complete],['Validitas',o?.valid],['Kemutakhiran',o?.current]].map(([name,value])=>`<div><div class="note">${name}</div><strong>${value===undefined||value===null?'Belum tersedia':dec(value,2)+'%'}</strong></div>`).join('')}</div><p class="note">${o?'Waktu sumber: '+esc(o.at)+' · ':''}${o?`<a target="_blank" rel="noopener noreferrer" href="${esc(o.url)}">Dashboard IKD sumber ↗</a>`:'Tidak ada nilai IKD dalam snapshot untuk NPSN ini.'}</p></div>
-  <details class="card"><summary>Catatan tindak lanjut manual</summary><p class="note">Tersimpan pada perangkat ini. Status manual tidak mengubah skor atau status indikator otomatis.</p><div class="manual-form"><label>Tahap<select id="follow-stage">${['Identifikasi','Perbaikan','Verifikasi','Sinkronisasi','Evaluasi'].map(x=>`<option>${x}</option>`).join('')}</select></label><label>Tanggal penyelesaian manual<input id="follow-date" type="date"/></label><label class="wide">Masalah dan tindakan<textarea id="follow-note" maxlength="2000" placeholder="Catat indikator, tindakan dan bukti yang perlu diperiksa"></textarea></label><label><span><input id="follow-help" type="checkbox"/> Memerlukan bantuan dinas</span></label><button class="btn primary" id="save-follow">Simpan catatan</button></div><p class="note" id="follow-status" role="status"></p></details>`;
+  extra.innerHTML=`<div class="official-clinic"><h3>IKD resmi sekolah · terpisah dari DQM</h3><div class="grid cols4">${[['Skor IKD',o?.score],['Kelengkapan',o?.complete],['Validitas',o?.valid],['Kemutakhiran',o?.current]].map(([name,value])=>`<div><div class="note">${name}</div><strong>${value===undefined||value===null?'Belum tersedia':dec(value,2)+'%'}</strong></div>`).join('')}</div><p class="note">${o?'Waktu sumber: '+esc(o.at)+' · ':''}${o?`<a target="_blank" rel="noopener noreferrer" href="${esc(o.url)}">Dashboard IKD sumber ↗</a>`:'Tidak ada nilai IKD dalam snapshot untuk NPSN ini.'}</p></div>`;
   document.getElementById('modal-metrics').after(extra);
-  const r=localRecords.followup[s.n]||{};
-  el('follow-stage').value=r.stage||'Identifikasi';el('follow-date').value=r.date||'';el('follow-note').value=r.note||'';el('follow-help').checked=!!r.help;
-  el('save-follow').onclick=()=>{localRecords.followup[s.n]={stage:el('follow-stage').value,date:el('follow-date').value,note:el('follow-note').value,help:el('follow-help').checked,savedAt:new Date().toISOString(),baseline:{dqm:s.score??null,ikd:o?.score??null,ikdAt:o?.at??null}};const ok=persistRecords();el('follow-status').textContent=ok?'Catatan manual disimpan. Hasil perbaikan menunggu pengukuran berikutnya.':'Catatan hanya tersedia selama halaman ini terbuka. Silakan ekspor.';};
 }
 function openMasterSchool(s){
   selectedSchool=null;el('modal-name').textContent=s.name;
@@ -23,7 +15,7 @@ function openMasterSchool(s){
   el('modal-dimensions').textContent='Dimensi DQM belum tersedia.';el('modal-advice').textContent='Periksa sumber resmi sebelum menentukan perbaikan.';el('modal-indicators').textContent='Indikator DQM belum tersedia.';el('modal-official').hidden=true;const profile=dapodikProfileURL(s.n);el('modal-dapodik').hidden=!profile;if(profile)el('modal-dapodik').href=profile;enhanceClinic(s);el('school-modal').classList.add('open');
 }
 function renderOfficialPriority(){const list=Object.values(monitoring.schools).filter(x=>x.level==='SD'&&Monitor.score(x.score)!==null).sort((a,b)=>a.score-b.score||a.n.localeCompare(b.n)).slice(0,50);el('official-priority').innerHTML=list.map((s,i)=>`<tr class="clickable" data-npsn="${s.n}"><td>${i+1}</td><td>${s.n}</td><td class="rowname">${esc(s.name)}</td><td>${dec(s.score,2)}%</td><td>${s.current==null?'Belum tersedia':dec(s.current,2)+'%'}</td></tr>`).join('');el('official-priority').querySelectorAll('tr').forEach(r=>r.onclick=()=>openSchool(CLINIC_BY_NPSN.get(r.dataset.npsn)||monitoring.schools[r.dataset.npsn]));}
-const sourceLabels=[['IKD resmi','1.841','sekolah · 26 Okt 2026',0],['DQM','2.027','sekolah · 22–23 Okt 2026',6],['Master sekolah','2.068','identifier · 15 Okt 2026',3],['Residu PD','333','baris · 26 Okt 2026',2],['ATS','3.059','catatan · 16 Okt 2026',4]];
+const sourceLabels=[['IKD resmi','1.841','sekolah · 8 Desember 2026',0],['DQM','2.027','sekolah · 8 Desember 2026',6],['Master sekolah','2.068','identifier · 8 Desember 2026',3],['Residu PD','333','baris · 8 Desember 2026',2],['ATS','3.059','catatan · 8 Desember 2026',4]];
 el('source-cards').innerHTML=sourceLabels.map(([label,n,note,index])=>`<div class="card"><h3>${label}</h3><div class="kpi accent">${n}</div><p>${note}</p><a class="small" target="_blank" rel="noopener noreferrer" href="${esc(monitoring.sources[index].url || `https://docs.google.com/spreadsheets/d/${monitoring.sources[index].id}/edit`)}">Buka sumber ↗</a></div>`).join('');
 bars([...monitoring.ats.districts].sort((a,b)=>b.total-a.total).slice(0,8).map(r=>({label:r.name,value:r.total})),'ats-bars');
 const verified=monitoring.ats.districts.reduce((sum,r)=>sum+r.verified,0);
@@ -42,7 +34,7 @@ el('sync-official').onclick=async()=>{
 renderOfficialPriority();
 for(const scope of ['kab']){
  const ranks=Monitor.ranking(monitoring.schools,monitoring.master,scope);
- el('rank-count-'+scope).textContent=ranks.count?`${fmt(ranks.count)} sekolah dengan IKD resmi · snapshot 26 Oktober 2026`:'Belum tersedia · tidak ada IKD resmi Kemenag pada sumber';
+ el('rank-count-'+scope).textContent=ranks.count?`${fmt(ranks.count)} sekolah dengan IKD resmi · snapshot 8 Desember 2026`:'Belum tersedia · tidak ada IKD resmi Kemenag pada sumber';
  el('rank-top-'+scope).innerHTML=ranks.top.length?ranks.top.map((s,i)=>`<button class="card ranking-school" data-npsn="${esc(s.n)}"><span class="ranking-position">${i+1}</span><span><b>${esc(s.name)}</b><small>${esc(s.n)} · ${esc(s.level)}</small></span><strong>${dec(s.score,2)}<small>%</small></strong></button>`).join(''):'<div class="card rank-empty"><h3>Belum tersedia</h3><p>Tiga sekolah dengan IKD tertinggi belum dapat ditentukan. Sumber belum memuat nilai IKD resmi untuk sekolah naungan Kemenag.</p></div>';
  el('rank-bottom-'+scope).innerHTML=ranks.bottom.length?ranks.bottom.map((s,i)=>`<tr class="clickable" data-npsn="${esc(s.n)}"><td>${i+1}</td><td class="rowname"><b>${esc(s.name)}</b><small>${esc(s.n)}</small></td><td>${esc(s.level)}</td><td class="num"><b>${dec(s.score,2)}%</b></td></tr>`).join(''):'<tr><td colspan="4" class="rank-empty">Belum tersedia. Skor DQM Kemenag tidak digunakan sebagai pengganti IKD resmi.</td></tr>';
  document.querySelector(`[data-ikd-scope="${scope}"]`).querySelectorAll('[data-npsn]').forEach(row=>row.addEventListener('click',()=>openSchool(CLINIC_BY_NPSN.get(row.dataset.npsn)||monitoring.schools[row.dataset.npsn])));

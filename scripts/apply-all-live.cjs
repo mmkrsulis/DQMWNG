@@ -159,7 +159,18 @@ function buildLiveMonitoring(baseMonitoringJs, live) {
         "NISN", "NIK Dukcapil", "NIK ganda", "Nama", "Tempat lahir",
         "Tanggal lahir", "Ibu kandung", "Desa/Kelurahan", "Residu Validasi (rekap)"
       ],
-      levels
+      levels,
+      // Rekap per NPSN — dikonsumsi county.js (renderInDepthSections) untuk modal sekolah
+      records: live.residu.schools
+        .map((r) => ({
+          n: String(r.npsn || "").trim().toUpperCase(),
+          nama: r.nama || "",
+          jenjang: r.jenjang || "",
+          status: r.status || "",
+          kecamatan: r.kecamatan || "",
+          r: r.residu || {}
+        }))
+        .filter((r) => r.n)
     };
   }
 
@@ -269,7 +280,9 @@ function applyAllLiveToHtml(html, live, snap) {
   if (snap.residu) {
     const resRe = /(<script\b(?=[^>]*\bid=["']residu-data["'])(?=[^>]*\btype=["']application\/json["'])[^>]*>)([\s\S]*?)(<\/script>)/i;
     if (resRe.test(html)) {
-      html = html.replace(resRe, `$1${JSON.stringify(snap.residu)}$3`);
+      // residu-data di HTML cukup agregat (grafik slide 28); records per NPSN cukup sekali di MONITOR_SNAPSHOT
+      const { records, ...resLean } = snap.residu;
+      html = html.replace(resRe, `$1${JSON.stringify(resLean)}$3`);
     }
   }
 
@@ -357,20 +370,27 @@ function applyAllLiveToHtml(html, live, snap) {
     );
   }
 
-  // Penyelarasan seluruh tanggal snapshot pada teks slide
-  html = html.replace(/IKD 26 Oktober 2026/g, `IKD ${ikdDateIndo}`);
-  html = html.replace(/IKD 26 Oktober/g, `IKD ${ikdDateIndo}`);
-  html = html.replace(/DQM 22–23 Oktober 2026/g, `DQM ${dqmDateIndo}`);
-  html = html.replace(/data 22–23 Oktober 2026/g, `data ${dqmDateIndo}`);
-  html = html.replace(/DQM diambil 23 Oktober; residu VervalPD dari 26 Oktober/g, `DQM diambil ${dqmDateIndo}; residu VervalPD dari ${residuDateIndo}`);
-  html = html.replace(/Data per 26 Oktober 2026/g, `Data per ${ikdDateIndo}`);
-  html = html.replace(/IKD RESMI WILAYAH · 26 Oktober 2026/g, `IKD RESMI WILAYAH · ${ikdDateIndo}`);
-  html = html.replace(/Data tersimpan 26 Oktober 2026/g, `Data tersimpan ${ikdDateIndo}`);
-  html = html.replace(/Data tersimpan · 26 Oktober 2026/g, `Data tersimpan · ${ikdDateIndo}`);
-  html = html.replace(/Daftar referensi 15 Oktober 2026/g, `Daftar referensi ${masterDateIndo}`);
-  html = html.replace(/tanggal <strong>26 Oktober 2026<\/strong>/g, `tanggal <strong>${residuDateIndo}</strong>`);
-  html = html.replace(/data tersimpan 26 Oktober 2026/g, `data tersimpan ${residuDateIndo}`);
-  html = html.replace(/VervalPD · 26\/10\/2026/g, `VervalPD · ${residuSlash}`);
+  // Penyelarasan seluruh tanggal snapshot pada teks slide.
+  // Pola menempel pada literal tanggal di sumber (sumber = tanggal acuan tarikan terakhir).
+  html = html.replace(/Kabupaten Wonogiri · IKD 8 Desember · DQM 8 Desember 2026/g, `Kabupaten Wonogiri · IKD ${ikdDateIndo} · DQM ${dqmDateIndo}`);
+  html = html.replace(/IKD 8 Desember 2026/g, `IKD ${ikdDateIndo}`);
+  html = html.replace(/DQM 8 Desember 2026/g, `DQM ${dqmDateIndo}`);
+  html = html.replace(/Sumber IKD: 8 Desember 2026/g, `Sumber IKD: ${ikdDateIndo}`);
+  html = html.replace(/Sumber DQM: 8 Desember 2026/g, `Sumber DQM: ${dqmDateIndo}`);
+  html = html.replace(/IKD RESMI WILAYAH · 8 Desember 2026/g, `IKD RESMI WILAYAH · ${ikdDateIndo}`);
+  html = html.replace(/IKD RESMI SEKOLAH · 8 Desember 2026/g, `IKD RESMI SEKOLAH · ${ikdDateIndo}`);
+  html = html.replace(/daftar referensi · 8 Desember 2026/g, `daftar referensi · ${masterDateIndo}`);
+  html = html.replace(/Data per 8 Desember 2026/g, `Data per ${ikdDateIndo}`);
+  html = html.replace(/Data tersimpan · 8 Desember 2026/g, `Data tersimpan · ${ikdDateIndo}`);
+  html = html.replace(/Data tersimpan 8 Desember 2026/g, `Data tersimpan ${ikdDateIndo}`);
+  html = html.replace(/Daftar referensi 8 Desember 2026/g, `Daftar referensi ${masterDateIndo}`);
+  html = html.replace(/data 8 Desember 2026/g, `data ${dqmDateIndo}`);
+  html = html.replace(/Rekap resmi VervalPD per <strong>8 Desember 2026<\/strong>/g, `Rekap resmi VervalPD per <strong>${residuDateIndo}</strong>`);
+  html = html.replace(/rekap resmi per 8 Desember 2026/g, `rekap resmi per ${residuDateIndo}`);
+  html = html.replace(/VervalPD · 08\/12\/2026/g, `VervalPD · ${residuSlash}`);
+  html = html.replace(/DQM diambil 8 Desember 2026; residu VervalPD dari 8 Desember 2026/g, `DQM diambil ${dqmDateIndo}; residu VervalPD dari ${residuDateIndo}`);
+  html = html.replace(/IKD: 8 Desember 2026\. DQM: 8 Desember 2026\./g, `IKD: ${ikdDateIndo}. DQM: ${dqmDateIndo}.`);
+  html = html.replace(/ATS MASTER · 8 Desember 2026/g, `ATS MASTER · ${atsDateIndo}`);
 
   // D. Injeksi overlay runtime ringan untuk elemen dinamis di county.js & revision.js
   const runtimePatch = `<script>
@@ -400,9 +420,9 @@ function applyAllLiveToHtml(html, live, snap) {
     srcCards.innerHTML = cards.map(([l, n, note, url]) => '<div class="card"><h3>' + l + '</h3><div class="kpi accent">' + n + '</div><p>' + note + '</p><a class="small" target="_blank" rel="noopener noreferrer" href="' + url + '">Buka sumber ↗</a></div>').join('');
   }
   const insight = document.getElementById('county-level-insight');
-  if (insight) insight.textContent = insight.textContent.replace('26 Oktober 2026', '${ikdDateIndo}');
+  if (insight) insight.textContent = insight.textContent.replace('8 Desember 2026', '${ikdDateIndo}');
   const rankCount = document.getElementById('rank-count-kab');
-  if (rankCount) rankCount.textContent = rankCount.textContent.replace('26 Oktober 2026', '${ikdDateIndo}');
+  if (rankCount) rankCount.textContent = rankCount.textContent.replace('8 Desember 2026', '${ikdDateIndo}');
 })();
 </script>`;
 

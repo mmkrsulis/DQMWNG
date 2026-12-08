@@ -18,13 +18,13 @@ applyTheme(document.documentElement.dataset.theme||'light');
 themeButton.onclick=()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(next);themeNotice.textContent=next==='dark'?'Tema gelap aktif':'Tema terang aktif';themeNotice.classList.add('visible');clearTimeout(themeNoticeTimer);themeNoticeTimer=setTimeout(()=>themeNotice.classList.remove('visible'),1800);};
 if(el('cover-county-score'))el('cover-county-score').textContent=valueText(Monitor.mean(countyDQM,'score'));
 const measuredDqm=new Set(countyDQM.map(s=>s.n));const both=countyIKD.filter(s=>measuredDqm.has(s.n)).length;
-el('county-coverage').innerHTML=[['IKD sekolah',fmt(countyIKD.length),'26 Oktober 2026'],['DQM sekolah',fmt(countyDQM.length),'22–23 Oktober 2026'],['Rerata DQM',valueText(Monitor.mean(countyDQM,'score')),'Skala 0–100'],['Sekolah dengan indikator DQM gagal',fmt(countyDQM.filter(s=>s.fail>0).length),'Sedikitnya satu indikator gagal']].map(([label,v,note])=>`<article><span>${label}</span><strong>${v}</strong><small>${note}</small></article>`).join('');
+el('county-coverage').innerHTML=[['IKD sekolah',fmt(countyIKD.length),'8 Desember 2026'],['DQM sekolah',fmt(countyDQM.length),'8 Desember 2026'],['Rerata DQM',valueText(Monitor.mean(countyDQM,'score')),'Skala 0–100'],['Sekolah dengan indikator DQM gagal',fmt(countyDQM.filter(s=>s.fail>0).length),'Sedikitnya satu indikator gagal']].map(([label,v,note])=>`<article><span>${label}</span><strong>${v}</strong><small>${note}</small></article>`).join('');
 el('county-overlap').textContent=`${fmt(both)} sekolah kabupaten tercatat dalam data IKD dan DQM. Jumlah sekolah pada setiap sumber dapat berbeda.`;
 const groupSummary=countyGroups.map(name=>{const rows=groupRows(countyIKD,name);return {name,rows,count:rows.length,score:Monitor.mean(rows,'score'),complete:Monitor.mean(rows,'complete'),valid:Monitor.mean(rows,'valid'),current:Monitor.mean(rows,'current')}});
 el('county-level-table').innerHTML=groupSummary.map(r=>`<tr><td><b>${r.name}</b></td><td class="num">${fmt(r.count)}</td>${['score','complete','valid','current'].map(k=>`<td class="num">${valueText(r[k])}${r[k]===null?'':'%'}</td>`).join('')}</tr>`).join('');
 bars(groupSummary.filter(r=>r.score!==null).map(r=>({label:r.name,value:r.score,count:r.count})),'county-level-bars',{max:100,decimals:true});
 const weakest=[...groupSummary].filter(r=>r.score!==null).sort((a,b)=>a.score-b.score)[0];
-el('county-level-insight').textContent=weakest?`${weakest.name} memiliki rerata IKD sekolah terendah pada data 26 Oktober 2026: ${dec(weakest.score,2)}%, dari ${fmt(weakest.count)} sekolah. Pilih jenjang ini pada daftar peringkat, lalu periksa komponen IKD setiap sekolah.`:'Belum ada pengukuran IKD sekolah kabupaten.';
+el('county-level-insight').textContent=weakest?`${weakest.name} memiliki rerata IKD sekolah terendah pada data 8 Desember 2026: ${dec(weakest.score,2)}%, dari ${fmt(weakest.count)} sekolah. Pilih jenjang ini pada daftar peringkat, lalu periksa komponen IKD setiap sekolah.`:'Belum ada pengukuran IKD sekolah kabupaten.';
 function renderCountyDistrict(){const group=el('county-district-group').value;const ik=groupRows(countyIKD,group),dq=groupRows(countyDQM,group);const names=[...new Set(ik.map(districtOf).filter(Boolean))];const rows=names.map(name=>{const a=ik.filter(s=>districtOf(s)===name),b=dq.filter(s=>districtOf(s)===name);return {name,ik:Monitor.mean(a,'score'),dqm:Monitor.mean(b,'score'),ni:a.length,nd:b.length,fail:b.filter(s=>s.fail>0).length}}).filter(r=>r.ik!==null).sort((a,b)=>a.ik-b.ik||a.name.localeCompare(b.name)).slice(0,10);el('county-district-table').innerHTML=rows.length?rows.map(r=>`<tr><td><b>${esc(r.name)}</b></td><td class="num">${fmt(r.ni)}</td><td class="num">${valueText(r.ik)}%</td><td class="num">${fmt(r.nd)}</td><td class="num">${valueText(r.dqm)}</td><td class="num">${fmt(r.fail)}</td></tr>`).join(''):'<tr><td colspan="6">Belum tersedia pada kelompok ini.</td></tr>';}
 el('county-district-group').onchange=renderCountyDistrict;renderCountyDistrict();
 function renderCountyIssues(){const group=el('county-issue-group').value,rows=groupRows(countyDQM,group);const issues=IND.map((ind,i)=>({...ind,fail:rows.filter(s=>s.status[i]==='F').length,evaluated:rows.filter(s=>s.status[i]==='F'||s.status[i]==='P').length})).filter(r=>r.fail>0).sort((a,b)=>b.fail-a.fail||a.title.localeCompare(b.title)).slice(0,6);el('county-issue-count').textContent=`${fmt(rows.length)} sekolah DQM · ${group==='all'?'seluruh naungan kabupaten':group}`;el('county-issues').innerHTML=issues.length?issues.map(r=>`<article><div><strong>${fmt(r.fail)}</strong><small>sekolah gagal</small></div><div><h3>${esc(r.title)}</h3><p>${fmt(r.fail)} dari ${fmt(r.evaluated)} sekolah dievaluasi (${dec(100*r.fail/r.evaluated,1)}%)</p></div><p><b>${esc(r.app||'Aplikasi sumber')}</b><br/>${esc(r.action||'Periksa rincian indikator pada sumber resmi.')}</p></article>`).join(''):'<div class="report-panel">Tidak ada indikator gagal pada data kelompok ini; indikator belum dievaluasi tetap perlu dipantau.</div>';}
@@ -259,6 +259,20 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
     if(residuRows.length){
       remedies.unshift({score:0,title:"Tuntaskan Residu VervalPD ("+residuRows.length+" catatan)",desc:"Buka vervalpd.data.kemdikdasmen.go.id untuk memadankan identitas peserta didik residu."});
     }
+    const residuSnap=mon.residu&&mon.residu.snapshot?String(mon.residu.snapshot).split("-").reverse().join("/"):"";
+    const residuSnapLbl=residuSnap?" · rekap per "+residuSnap:"";
+    let residuHtml="";
+    if(residuRows.length){
+      const rr=residuRows[0];
+      const rkeys=["nisn","nik_dukcapil","nik_ganda","nama","tempat_lahir","tanggal_lahir","ibu_kandung","desa_kelurahan","residu_validasi"];
+      const labs=Array.isArray(mon.residu.labels)&&mon.residu.labels.length===rkeys.length?mon.residu.labels:rkeys;
+      const vals=rkeys.map(k=>Number(rr.r&&rr.r[k]||0));
+      const totalFlags=vals.reduce((a,b)=>a+b,0);
+      const cells=labs.map((lb,i)=>"<div style='padding:8px 10px;border:1px solid var(--border,#c6d9e7);border-radius:10px;background:"+(vals[i]>0?"#fdf0f0":"var(--muted,#eef7fc)")+"'><div style='font-size:.72rem;opacity:.75'>"+lb+"</div><strong style='font-size:1.05rem;color:"+(vals[i]>0?"var(--destructive,#ef4343)":"var(--success,#1fad7e)")+"'>"+vals[i]+"</strong></div>").join("");
+      residuHtml="<div style='margin-top:14px'><span class='eyebrow'>Residu VervalPD"+residuSnapLbl+"</span><h3 style='margin:2px 0 0;font-size:1rem'>"+totalFlags+" baris residu pada sekolah ini</h3><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px'>"+cells+"</div><p class='note'>Angka adalah baris residu per indikator, bukan jumlah anak unik. Perbaikan dilakukan di VervalPD pada satuan pendidikan ini.</p></div>";
+    }else if(Array.isArray(mon.residu&&mon.residu.records)){
+      residuHtml="<div style='margin-top:14px'><span class='eyebrow'>Residu VervalPD"+residuSnapLbl+"</span><p class='note'>Tidak ada baris residu untuk NPSN ini pada rekap terbaru.</p></div>";
+    }
     const wrap=document.createElement("div");
     wrap.id="indepth-7entity-wrap";
     wrap.style.cssText="margin-top:16px;padding:18px;border-radius:16px;border:1px solid #bdd3e3;background:var(--card,#f7fbff)";
@@ -276,7 +290,7 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
     const remedyHtml=remedies.length
       ?"<div style='display:grid;gap:10px;margin-top:10px'>"+remedies.map(r=>"<div style='padding:12px;border-radius:12px;border:1px solid #c6d9e7'><strong style='display:block;font-size:.88rem;margin-bottom:4px'>"+r.title+"</strong><p style='margin:0;font-size:.81rem'>"+r.desc+"</p></div>").join("")+"</div>"
       :"<div class='insight' style='margin-top:10px'>Seluruh dimensi IKD sekolah ini sudah optimal (>= 98%).</div>";
-    wrap.innerHTML="<div style='display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap'><div><span class='eyebrow'>Analisis In-Depth IKD</span><h3 style='margin:0;font-size:1.05rem'>Matriks 3 Dimensi x 7 Entitas Dapodik</h3></div><button type='button' class='btn tinybtn' id='indepth-copy-link'>Salin Link Sekolah</button></div>"+matrixHtml+"<div style='margin-top:14px'><span class='eyebrow'>Rekomendasi Tindak Lanjut</span>"+remedyHtml+"</div>";
+    wrap.innerHTML="<div style='display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap'><div><span class='eyebrow'>Analisis In-Depth IKD</span><h3 style='margin:0;font-size:1.05rem'>Matriks 3 Dimensi x 7 Entitas Dapodik</h3></div><button type='button' class='btn tinybtn' id='indepth-copy-link'>Salin Link Sekolah</button></div>"+matrixHtml+residuHtml+"<div style='margin-top:14px'><span class='eyebrow'>Rekomendasi Tindak Lanjut</span>"+remedyHtml+"</div>";
     const anchor=document.getElementById("clinic-extra")||document.getElementById("modal-metrics");
     if(anchor) anchor.after(wrap); else modalBox.appendChild(wrap);
     document.getElementById("indepth-copy-link")?.addEventListener("click",async()=>{
@@ -323,11 +337,11 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
   document.addEventListener("click",e=>{if(sug&&!e.target.closest("#hero-npsn-box"))sug.classList.remove("open");});
   const modalEl=document.getElementById("school-modal");
   if(modalEl){
-    const re=new RegExp("\\b([A-Z0-9]{8})\\b");
+    const re=/(?:^|[^\w])(\d{8})(?!\d)/;
     new MutationObserver(()=>{
       if(modalEl.classList.contains("open")){
         const m=(document.getElementById("modal-meta")?.textContent||"").match(re);
-        if(m&&!document.getElementById("indepth-7entity-wrap")) renderInDepthSections(m[1]);
+        if(m) renderInDepthSections(m[1]);
       }
     }).observe(modalEl,{attributes:true,attributeFilter:["class"]});
   }
