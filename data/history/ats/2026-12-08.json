@@ -9,8 +9,8 @@
       "dashboard": "https://ats.data.kemendikdasmen.go.id/ats-v2/api/v1/publik/grafik?kode_wilayah=031200",
       "districts": "https://ats.data.kemendikdasmen.go.id/ats-v2/api/v1/publik/rekap-wilayah?id_level_wilayah=3&mst_kode_wilayah=031200&rinci=true"
     },
-    "fetched_at_utc": "2026-12-08T03:39:15.116Z",
-    "fetched_at_wib": "2026-12-08T10:39:15+07:00",
+    "fetched_at_utc": "2026-12-08T03:40:41.262Z",
+    "fetched_at_wib": "2026-12-08T10:40:41+07:00",
     "tahun_ajaran": "2026/2027",
     "cut_off": "2026-09-30",
     "tanggal_pemutakhiran": "2026-12-08T02:21:36+07:00",
