@@ -9,18 +9,18 @@
       "dashboard": "https://ats.data.kemendikdasmen.go.id/ats-v2/api/v1/publik/grafik?kode_wilayah=031200",
       "districts": "https://ats.data.kemendikdasmen.go.id/ats-v2/api/v1/publik/rekap-wilayah?id_level_wilayah=3&mst_kode_wilayah=031200&rinci=true"
     },
-    "fetched_at_utc": "2026-12-07T00:07:41.070Z",
-    "fetched_at_wib": "2026-12-07T07:07:41+07:00",
+    "fetched_at_utc": "2026-12-08T02:12:39.110Z",
+    "fetched_at_wib": "2026-12-08T09:12:39+07:00",
     "tahun_ajaran": "2026/2027",
     "cut_off": "2026-09-30",
-    "tanggal_pemutakhiran": "2026-12-07T02:27:10+07:00",
+    "tanggal_pemutakhiran": "2026-12-08T02:21:36+07:00",
     "record_count_kecamatan": 25,
     "privacy": "Agregat wilayah saja; tidak memuat identitas anak."
   },
   "totals": {
-    "total": 2528,
+    "total": 2527,
     "do": 596,
-    "ltm": 1130,
+    "ltm": 1129,
     "bpb": 802
   },
   "kecamatan": [
@@ -163,9 +163,9 @@
     {
       "kode_kecamatan": "031218",
       "kecamatan": "Kec. Kismantoro",
-      "total": 253,
+      "total": 252,
       "do": 46,
-      "ltm": 169,
+      "ltm": 168,
       "bpb": 38
     },
     {
@@ -231,9 +231,9 @@
     "kecamatan_count": 25,
     "district_sums_match_dashboard": true,
     "district_sums": {
-      "total": 2528,
+      "total": 2527,
       "do": 596,
-      "ltm": 1130,
+      "ltm": 1129,
       "bpb": 802
     }
   }
