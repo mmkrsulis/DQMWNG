@@ -68,19 +68,14 @@ html[data-theme] .ikd-official-score strong:hover {
 }
 
 @keyframes trophyFloat {
-  0%, 100% { transform: rotate(6deg) translateY(0); }
-  50% { transform: rotate(8deg) translateY(-4px); }
+  0%, 100% { transform: rotate(3deg) translateY(0); }
+  50% { transform: rotate(5deg) translateY(-2px); }
 }
 
 .achievement-trophy {
   background: linear-gradient(145deg, #fff6d6, #ffe399) !important;
   box-shadow: 0 8px 20px -4px rgba(199, 139, 18, 0.25) !important;
   animation: trophyFloat 3.2s ease-in-out infinite !important;
-}
-
-@keyframes trophyFloat {
-  0%, 100% { transform: rotate(3deg) translateY(0); }
-  50% { transform: rotate(5deg) translateY(-2px); }
 }
 
 @keyframes livePulse {

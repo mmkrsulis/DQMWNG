@@ -309,7 +309,7 @@ html[data-theme] body .badge.bad:not(#flat) {
   color: var(--rose) !important;
 }
 
-html[data-theme] body :is(.btn, #theme-toggle, .foot-action):not(#flat) {
+html[data-theme] body :is(.btn, #theme-toggle, .foot-action):not(#flat):not(#hero-npsn-btn) {
   background: var(--paper) !important;
   color: var(--ink) !important;
   border: 1px solid var(--line-strong) !important;
@@ -341,7 +341,7 @@ html[data-theme] body .mini-source-link:not(#flat) {
   color: var(--paper) !important;
 }
 
-html[data-theme] body :is(input, select, textarea, .search, .clinic-input):not(#flat) {
+html[data-theme] body :is(input, select, textarea, .search, .clinic-input):not(#flat):not(#hero-npsn-input) {
   background: var(--paper) !important;
   color: var(--ink) !important;
   border: 1px solid var(--line-strong) !important;
@@ -442,17 +442,6 @@ html[data-theme] body .slide
     .split-punch
   ):not(#flat):not(.rose):not(.blue):not(.goldtext):not(.purple):not(.accent) {
   color: var(--section-color) !important;
-}
-
-/* Pop background pada angka highlight utama */
-html[data-theme] body .slide
-  :is(.cover-evidence strong, .county-kpis strong):not(#flat) {
-  display: inline-block;
-  padding: 0.02em 0.22em;
-  margin: -0.02em -0.22em;
-  background: color-mix(in srgb, var(--section-color) 12%, transparent);
-  border-radius: 2px;
-  line-height: 1.15;
 }
 
 /* KPI dan ikd-official-score: warna dikontrol oleh gaya desain editorial (gradient text) */
@@ -559,24 +548,7 @@ html[data-theme] body .ikd-achievement::after {
   display: none !important;
 }
 
-html[data-theme] body #hero-npsn-box:not(#flat) {
-  background: var(--paper) !important;
-  border: 1px solid var(--line-strong) !important;
-  border-radius: 2px !important;
-  box-shadow: none !important;
-}
-
-html[data-theme] body #hero-npsn-box :is(#hero-npsn-input, #hero-npsn-btn):not(#flat) {
-  border-radius: 2px !important;
-}
-
-html[data-theme] body #hero-npsn-box .hero-npsn-label:not(#flat) {
-  color: var(--teal) !important;
-}
-
-html[data-theme] body #hero-npsn-box .hero-npsn-hint:not(#flat) {
-  color: var(--sub) !important;
-}
+/* Kartu pencarian NPSN: gaya editorial diatur di assets/opening-slide.css */
 
 /* ------------------------------------------ 11. Kotak skor IKD (teks aman) */
 html[data-theme] body .ikd-caption:not(#flat) {
