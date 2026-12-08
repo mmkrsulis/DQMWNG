@@ -19,6 +19,46 @@ function run(cmd, optional = false) {
   }
 }
 
+// Git helper: never throw on a recoverable remote race — report and keep going.
+function git(cmd) {
+  try {
+    execSync(cmd, { stdio: "inherit" });
+    return true;
+  } catch (err) {
+    return false;
+  }
+}
+
+function gitValue(cmd) {
+  try {
+    return execSync(cmd, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+  } catch (err) {
+    return "";
+  }
+}
+
+// Pull remote commits that landed while we were syncing. Our freshly generated
+// snapshots win on conflict (-X ours); -s ours is the last-resort fallback.
+function mergeRemote(commitMessage) {
+  git("git fetch origin main");
+  const behind = Number(gitValue("git rev-list --count HEAD..origin/main") || 0);
+  if (!behind) return true;
+  console.log(`\n[INFO] Remote memiliki ${behind} commit baru — digabungkan, data lokal dipertahankan.`);
+  if (git(`git merge -X ours origin/main -m "${commitMessage}"`)) return true;
+  git("git merge --abort");
+  return git(`git merge -s ours origin/main -m "${commitMessage}"`);
+}
+
+// Retry push up to 3 times if another process keeps advancing origin/main.
+function pushWithRetry(commitMessage) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    mergeRemote(commitMessage);
+    if (git("git push origin main")) return true;
+    console.warn(`[Push ${attempt}/3 gagal] Remote berubah saat push; mencoba lagi...`);
+  }
+  return false;
+}
+
 console.log("=== MULAI AUTO-UPDATE DQM & IKD WONOGIRI ===");
 
 // 1. Sinkronisasi data live dari sumber (opsional jika offline / butuh sesi SSO baru)
@@ -88,8 +128,12 @@ if (!status) {
 }
 
 const now = new Date().toLocaleString("sv-SE", { timeZone: "Asia/Jakarta" });
-run("git add data/ assets/ index.html scripts/");
-run(`git commit -m "chore(auto-sync): pembaruan data DQM & IKD (${now} WIB)"`);
-run("git push origin main");
+const commitMessage = `chore(auto-sync): pembaruan data DQM & IKD (${now} WIB)`;
+git("git add data/ assets/ index.html scripts/");
+git(`git commit -m "${commitMessage}"`);
 
-console.log("\n=== SUKSES: Pembaruan terkirim ke GitHub Pages! Tunggu 1-2 menit lalu refresh browser. ===");
+if (pushWithRetry(commitMessage)) {
+  console.log("\n=== SUKSES: Pembaruan terkirim ke GitHub Pages! Tunggu 1-2 menit lalu refresh browser. ===");
+} else {
+  console.warn("\n=== PERINGATAN: Push gagal setelah 3 percobaan. Data tersimpan lokal; jalankan 'git push origin main' lagi setelah koneksi/remote stabil. ===");
+}
