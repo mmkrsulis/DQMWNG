@@ -532,8 +532,6 @@ html[data-theme] body .achievement-trophy:not(#flat) {
   background: var(--peach) !important;
   border: 0 !important;
   box-shadow: none !important;
-  animation: none !important;
-  transform: none !important;
   color: var(--gold) !important;
 }
 
@@ -542,10 +540,6 @@ html[data-theme] body .ikd-achievement:not(#flat) {
   color: var(--teal) !important;
   box-shadow: none !important;
   border-radius: 2px !important;
-}
-
-html[data-theme] body .ikd-achievement::after {
-  display: none !important;
 }
 
 /* Kartu pencarian NPSN: gaya editorial diatur di assets/opening-slide.css */
