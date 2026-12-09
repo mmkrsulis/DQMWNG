@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Speaker Notes · DQMWNG</title>
+  <style>
+    body{font:15px system-ui;background:#0b1d30;color:#edf5ff;line-height:1.6;padding:20px max-width:800px;margin:auto}
+    .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid #4e9e99}
+    .header h1{font-size:1.5rem;margin:0;color:#fff}
+    .header .slide-indicator{color:#88c0d0;font-size:.9rem}
+    .controls{margin:24px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .control-btn{background:#163e55;color:#eafff9;border:1px solid #4e9e99;padding:10px 18px;border-radius:8px;font-size:.85rem}
+    .control-btn:hover{background:#1a506e}
+    .notes-section{background:#163347;border-radius:12px;padding:20px;margin:20px 0;line-height:1.6}
+    .notes-section h2{color:#7fccd4;margin-top:0;font-size:1.2rem}
+    .placeholder{background:#1e3c4b;border:1px solid #356f64;padding:8px 12px;margin:8px 0;color:#8ae2e3;font-family:monospace;font-size:.9rem}
+    .live-value{color:#b5e3d8;font-weight:600}
+    .footer{margin-top:24px;padding-top:20px;border-top:1px solid #4e9e99;color:#88c0d0;font-size:.8rem;display:flex;justify-content:space-between}
+    .nav-btn{background:transparent;border:none;color:#91b8cb;font-size:1.5rem;cursor:pointer}
+    .nav-btn:hover{color:#a5c9e2}
+  </style>
+</head><body>
+  <div class="header">
+    <h1>Speaker Notes · DQMWNG</h1>
+    <div class="slide-indicator" id="slideInfo">Slide 1 dari 39</div>
+  </div>
+  <div class="controls">
+    <button class="control-btn" id="prevSlide">← Prev</button>
+    <button class="control-btn" id="nextSlide">Next →</button>
+    <button class="control-btn" id="copyNotes">Salin Kode JS</button>
+    <button class="control-btn" id="exportNotes">Export</button>
+  </div>
+  <div class="notes-section" id="notesSection">
+    <h2 id="notesTitle">—</h2>
+    <div id="notesBody">...</div>
+  </div>
+  <div class="footer">
+    <span>WIB: <span id="wibClock">--:--</span> | <span id="presentTime">Dimulai: --:--</span></span>
+    <div>
+      <button class="control-btn" id="startStopWatch">Mulai</button>
+      <button class="control-btn" id="resetWatch">Reset</button>
+    </div>
+  </div>
+  <script>
+    // This window will receive data from the parent via query parameters
+    // or via parent message. For now, show placeholder content.
+    // The actual data will be injected by the parent window.
+    
+    // Parse slide from query string
+    const urlParams = new URLSearchParams(window.location.search);
+    let currentSlide = parseInt(urlParams.get('slide') || '1');
+    const totalSlides = parseInt(urlParams.get('total') || '39');
+    
+    // Clamp slide value
+    currentSlide = Math.max(1, Math.min(totalSlides, currentSlide));
+    
+    document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
+    
+    // Note: Full speaker notes data injection would require
+    // the parent window to either embed data in the URL or
+    // send it via postMessage. For this fallback version,
+    // we show basic navigation functionality.
+    
+    document.getElementById("prevSlide").onclick = () => {
+      currentSlide = Math.max(1, currentSlide - 1);
+      document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
+      window.parent.postMessage({ type: "navigate-slide", slide: currentSlide }, "*");
+    };
+    
+    document.getElementById("nextSlide").onclick = () => {
+      currentSlide = Math.min(totalSlides, currentSlide + 1);
+      document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
+      window.parent.postMessage({ type: "navigate-slide", slide: currentSlide }, "*");
+    };
+    
+    document.getElementById("copyNotes").onclick = () => {
+      alert("Naskah speaker akan disalin dari jendela induk.");
+    };
+    
+    document.getElementById("exportNotes").onclick = () => {
+      alert("Ekspor naskah akan dilakukan dari jendela induk.");
+    };
+  </script>
+</body></html>
