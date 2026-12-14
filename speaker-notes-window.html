@@ -128,12 +128,14 @@
 
   function go(n, broadcast){
     var next = Math.max(1, Math.min(totalSlides, n));
-    if(next === currentSlide && broadcast !== true) return;
+    if(next === currentSlide) return;
     currentSlide = next;
     updateDisplay();
-    // Simpan ke localStorage agar slide utama bisa mengikuti lewat event
-    // 'storage' — bekerja baik di file:// maupun GitHub Pages.
-    try { localStorage.setItem("dqmwng-presenter-slide", String(currentSlide)); } catch(e) {}
+    // Hanya aksi pengguna yang ditulis ke localStorage; navigasi yang datang
+    // dari jendela utama tidak ditulis ulang (mencegah loop storage).
+    if(broadcast !== false){
+      try { localStorage.setItem("dqmwng-presenter-slide", String(currentSlide)); } catch(e) {}
+    }
     if(broadcast !== false && channel){
       emit = false;
       channel.postMessage({ type:"navigate-slide", slide: currentSlide });

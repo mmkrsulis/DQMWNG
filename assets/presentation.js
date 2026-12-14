@@ -334,12 +334,31 @@
   // showSlide() di index.html sudah menerima INDEX ABSOLUT dan dipakai
   // tombol prev/next. Jangan ditimpa — presentation.js hanya menyediakan
   // pembantu delta dan meneruskan broadcast ke jendela presenter.
+  //
+  // BroadcastChannel mengirim pesan ke SEMUA channel lain di origin yang sama,
+  // termasuk listener di jendela ini sendiri. Tanpa penjagaan, setiap siaran
+  // memicu showSlide -> slidechange -> siaran lagi (loop tak berujung).
+  const WINDOW_ID = Math.random().toString(36).slice(2);
+  let lastBroadcast = -1;
+  let applyingRemote = false;
+
   function broadcastSlide(index) {
+    if (index === lastBroadcast) return; // putus loop nilai berulang
+    lastBroadcast = index;
     try {
       const channel = new BroadcastChannel("dqmwng-presenter");
-      channel.postMessage({ type: "navigate-slide", slide: index + 1 });
+      channel.postMessage({ type: "navigate-slide", slide: index + 1, from: WINDOW_ID });
       channel.close();
     } catch (e) {}
+  }
+
+  function applyRemoteSlide(n) {
+    if (!isNaN(n) && typeof window.showSlide === "function") {
+      applyingRemote = true;
+      window.showSlide(Math.max(0, n - 1));
+      applyingRemote = false;
+      lastBroadcast = Math.max(0, n - 1); // jangan echo balik ke presenter
+    }
   }
 
   function showSlideDelta(delta) {
@@ -355,8 +374,10 @@
   }
 
   // index.html memancarkan 'slidechange' setiap kali slide berganti —
-  // gunakan itu untuk menyinkronkan jendela presenter.
+  // gunakan itu untuk menyinkronkan jendela presenter. Navigasi yang datang
+  // dari presenter tidak disiarkan ulang agar tidak terjadi ping-pong.
   window.addEventListener("slidechange", (e) => {
+    if (applyingRemote) return;
     broadcastSlide(Number(e.detail) || 0);
   });
 
@@ -365,30 +386,22 @@
     const presenterChannel = new BroadcastChannel("dqmwng-presenter");
     presenterChannel.onmessage = (e) => {
       const msg = e.data || {};
+      if (msg.from === WINDOW_ID) return; // abaikan gema dari jendela ini
       if (msg.type === "navigate-slide") {
-        const n = parseInt(msg.slide, 10);
-        if (!isNaN(n) && typeof window.showSlide === "function") {
-          window.showSlide(Math.max(0, n - 1));
-        }
+        applyRemoteSlide(parseInt(msg.slide, 10));
       }
     };
-    // Beri tahu presenter posisi slide saat ini setelah jendela siap.
     window.addEventListener("message", (e) => {
       const msg = e.data || {};
       if (msg.type === "navigate-slide absolute") {
-        const n = parseInt(msg.slide, 10);
-        if (!isNaN(n) && typeof window.showSlide === "function") {
-          window.showSlide(Math.max(0, n - 1));
-        }
+        applyRemoteSlide(parseInt(msg.slide, 10));
       }
     });
     // Fallback sinkronisasi antar-tab lewat localStorage (file:// & GitHub Pages).
     window.addEventListener("storage", (e) => {
       if (e.key === "dqmwng-presenter-slide" && e.newValue) {
         const n = parseInt(e.newValue, 10);
-        if (!isNaN(n) && typeof window.showSlide === "function") {
-          window.showSlide(Math.max(0, n - 1));
-        }
+        if (!isNaN(n) && n - 1 !== lastBroadcast) applyRemoteSlide(n);
       }
     });
   } catch (e) {}
