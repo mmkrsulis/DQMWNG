@@ -298,9 +298,17 @@ body{background:radial-gradient(ellipse 58% 42% at 95% 5%,#def5fc 0%,transparent
 @media(prefers-reduced-motion:reduce){.ikd-official-slide .ikd-official-grid>*,.ikd-indicator-card,.ikd-official-progress span,.ikd-mini-track span{animation:none!important}}
 @media print{.ikd-official-slide .ikd-official-grid>*,.ikd-indicator-card,.ikd-official-progress span,.ikd-mini-track span{animation:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 /* Statistik Pendidikan Wonogiri */
-.edu-gender-row{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:.86rem;color:var(--sub);border-bottom:1px solid var(--line)}
+.edu-gender-row{display:flex;align-items:center;gap:9px;padding:4px 0;font-size:.8rem;color:var(--sub);border-bottom:1px solid var(--line)}
 .edu-gender-row strong{color:var(--ink);font-variant-numeric:tabular-nums}
 .edu-pie{box-shadow:0 6px 20px #0a254012;transition:background .5s ease}
+.edu-gender-line{display:grid;grid-template-columns:42px 1fr 96px;gap:8px;align-items:center;padding:3px 0;font-size:.74rem}
+.edu-gender-line>span:first-child{font-weight:800;color:var(--ink)}
+.edu-gender-bar{display:flex;height:9px;border-radius:99px;overflow:hidden;background:var(--wash)}
+.edu-gender-bar i{display:block;height:100%}
+.edu-gender-bar i.l{background:var(--teal)}
+.edu-gender-bar i.p{background:var(--blue)}
+.edu-gender-num{text-align:right;font-variant-numeric:tabular-nums;color:var(--sub)}
+.edu-gender-num b{color:var(--ink)}
 .slide[data-label="Statistik Pendidikan Wonogiri"] .slide-inner{gap:8px}
 .slide[data-label="Statistik Pendidikan Wonogiri"] #edu-jenjang-table td{padding:3px 5px;font-size:.74rem}
 .slide[data-label="Statistik Pendidikan Wonogiri"] #edu-jenjang-table th{padding:4px 5px;font-size:.65rem;letter-spacing:.02em}
@@ -381,17 +389,18 @@ html[data-theme="dark"] #hero-npsn-box .hero-npsn-hint{color:#9cb6c9}
     <div class="head-row"><h3 style="margin:0">Peserta didik per jenjang</h3><span class="badge">Semester Ganjil 2026/2027</span></div>
     <div class="tablewrap" style="max-height:none"><table id="edu-jenjang-table"><thead><tr><th>Jenjang</th><th>Kewenangan</th><th class="num">Sekolah</th><th class="num">Peserta didik</th><th class="num">Guru</th><th class="num">Tendik</th></tr></thead><tbody id="edu-jenjang-body"></tbody></table></div>
   </div>
-  <div class="card" style="padding:14px 17px">
-    <div class="head-row"><h3 style="margin:0">Komposisi peserta didik</h3><span class="badge" id="edu-gender-badge">Laki-laki / Perempuan</span></div>
-    <div class="edu-gender-wrap" style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">
-      <div class="edu-pie" id="edu-pie" role="img" aria-label="Diagram komposisi peserta didik laki-laki dan perempuan" style="width:150px;height:150px;border-radius:50%;flex:none;background:conic-gradient(var(--teal) 0 50%, var(--blue) 50% 100%);position:relative"><div style="position:absolute;inset:22px;background:var(--paper);border-radius:50%;display:grid;place-items:center;text-align:center"><span class="edu-pie-total" id="edu-pie-total" style="font-size:1.1rem;font-weight:850;color:var(--ink)">—</span></div></div>
+  <div class="card" style="padding:14px 17px;display:flex;flex-direction:column;min-height:0">
+    <div class="head-row"><h3 style="margin:0">Komposisi peserta didik per jenjang</h3><span class="badge" id="edu-gender-badge">Laki-laki / Perempuan</span></div>
+    <div class="edu-gender-wrap" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:8px">
+      <div class="edu-pie" id="edu-pie" role="img" aria-label="Diagram komposisi peserta didik laki-laki dan perempuan" style="width:112px;height:112px;border-radius:50%;flex:none;background:conic-gradient(var(--teal) 0 50%, var(--blue) 50% 100%);position:relative"><div style="position:absolute;inset:17px;background:var(--paper);border-radius:50%;display:grid;place-items:center;text-align:center"><span class="edu-pie-total" id="edu-pie-total" style="font-size:.95rem;font-weight:850;color:var(--ink)">—</span></div></div>
       <div style="flex:1;min-width:150px">
         <div class="edu-gender-row"><span class="dot" style="background:var(--teal)"></span><span>Laki-laki</span><strong id="edu-laki" style="margin-left:auto">—</strong></div>
         <div class="edu-gender-row"><span class="dot" style="background:var(--blue)"></span><span>Perempuan</span><strong id="edu-perempuan" style="margin-left:auto">—</strong></div>
-        <div class="edu-gender-row" style="border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><span>Total</span><strong id="edu-gender-total" style="margin-left:auto">—</strong></div>
-        <p class="note" id="edu-gender-note" style="margin-top:10px">Sumber: rekap Dapodik per sekolah.</p>
+        <div class="edu-gender-row" style="border-top:1px solid var(--line);margin-top:6px;padding-top:6px"><span>Total</span><strong id="edu-gender-total" style="margin-left:auto">—</strong></div>
       </div>
     </div>
+    <div class="edu-jenjang-gender" id="edu-jenjang-gender" style="flex:1;min-height:0;overflow:hidden"></div>
+    <p class="note" id="edu-gender-note" style="margin-top:6px">Sumber: rekap Dapodik per sekolah.</p>
   </div>
 </div>
 <div class="insight warn" id="edu-insight">Data diambil dari rekap Dapodik Kemendikdasmen RI Semester Ganjil 2026/2027. SMA, SMK, dan SLB berada di bawah kewenangan Dinas Pendidikan Provinsi Jawa Tengah, bukan Dinas Pendidikan dan Kebudayaan Kab. Wonogiri.</div>

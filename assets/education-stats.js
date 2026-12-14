@@ -70,11 +70,27 @@
   put("edu-perempuan", totalGender > 0 ? fmt(perempuan) : "—");
   put("edu-gender-total", totalGender > 0 ? fmt(totalGender) : "—");
   if (el("edu-gender-note") && totalGender > 0) {
-    var pct = (laki / totalGender) * 100;
     el("edu-gender-note").textContent =
-      "Laki-laki " + pct.toFixed(1) + "% · Perempuan " + (100 - pct).toFixed(1) +
-      "% · dari " + fmt(g.sekolah || 0) + " sekolah" +
-      (g.gagal ? " (" + fmt(g.gagal) + " gagal diambil)" : "");
+      "Bar kiri = laki-laki, kanan = perempuan · rekap Dapodik per sekolah.";
+  }
+
+  // Mini bar komposisi gender per jenjang
+  var jg = el("edu-jenjang-gender");
+  if (jg) {
+    var byJ = g.byJenjang || {};
+    var order = ["PAUD", "SD", "SMP", "SMA", "SMK", "SLB", "PKBM", "SKB"];
+    var lines = order.filter(function (j) { return byJ[j]; }).map(function (j) {
+      var l = Number(byJ[j].lakiLaki) || 0;
+      var p = Number(byJ[j].perempuan) || 0;
+      var t = l + p;
+      var pl = t ? (l / t) * 100 : 0;
+      var pp = t ? (p / t) * 100 : 0;
+      return '<div class="edu-gender-line" title="' + j + ': ' + fmt(l) + ' laki-laki, ' + fmt(p) + ' perempuan">' +
+        '<span>' + j + '</span>' +
+        '<div class="edu-gender-bar"><i class="l" style="width:' + pl.toFixed(1) + '%"></i><i class="p" style="width:' + pp.toFixed(1) + '%"></i></div>' +
+        '<span class="edu-gender-num"><b>' + pl.toFixed(0) + '%</b> / ' + pp.toFixed(0) + '%</span></div>';
+    });
+    jg.innerHTML = lines.join("");
   }
 
   // Komposisi sekolah per kecamatan
