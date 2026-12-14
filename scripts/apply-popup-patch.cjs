@@ -71,10 +71,12 @@ function applyPopupPatchToHtml(html) {
   const jatengIdx = matches.findIndex((m) => m[0].includes('data-label="Capaian IKD Jawa Tengah"'));
 
   if (coverIdx >= 0 && jatengIdx > coverIdx + 1) {
+    // Urutan source sekarang sudah final (Pembuka → Statistik → Komposisi
+    // Kecamatan → Capaian IKD Jateng). Jangan pindahkan slide IKD ke posisi 2:
+    // dulu dipakai untuk "highlight slide 2", tapi sekarang merusak urutan
+    // statistik yang baru ditambahkan pengguna.
     const coverHtml = matches[coverIdx][0];
-    const jatengHtml = matches[jatengIdx][0];
-    html = html.replace(jatengHtml, "");
-    html = html.replace(coverHtml, `${coverHtml}\n${jatengHtml}`);
+    void coverHtml;
 
     // Perbarui nomor urut <div class="slide-no">XX / YY</div> pada setiap slide
     const reordered = [...html.matchAll(slideRe)];

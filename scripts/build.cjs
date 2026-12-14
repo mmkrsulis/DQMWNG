@@ -17,7 +17,7 @@ const assets = fs
   .filter((p) => /\.(css|js)$/.test(p))
   .map((p) => "assets/" + p);
 
-for (const p of ["index.html", ...assets, "data/monitoring.js", "data/education-stats.js", "data/ikd-details.js", "data/speaker-notes.js"]) {
+for (const p of ["index.html", "speaker-notes-window.html", ...assets, "data/monitoring.js", "data/education-stats.js", "data/ikd-details.js", "data/speaker-notes.js"]) {
   fs.mkdirSync(path.dirname(path.join(out, p)), { recursive: true });
   fs.copyFileSync(p, path.join(out, p));
 }

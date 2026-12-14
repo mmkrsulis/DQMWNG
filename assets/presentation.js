@@ -85,12 +85,12 @@
 
     if (e.key === "ArrowRight" || e.key === "PageDown") {
       e.preventDefault();
-      showSlide(1);
+      showSlideDelta(1);
       return;
     }
     if (e.key === "ArrowLeft" || e.key === "PageUp") {
       e.preventDefault();
-      showSlide(-1);
+      showSlideDelta(-1);
       return;
     }
     if (e.key === "Escape" && fullscreenMode) {
@@ -329,37 +329,36 @@
   }
 
   // ============================================================
-  // 5. SLIDE NAVIGATION FROM PARENT WINDOW
+  // 5. SLIDE NAVIGATION
   // ============================================================
-  function showSlide(delta) {
+  // showSlide() di index.html sudah menerima INDEX ABSOLUT dan dipakai
+  // tombol prev/next. Jangan ditimpa — presentation.js hanya menyediakan
+  // pembantu delta dan meneruskan broadcast ke jendela presenter.
+  function broadcastSlide(index) {
+    try {
+      const channel = new BroadcastChannel("dqmwng-presenter");
+      channel.postMessage({ type: "navigate-slide", slide: index + 1 });
+      channel.close();
+    } catch (e) {}
+  }
+
+  function showSlideDelta(delta) {
     const allSlides = document.querySelectorAll(".slide");
     const total = allSlides.length;
     let currentIndex = 0;
-
-    const hash = window.location.hash || "";
-    const match = hash.match(/slide-(\d+)/);
-    if (match) {
-      currentIndex = parseInt(match[1], 10) - 1;
-    }
-
-    const newIndex = Math.max(0, Math.min(total - 1, currentIndex + delta));
-    window.location.hash = `slide-${newIndex + 1}`;
-
-    const slides = document.querySelectorAll(".slide");
-    slides.forEach((s, i) => {
-      s.classList.toggle("active", i === newIndex);
-    });
-
-    try {
-      const channel = new BroadcastChannel("dqmwng-presenter");
-      channel.postMessage({ type: "navigate-slide", slide: newIndex + 1 });
-    } catch (e) {}
-
-    const footlabel = document.querySelector(".footlabel");
-    if (footlabel) {
-      footlabel.textContent = `${String(newIndex + 1).padStart(2, "0")} / ${total} · ${slides[newIndex].dataset.label || ""}`;
-    }
+    const match = (window.location.hash || "").match(/slide-(\d+)/);
+    if (match) currentIndex = Math.max(0, Math.min(total - 1, parseInt(match[1], 10) - 1));
+    const target = Math.max(0, Math.min(total - 1, currentIndex + delta));
+    // Panggil fungsi navigasi utama di index.html (index absolut) agar
+    // state slideIndex, foot-label, progress bar, dan hash tetap sinkron.
+    if (typeof window.showSlide === "function") window.showSlide(target);
   }
+
+  // index.html memancarkan 'slidechange' setiap kali slide berganti —
+  // gunakan itu untuk menyinkronkan jendela presenter.
+  window.addEventListener("slidechange", (e) => {
+    broadcastSlide(Number(e.detail) || 0);
+  });
 
   // ============================================================
   // 6. INITIALIZATION
@@ -385,7 +384,8 @@
 
   window.toggleFullscreen = toggleFullscreen;
   window.openSpeakerNotes = openSpeakerNotes;
-  window.showSlide = showSlide;
+  window.showSlideDelta = showSlideDelta;
+  // sengaja tidak menimpa window.showSlide — itu fungsi navigasi absolut di index.html
 
   if (IS_PRESENTER) {
     setTimeout(openSpeakerNotes, 500);
