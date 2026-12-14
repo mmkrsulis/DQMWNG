@@ -26,7 +26,7 @@
       }
       fullscreenMode = true;
       hideScrollbar(true);
-      attachKeyboardListeners(true);
+      document.body.classList.add("stealth-mode");
     } else {
       if (document.exitFullscreen) {
         document.exitFullscreen();
@@ -35,7 +35,7 @@
       }
       fullscreenMode = false;
       hideScrollbar(false);
-      attachKeyboardListeners(false);
+      document.body.classList.remove("stealth-mode");
     }
   }
 
@@ -54,91 +54,49 @@
   // ============================================================
   // 3. KEYBOARD LISTENERS (RAHASIA)
   // ============================================================
-  function attachKeyboardListeners(isFullscreen) {
-    const handler = (e) => {
-      if (
-        e.target.tagName === "INPUT" ||
-        e.target.tagName === "TEXTAREA" ||
-        e.target.tagName === "SELECT" ||
-        e.target.isContentEditable
-      ) {
-        return;
-      }
-
-      if (e.key === "Shift" && e.key !== " previousKey") {
-        previousKey = "Alt";
-        return;
-      }
-
-      previousKey = null;
-      setTimeout(() => { previousKey = null; }, 100);
-
-      if (e.key === "T" && previousKey !== "T") {
-        e.preventDefault();
-        toggleFullscreen();
-        previousKey = null;
-        return;
-      }
-
-      if (e.key === "T" && previousKey !== "T") {
-        e.preventDefault();
-        openSpeakerNotes();
-        previousKey = null;
-        return;
-      }
-
-      if (
-        (e.key === "ArrowRight" || e.key === "PageDown") &&
-        !isFocusOnInput()
-      ) {
-        e.preventDefault();
-        showSlide(1);
-        return;
-      }
-
-      if (
-        (e.key === "ArrowLeft" || e.key === "PageUp") &&
-        !isFocusOnInput()
-      ) {
-        e.preventDefault();
-        showSlide(-1);
-        return;
-      }
-
-      if (e.key === "Escape" && fullscreenMode) {
-        e.preventDefault();
-        toggleFullscreen();
-        return;
-      }
-    };
-
-    let previousKey = null;
-    let focusTimer = null;
-
-    function isFocusOnInput() {
-      const focused = document.activeElement;
-      const isInput =
-        focused.tagName === "INPUT" ||
-        focused.tagName === "TEXTAREA" ||
-        focused.tagName === "SELECT";
-      return isInput;
-    }
-
-    document.addEventListener("keydown", handler);
+  function isFocusOnInput() {
+    const focused = document.activeElement;
+    return focused && (
+      focused.tagName === "INPUT" ||
+      focused.tagName === "TEXTAREA" ||
+      focused.tagName === "SELECT" ||
+      focused.isContentEditable
+    );
   }
 
-  let shiftTimeout = null;
-  let previousKey = null;
+  // Satu handler global untuk semua shortcut. Alt+F11 dan Alt+S
+  // sengaja dipilih agar tidak bentrok dengan shortcut browser (F11, Ctrl+S).
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Shift") {
-      clearTimeout(shiftTimeout);
-      shiftTimeout = setTimeout(() => { previousKey = "Alt"; }, 50);
+    if (isFocusOnInput()) return;
+
+    // Alt+F11 — toggle fullscreen "stealth" (semua UI di layar utama hilang)
+    if (e.altKey && e.key === "F11") {
+      e.preventDefault();
+      toggleFullscreen();
+      return;
     }
-  });
-  document.addEventListener("keyup", (e) => {
-    if (e.key === "Shift") {
-      clearTimeout(shiftTimeout);
-      previousKey = null;
+
+    // Alt+S — buka / fokuskan jendela Speaker Notes
+    if (e.altKey && (e.key === "s" || e.key === "S")) {
+      e.preventDefault();
+      openSpeakerNotes();
+      return;
+    }
+
+    if (e.key === "ArrowRight" || e.key === "PageDown") {
+      e.preventDefault();
+      showSlide(1);
+      return;
+    }
+    if (e.key === "ArrowLeft" || e.key === "PageUp") {
+      e.preventDefault();
+      showSlide(-1);
+      return;
+    }
+    if (e.key === "Escape" && fullscreenMode) {
+      e.preventDefault();
+      toggleFullscreen();
+      return;
     }
   });
 
@@ -188,7 +146,9 @@
     }
 
     // Build minimal HTML with data embedded as script variables
-    const notesJSON = JSON.stringify(notesData).replace(/["']/g, '\\"'); // escape for HTML script
+    // JSON.stringify sudah menghasilkan literal JS yang valid; hanya Need
+    // mengamankan "</script" agar tidak mengakhiri tag script lebih awal.
+    const notesJSON = JSON.stringify(notesData).replace(/<\/script/gi, "<\\/script");
     const currentSlideNum = currentSlide || "1";
     const totalSlidesNum = totalSlides || 39;
 
@@ -298,7 +258,7 @@
           }
 
           function updateSlideDisplay() {
-            document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
+            document.getElementById("slideInfo").textContent = "Slide " + currentSlide + " dari " + totalSlides;
             const titleEl = document.getElementById("notesTitle");
             const noteEl = document.getElementById("notesBody");
 
