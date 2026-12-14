@@ -28,6 +28,8 @@
     <button class="control-btn" id="nextSlide">Next →</button>
     <button class="control-btn" id="copyNotes">Salin Kode JS</button>
     <button class="control-btn" id="exportNotes">Export</button>
+    <button class="control-btn" id="importNotes">Import</button>
+    <input type="file" id="fileImport" style="display:none;" accept=".json">
   </div>
   <div class="notes-section" id="notesSection">
     <h2 id="notesTitle">—</h2>
@@ -77,7 +79,41 @@
     };
     
     document.getElementById("exportNotes").onclick = () => {
-      alert("Ekspor naskah akan dilakukan dari jendela induk.");
+      const blob = new Blob([JSON.stringify(notesData, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "speaker-notes-dqmwng.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    };
+
+    document.getElementById("importNotes").onclick = () => {
+      document.getElementById("fileImport").click();
+    };
+
+    document.getElementById("fileImport").onchange = (event) => {
+      const file = event.target.files[0];
+      if (!file) return;
+      
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const importedData = JSON.parse(e.target.result);
+          // Merge with existing data or replace current slide
+          notesData.currentSlide = Math.max(1, Math.min(totalSlides, notesData.currentSlide || 1));
+          notesData.totalSlides = totalSlides;
+          
+          // Update current slide display
+          currentSlide = notesData.currentSlide;
+          updateSlideDisplay();
+          
+          alert("Naskah berhasil diimpor!");
+        } catch (error) {
+          alert("Format file tidak valid: " + error.message);
+        }
+      };
+      reader.readAsText(file);
     };
   </script>
 </body></html>

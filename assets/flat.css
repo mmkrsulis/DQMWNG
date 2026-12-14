@@ -1,5 +1,5 @@
-/* ==========================================================================
-   FLAT EDITORIAL THEME (rujukan: html-ppt-skill — swiss-grid / minimal-white)
+﻿/* ==========================================================================
+   FLAT EDITORIAL THEME (rujukan: html-ppt-skill â€” swiss-grid / minimal-white)
    Dasar bersih: tanpa gradien, tanpa bayangan, tanpa kartu bergaris tepi warna.
    Warna pop dipakai pada angka besar, blok statistik, insight, dan badge.
    Lapisan ini harus dimuat terakhir setelah adaptive-layout.css.
@@ -210,6 +210,19 @@ html[data-theme] body .slide .authority-card.kemenag:not(#flat) {
 html[data-theme] body .slide .county-kpis article:nth-child(4n+4):not(#flat),
 html[data-theme] body .slide .source-grid .card:nth-child(4n+4):not(#flat) {
   background: var(--lilac) !important;
+}
+
+/* Rotasi ringan cover kpi agar tidak monoton */
+.slide.active .cover-kpis {
+  overflow: hidden;
+  
+  mask-size: 100% 100%;
+}
+.slide.active .cover-kpis .mini-kpi {
+  
+  mask-size: 100% 100%;
+  transform: none;
+  margin: 4px;
 }
 
 html[data-theme] body .slide .source-grid .card:nth-child(4n+1):not(#flat) {
@@ -517,7 +530,7 @@ html[data-theme] body .slide .impact-symbol:not(#flat) {
   line-height: 1.1;
 }
 
-/* -------------------------------------------------------- 10. Slide 2 · IKD */
+/* -------------------------------------------------------- 10. Slide 2 Â· IKD */
 html[data-theme] body .slide .ikd-official-hero:not(#flat) {
   background: var(--paper) !important;
   border: 1px solid var(--line) !important;
@@ -658,7 +671,7 @@ html[data-theme] body .shortcut:not(#flat) {
 
 /* ---------------------------------------------------------- 14. Gerak minimal
    Elemen yang punya animasi masuk (cardPopUp, staggerRise) tidak ikut
-   diblokir di sini — blok ini hanya untuk komponen statis. */
+   diblokir di sini â€” blok ini hanya untuk komponen statis. */
 html[data-theme] body .slide.active
   :is(
     .quality-card,
@@ -726,7 +739,7 @@ html[data-theme] body .tablewrap b:not(#flat):not(.rose):not(.bad):not(.warn):no
   color: var(--ink) !important;
 }
 
-/* ------------------------------------ 16. Tema gelap — paksa warna hardcode */
+/* ------------------------------------ 16. Tema gelap â€” paksa warna hardcode */
 /* Beberapa gaya inline di index.html memakai putih/mint terang & biru tua
    secara hardcode; di tema gelap itu menghasilkan teks terang di latar
    terang (atau sebaliknya). Paksa ke token tema. */

@@ -17,9 +17,15 @@ const assets = fs
   .filter((p) => /\.(css|js)$/.test(p))
   .map((p) => "assets/" + p);
 
-for (const p of ["index.html", ...assets, "data/monitoring.js", "data/ikd-details.js"]) {
+for (const p of ["index.html", ...assets, "data/monitoring.js", "data/education-stats.js", "data/ikd-details.js", "data/speaker-notes.js"]) {
   fs.mkdirSync(path.dirname(path.join(out, p)), { recursive: true });
   fs.copyFileSync(p, path.join(out, p));
+}
+
+// Salin assets presentation.js
+if (!fs.existsSync(path.join(out, "assets/presentation.js"))) {
+  fs.mkdirSync(path.dirname(path.join(out, "assets/presentation.js")), { recursive: true });
+  fs.copyFileSync("assets/presentation.js", path.join(out, "assets/presentation.js"));
 }
 
 // Salin snapshot ATS live untuk aset ats-live.js

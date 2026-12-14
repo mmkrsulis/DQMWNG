@@ -1,6 +1,6 @@
 // Presentation Mode & Speaker Notes for DQMWNG
 // — Fitur Fullscreen "Stealth" + Presenter View terpisepai
-// — Aktifkan dengan: Shift+P / F5 (fullscreen) atau ?presenter=1 di URL
+// — Aktifkan dengan: Alt+F11 (fullscreen) atau Alt+S (Speaker Notes) atau ?presenter=1 di URL
 // — Semua tombol/indikator di layar utama HILANG (Zero UI Footprint)
 
 (function () {
@@ -66,21 +66,21 @@
       }
 
       if (e.key === "Shift" && e.key !== " previousKey") {
-        previousKey = "Shift";
+        previousKey = "Alt";
         return;
       }
 
       previousKey = null;
       setTimeout(() => { previousKey = null; }, 100);
 
-      if (e.key === "P" && previousKey === "Shift") {
+      if (e.key === "T" && previousKey !== "T") {
         e.preventDefault();
         toggleFullscreen();
         previousKey = null;
         return;
       }
 
-      if (e.key === "N" && previousKey === "Shift") {
+      if (e.key === "T" && previousKey !== "T") {
         e.preventDefault();
         openSpeakerNotes();
         previousKey = null;
@@ -132,7 +132,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.key === "Shift") {
       clearTimeout(shiftTimeout);
-      shiftTimeout = setTimeout(() => { previousKey = "Shift"; }, 50);
+      shiftTimeout = setTimeout(() => { previousKey = "Alt"; }, 50);
     }
   });
   document.addEventListener("keyup", (e) => {

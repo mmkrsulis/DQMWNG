@@ -163,6 +163,11 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
   function prepExport(){
     injectPrintStyle();
     root.classList.add("printing-deck");
+    // Pastikan setiap slide memiliki page-break-after:always untuk 1 slide per halaman PDF
+    document.querySelectorAll(".slide").forEach(slide => {
+      slide.style.pageBreakAfter = "always";
+      slide.style.breakAfter = "page";
+    });
     prevTheme = root.dataset.theme || "light";
     root.dataset.theme = "light";
     const lv = document.getElementById("level-filter")?.value || "all";
@@ -182,7 +187,7 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
   window.addEventListener("afterprint", restoreExport);
   function runExport(pdf){
     prepExport();
-    if(pdf) showPdfToast("Pilih Save as PDF pada jendela cetak untuk mengunduh semua 40 slide.");
+    if(pdf) showPdfToast("Pilih Save as PDF pada jendela cetak untuk mengunduh semua slide.");
     setTimeout(() => window.print(), pdf ? 200 : 50);
   }
   document.getElementById("export-pdf")?.addEventListener("click", () => runExport(true));
