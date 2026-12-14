@@ -360,6 +360,39 @@
     broadcastSlide(Number(e.detail) || 0);
   });
 
+  // Terima navigasi dari jendela speaker notes (tombol Next/Prev di sana).
+  try {
+    const presenterChannel = new BroadcastChannel("dqmwng-presenter");
+    presenterChannel.onmessage = (e) => {
+      const msg = e.data || {};
+      if (msg.type === "navigate-slide") {
+        const n = parseInt(msg.slide, 10);
+        if (!isNaN(n) && typeof window.showSlide === "function") {
+          window.showSlide(Math.max(0, n - 1));
+        }
+      }
+    };
+    // Beri tahu presenter posisi slide saat ini setelah jendela siap.
+    window.addEventListener("message", (e) => {
+      const msg = e.data || {};
+      if (msg.type === "navigate-slide absolute") {
+        const n = parseInt(msg.slide, 10);
+        if (!isNaN(n) && typeof window.showSlide === "function") {
+          window.showSlide(Math.max(0, n - 1));
+        }
+      }
+    });
+    // Fallback sinkronisasi antar-tab lewat localStorage (file:// & GitHub Pages).
+    window.addEventListener("storage", (e) => {
+      if (e.key === "dqmwng-presenter-slide" && e.newValue) {
+        const n = parseInt(e.newValue, 10);
+        if (!isNaN(n) && typeof window.showSlide === "function") {
+          window.showSlide(Math.max(0, n - 1));
+        }
+      }
+    });
+  } catch (e) {}
+
   // ============================================================
   // 6. INITIALIZATION
   // ============================================================

@@ -3,117 +3,208 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Speaker Notes · DQMWNG</title>
   <style>
-    body{font:15px system-ui;background:#0b1d30;color:#edf5ff;line-height:1.6;padding:20px max-width:800px;margin:auto}
-    .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid #4e9e99}
-    .header h1{font-size:1.5rem;margin:0;color:#fff}
-    .header .slide-indicator{color:#88c0d0;font-size:.9rem}
-    .controls{margin:24px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-    .control-btn{background:#163e55;color:#eafff9;border:1px solid #4e9e99;padding:10px 18px;border-radius:8px;font-size:.85rem}
+    :root{--bg:#0b1d30;--panel:#163347;--line:#4e9e99;--ink:#edf5ff;--muted:#9fc1d4;--teal:#7fe6d2}
+    *{box-sizing:border-box}
+    body{font:15px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:18px 20px 26px}
+    .wrap{max-width:820px;margin:auto}
+    .header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+    .header h1{font-size:1.35rem;margin:0;color:#fff}
+    .slide-indicator{color:var(--muted);font-size:.9rem;white-space:nowrap}
+    .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+    .control-btn{background:#163e55;color:#eafff9;border:1px solid var(--line);padding:9px 15px;border-radius:8px;font-size:.85rem;cursor:pointer}
     .control-btn:hover{background:#1a506e}
-    .notes-section{background:#163347;border-radius:12px;padding:20px;margin:20px 0;line-height:1.6}
-    .notes-section h2{color:#7fccd4;margin-top:0;font-size:1.2rem}
-    .placeholder{background:#1e3c4b;border:1px solid #356f64;padding:8px 12px;margin:8px 0;color:#8ae2e3;font-family:monospace;font-size:.9rem}
+    .control-btn.primary{background:#0e6d6b;border-color:#53c9b8}
+    .notes-section{background:var(--panel);border-radius:12px;padding:18px 20px;margin:14px 0;line-height:1.65}
+    .notes-section h2{color:var(--teal);margin:0 0 10px;font-size:1.2rem}
+    .notes-section p{margin:8px 0}
+    .placeholder{background:#1e3c4b;border:1px solid #356f64;padding:8px 12px;margin:8px 0;color:#8ae2e3;font-family:ui-monospace,monospace;font-size:.9rem}
     .live-value{color:#b5e3d8;font-weight:600}
-    .footer{margin-top:24px;padding-top:20px;border-top:1px solid #4e9e99;color:#88c0d0;font-size:.8rem;display:flex;justify-content:space-between}
-    .nav-btn{background:transparent;border:none;color:#91b8cb;font-size:1.5rem;cursor:pointer}
-    .nav-btn:hover{color:#a5c9e2}
+    .footer{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .footer-actions{display:flex;gap:8px}
+    .status{font-size:.75rem;color:var(--muted);margin-left:auto}
+    @media(max-width:600px){.header{flex-direction:column;align-items:flex-start}}
   </style>
 </head><body>
+<div class="wrap">
   <div class="header">
     <h1>Speaker Notes · DQMWNG</h1>
-    <div class="slide-indicator" id="slideInfo">Slide 1 dari 39</div>
+    <div class="slide-indicator" id="slideInfo">Slide 1</div>
   </div>
   <div class="controls">
-    <button class="control-btn" id="prevSlide">← Prev</button>
-    <button class="control-btn" id="nextSlide">Next →</button>
-    <button class="control-btn" id="copyNotes">Salin Kode JS</button>
-    <button class="control-btn" id="exportNotes">Export</button>
-    <button class="control-btn" id="importNotes">Import</button>
-    <input type="file" id="fileImport" style="display:none;" accept=".json">
+    <button class="control-btn primary" id="prevSlide">← Prev</button>
+    <button class="control-btn primary" id="nextSlide">Next →</button>
+    <button class="control-btn" id="copyNotes">Salin Naskah</button>
+    <button class="control-btn" id="exportNotes">Export JSON</button>
+    <button class="control-btn" id="importNotes">Import JSON</button>
+    <input type="file" id="fileImport" style="display:none" accept=".json">
+    <span class="status" id="syncStatus">Terhubung ke presentasi</span>
   </div>
   <div class="notes-section" id="notesSection">
     <h2 id="notesTitle">—</h2>
-    <div id="notesBody">...</div>
+    <div id="notesBody">Memuat naskah…</div>
   </div>
   <div class="footer">
-    <span>WIB: <span id="wibClock">--:--</span> | <span id="presentTime">Dimulai: --:--</span></span>
-    <div>
+    <span>WIB: <span id="wibClock">--:--</span> · <span id="presentTime">Mulai: --:--</span></span>
+    <div class="footer-actions">
       <button class="control-btn" id="startStopWatch">Mulai</button>
       <button class="control-btn" id="resetWatch">Reset</button>
     </div>
   </div>
-  <script>
-    // This window will receive data from the parent via query parameters
-    // or via parent message. For now, show placeholder content.
-    // The actual data will be injected by the parent window.
-    
-    // Parse slide from query string
-    const urlParams = new URLSearchParams(window.location.search);
-    let currentSlide = parseInt(urlParams.get('slide') || '1');
-    const totalSlides = parseInt(urlParams.get('total') || '39');
-    
-    // Clamp slide value
-    currentSlide = Math.max(1, Math.min(totalSlides, currentSlide));
-    
-    document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
-    
-    // Note: Full speaker notes data injection would require
-    // the parent window to either embed data in the URL or
-    // send it via postMessage. For this fallback version,
-    // we show basic navigation functionality.
-    
-    document.getElementById("prevSlide").onclick = () => {
-      currentSlide = Math.max(1, currentSlide - 1);
-      document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
-      window.parent.postMessage({ type: "navigate-slide", slide: currentSlide }, "*");
-    };
-    
-    document.getElementById("nextSlide").onclick = () => {
-      currentSlide = Math.min(totalSlides, currentSlide + 1);
-      document.getElementById("slideInfo").textContent = `Slide ${currentSlide} dari ${totalSlides}`;
-      window.parent.postMessage({ type: "navigate-slide", slide: currentSlide }, "*");
-    };
-    
-    document.getElementById("copyNotes").onclick = () => {
-      alert("Naskah speaker akan disalin dari jendela induk.");
-    };
-    
-    document.getElementById("exportNotes").onclick = () => {
-      const blob = new Blob([JSON.stringify(notesData, null, 2)], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "speaker-notes-dqmwng.json";
-      a.click();
-      URL.revokeObjectURL(url);
-    };
+</div>
 
-    document.getElementById("importNotes").onclick = () => {
-      document.getElementById("fileImport").click();
-    };
+<script src="data/speaker-notes.js"></script>
+<script>
+(function(){
+  "use strict";
+  var params = new URLSearchParams(location.search);
+  var totalSlides = parseInt(params.get("total"), 10) || 42;
+  var currentSlide = Math.max(1, Math.min(totalSlides, parseInt(params.get("slide"), 10) || 1));
+  var notesData = window.speakerNotes || {};
+  var channel = null;
+  var emit = true;
 
-    document.getElementById("fileImport").onchange = (event) => {
-      const file = event.target.files[0];
-      if (!file) return;
-      
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          const importedData = JSON.parse(e.target.result);
-          // Merge with existing data or replace current slide
-          notesData.currentSlide = Math.max(1, Math.min(totalSlides, notesData.currentSlide || 1));
-          notesData.totalSlides = totalSlides;
-          
-          // Update current slide display
-          currentSlide = notesData.currentSlide;
-          updateSlideDisplay();
-          
-          alert("Naskah berhasil diimpor!");
-        } catch (error) {
-          alert("Format file tidak valid: " + error.message);
-        }
-      };
-      reader.readAsText(file);
+  try { channel = new BroadcastChannel("dqmwng-presenter"); }
+  catch(e) { document.getElementById("syncStatus").textContent = "Sinkronisasi tidak tersedia"; }
+
+  function el(id){ return document.getElementById(id); }
+
+  function noteFor(n){
+    return notesData["slide-" + n] || notesData[n] || null;
+  }
+
+  function updateDisplay(){
+    el("slideInfo").textContent = "Slide " + currentSlide + " / " + totalSlides;
+    var note = noteFor(currentSlide);
+    if(!note){
+      el("notesTitle").textContent = "Slide " + currentSlide;
+      el("notesBody").innerHTML = "<em>Naskah belum disiapkan untuk slide ini.</em>";
+      return;
+    }
+    el("notesTitle").textContent = note.title || "Slide " + currentSlide;
+    var text = String(note.notes || "");
+    // Sisipkan nilai live dari jendela utama bila tersedia.
+    try {
+      if(window.opener && window.opener.__presentationLiveData){
+        var live = window.opener.__presentationLiveData;
+        (note.placeholders || []).forEach(function(p){
+          if(live[p.key] !== undefined) text = text.replace(new RegExp(String(p.pattern), "g"), live[p.key]);
+        });
+      }
+    } catch(e) {}
+    el("notesBody").innerHTML = text.split("\n").filter(Boolean).map(function(line){
+      return "<p>" + line + "</p>";
+    }).join("");
+  }
+
+  function go(n, broadcast){
+    var next = Math.max(1, Math.min(totalSlides, n));
+    if(next === currentSlide && broadcast !== true) return;
+    currentSlide = next;
+    updateDisplay();
+    // Simpan ke localStorage agar slide utama bisa mengikuti lewat event
+    // 'storage' — bekerja baik di file:// maupun GitHub Pages.
+    try { localStorage.setItem("dqmwng-presenter-slide", String(currentSlide)); } catch(e) {}
+    if(broadcast !== false && channel){
+      emit = false;
+      channel.postMessage({ type:"navigate-slide", slide: currentSlide });
+      setTimeout(function(){ emit = true; }, 60);
+    }
+    try {
+      if(window.opener) window.opener.postMessage({ type:"navigate-slide absolute", slide: currentSlide }, "*");
+    } catch(e) {}
+  }
+
+  el("prevSlide").onclick = function(){ go(currentSlide - 1); };
+  el("nextSlide").onclick = function(){ go(currentSlide + 1); };
+  document.addEventListener("keydown", function(e){
+    if(e.target && ["INPUT","TEXTAREA","SELECT"].indexOf(e.target.tagName) >= 0) return;
+    if(e.key === "ArrowRight"){ e.preventDefault(); go(currentSlide + 1); }
+    if(e.key === "ArrowLeft"){ e.preventDefault(); go(currentSlide - 1); }
+  });
+
+  if(channel){
+    channel.onmessage = function(e){
+      var msg = e.data || {};
+      if(msg.type === "navigate-slide" && emit){
+        var n = parseInt(msg.slide, 10);
+        if(!isNaN(n)) go(n, false);
+      }
+      if(msg.type === "live-data-updated"){
+        updateDisplay();
+      }
     };
-  </script>
+  }
+  window.addEventListener("message", function(e){
+    var msg = e.data || {};
+    if(msg.type === "navigate-slide"){
+      var n = parseInt(msg.slide, 10);
+      if(!isNaN(n)) go(n, false);
+    }
+  });
+
+  el("copyNotes").onclick = function(){
+    var note = noteFor(currentSlide);
+    var text = note ? (note.title + "\n\n" + note.notes) : "";
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ alert("Naskah slide " + currentSlide + " disalin."); })
+        .catch(function(){ alert("Gagal menyalin naskah."); });
+    } else alert("Clipboard tidak tersedia.");
+  };
+
+  el("exportNotes").onclick = function(){
+    var blob = new Blob([JSON.stringify(notesData, null, 2)], { type:"application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = "speaker-notes-dqmwng.json"; a.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 1500);
+  };
+
+  el("importNotes").onclick = function(){ el("fileImport").click(); };
+  el("fileImport").onchange = function(e){
+    var file = e.target.files && e.target.files[0];
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(ev){
+      try {
+        var imported = JSON.parse(ev.target.result);
+        if(!imported || typeof imported !== "object") throw new Error("Format bukan objek");
+        notesData = imported;
+        window.speakerNotes = imported;
+        updateDisplay();
+        alert("Naskah berhasil diimpor.");
+      } catch(err) { alert("Format file tidak valid: " + err.message); }
+    };
+    reader.readAsText(file);
+  };
+
+  // Jam & stopwatch
+  function tick(){
+    el("wibClock").textContent = new Date().toLocaleTimeString("id-ID", { hour12:false });
+  }
+  setInterval(tick, 1000); tick();
+
+  var running = false, timer = null, start = 0, offset = 0;
+  function paint(){
+    el("wibClock").textContent = new Date(Date.now() - offset).toLocaleTimeString("id-ID", { hour12:false });
+  }
+  function loop(){
+    if(!running) return;
+    offset = Date.now() - start;
+    paint();
+    timer = setTimeout(loop, 1000);
+  }
+  el("startStopWatch").onclick = function(){
+    if(!running){ running = true; start = Date.now() - offset; el("startStopWatch").textContent = "Pause"; el("presentTime").textContent = "Mulai: " + new Date().toLocaleTimeString("id-ID", { hour12:false }); loop(); }
+    else { running = false; clearTimeout(timer); el("startStopWatch").textContent = "Lanjut"; }
+  };
+  el("resetWatch").onclick = function(){
+    running = false; clearTimeout(timer); offset = 0;
+    el("startStopWatch").textContent = "Mulai";
+    el("presentTime").textContent = "Mulai: --:--";
+    tick();
+  };
+
+  updateDisplay();
+})();
+</script>
 </body></html>
