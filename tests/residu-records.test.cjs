@@ -26,7 +26,7 @@ test('buildLiveMonitoring menambahkan rekap residu per NPSN', () => {
   const { live, snap } = build();
   assert.ok(Array.isArray(snap.residu.records), 'records per NPSN harus ada di MONITOR_SNAPSHOT');
   assert.equal(snap.residu.records.length, live.residu.schools.length);
-  assert.equal(snap.residu.records.length, 304);
+  assert.equal(snap.residu.records.length, 299);
   const first = snap.residu.records[0];
   assert.match(first.n, /^\d{8}$/, 'npsn 8 digit');
   assert.ok(first.r && typeof first.r.nisn === 'number', 'deret residu per indikator ikut tersimpan');

@@ -109,6 +109,9 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
             max-height: none !important;
             overflow: visible !important;
           }
+          /* Satu slide = satu halaman A4 landscape. Tinggi dikunci dan
+             overflow disembunyikan agar konten (termasuk tabel scroll)
+             tidak meluber ke halaman berikutnya. */
           html.printing-deck .slide,
           html.printing-deck .slide.active {
             position: static !important;
@@ -119,11 +122,11 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
             opacity: 1 !important;
             transform: none !important;
             animation: none !important;
-            overflow: visible !important;
+            overflow: hidden !important;
             width: 100% !important;
-            height: auto !important;
-            min-height: 185mm !important;
-            max-height: none !important;
+            height: 194mm !important;
+            min-height: 194mm !important;
+            max-height: 194mm !important;
             padding: 8mm 10mm !important;
             margin: 0 !important;
             box-sizing: border-box !important;
@@ -139,6 +142,9 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
           html.printing-deck .slide-inner {
             max-width: 100% !important;
             margin: auto 0 !important;
+            height: 100% !important;
+            min-height: 0 !important;
+            overflow: hidden !important;
           }
           html.printing-deck .ikd-official-score strong {
             background: none !important;
@@ -149,11 +155,13 @@ const achievement=document.querySelector('.ikd-achievement');if(achievement){ach
             width: var(--target) !important;
             animation: none !important;
           }
+          /* Area scroll tidak diperluas saat cetak: cukup yang muat di
+             satu halaman landscape. Sisanya sengaja tidak dicetak. */
           html.printing-deck .tablewrap,
           html.printing-deck .report-table,
           html.printing-deck .ranking-table {
-            max-height: none !important;
-            overflow: visible !important;
+            max-height: 118mm !important;
+            overflow: hidden !important;
           }
         }
       `;
