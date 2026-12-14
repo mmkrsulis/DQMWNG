@@ -22,6 +22,12 @@
     .footer{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
     .footer-actions{display:flex;gap:8px}
     .status{font-size:.75rem;color:var(--muted);margin-left:auto}
+    .editor{background:var(--panel);border-radius:12px;padding:18px 20px;margin:14px 0}
+    .editor label{display:block;font-size:.8rem;color:var(--muted);margin:10px 0 6px}
+    .editor input,.editor textarea{width:100%;background:#0e2438;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit;resize:vertical}
+    .editor input:focus,.editor textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+    .editor-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+    .hint{font-size:.75rem;color:var(--muted)}
     @media(max-width:600px){.header{flex-direction:column;align-items:flex-start}}
   </style>
 </head><body>
@@ -33,6 +39,8 @@
   <div class="controls">
     <button class="control-btn primary" id="prevSlide">← Prev</button>
     <button class="control-btn primary" id="nextSlide">Next →</button>
+    <button class="control-btn" id="editNotes">✎ Edit Naskah</button>
+    <button class="control-btn" id="resetNotes">↺ Reset Bawaan</button>
     <button class="control-btn" id="copyNotes">Salin Naskah</button>
     <button class="control-btn" id="exportNotes">Export JSON</button>
     <button class="control-btn" id="importNotes">Import JSON</button>
@@ -42,6 +50,17 @@
   <div class="notes-section" id="notesSection">
     <h2 id="notesTitle">—</h2>
     <div id="notesBody">Memuat naskah…</div>
+  </div>
+  <div class="editor" id="editor" style="display:none">
+    <label for="editTitle">Judul slide</label>
+    <input id="editTitle" type="text" placeholder="Judul naskah">
+    <label for="editBody">Naskah narasi (satu paragraf per baris)</label>
+    <textarea id="editBody" rows="14" placeholder="Tulis naskah di sini…"></textarea>
+    <div class="editor-actions">
+      <button class="control-btn primary" id="saveEdit">✓ Simpan</button>
+      <button class="control-btn" id="cancelEdit">Batal</button>
+      <span class="hint" id="editHint">Tersimpan otomatis di browser ini</span>
+    </div>
   </div>
   <div class="footer">
     <span>WIB: <span id="wibClock">--:--</span> · <span id="presentTime">Mulai: --:--</span></span>
@@ -59,9 +78,20 @@
   var params = new URLSearchParams(location.search);
   var totalSlides = parseInt(params.get("total"), 10) || 42;
   var currentSlide = Math.max(1, Math.min(totalSlides, parseInt(params.get("slide"), 10) || 1));
+  var STORAGE_KEY = "dqmwng-speaker-notes";
   var notesData = window.speakerNotes || {};
+  // Editan pengguna di browser ini menggantikan naskah bawaan.
+  try {
+    var saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) notesData = JSON.parse(saved);
+  } catch(e) {}
   var channel = null;
   var emit = true;
+
+  function persistNotes(){
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(notesData)); }
+    catch(e) { alert("Gagal menyimpan ke browser: " + e.message); }
+  }
 
   try { channel = new BroadcastChannel("dqmwng-presenter"); }
   catch(e) { document.getElementById("syncStatus").textContent = "Sinkronisasi tidak tersedia"; }
@@ -142,6 +172,46 @@
     }
   });
 
+  // ----- Edit naskah -----
+  function openEditor(){
+    var note = noteFor(currentSlide) || { title:"", notes:"" };
+    el("editTitle").value = note.title || "";
+    el("editBody").value = note.notes || "";
+    el("notesSection").style.display = "none";
+    el("editor").style.display = "block";
+    el("editHint").textContent = "Slide " + currentSlide + " · tersimpan di browser ini";
+    el("editTitle").focus();
+  }
+  function closeEditor(){
+    el("editor").style.display = "none";
+    el("notesSection").style.display = "block";
+  }
+  el("editNotes").onclick = openEditor;
+  el("cancelEdit").onclick = closeEditor;
+  el("saveEdit").onclick = function(){
+    var title = el("editTitle").value.trim();
+    var body = el("editBody").value.trim();
+    if(!title && !body){ alert("Judul atau naskah tidak boleh kosong keduanya."); return; }
+    var existing = noteFor(currentSlide) || {};
+    notesData["slide-" + currentSlide] = {
+      title: title || existing.title || ("Slide " + currentSlide),
+      notes: body,
+      placeholders: existing.placeholders || []
+    };
+    persistNotes();
+    closeEditor();
+    updateDisplay();
+    alert("Naskah slide " + currentSlide + " tersimpan.");
+  };
+  el("resetNotes").onclick = function(){
+    if(!confirm("Kembalikan seluruh naskah ke versi bawaan? Editan Anda akan hilang.")) return;
+    try { localStorage.removeItem(STORAGE_KEY); } catch(e) {}
+    notesData = window.speakerNotes || {};
+    closeEditor();
+    updateDisplay();
+    alert("Naskah dikembalikan ke versi bawaan.");
+  };
+
   el("copyNotes").onclick = function(){
     var note = noteFor(currentSlide);
     var text = note ? (note.title + "\n\n" + note.notes) : "";
@@ -170,8 +240,10 @@
         if(!imported || typeof imported !== "object") throw new Error("Format bukan objek");
         notesData = imported;
         window.speakerNotes = imported;
+        persistNotes();
+        closeEditor();
         updateDisplay();
-        alert("Naskah berhasil diimpor.");
+        alert("Naskah berhasil diimpor dan disimpan di browser.");
       } catch(err) { alert("Format file tidak valid: " + err.message); }
     };
     reader.readAsText(file);

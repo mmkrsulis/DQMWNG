@@ -1,0 +1,314 @@
+CATATAN PEMATERI
+KUALITAS DATA PENDIDIKAN KABUPATEN WONOGIRI
+Bahan pendamping paparan kepada Dinas Pendidikan Kabupaten Semarang
+
+TUJUAN CATATAN
+Dokumen ini berisi alur bicara untuk mendampingi 42 slide. Gunakan sebagai pegangan, bukan untuk dibacakan kata demi kata. Sampaikan dengan gaya diskusi antardinas: terbuka, praktis, dan berbasis pengalaman pengelolaan data.
+
+CATATAN PENTING SEBELUM PAPARAN
+1. Angka pada materi merupakan potret data bertanggal, bukan angka real-time:
+   - IKD dan DQM: 8 Desember 2026.
+   - Residu VervalPD: 13 Desember 2026.
+   - Statistik pendidikan: Semester Ganjil 2026/2027.
+2. Tegaskan berulang kali bahwa IKD dan DQM adalah dua instrumen berbeda. Jangan membandingkan skor keduanya seolah-olah satu skala.
+3. IKD wilayah Wonogiri 88,20% adalah skor resmi wilayah. Rata-rata IKD sekolah pada tabel analisis adalah ukuran lain.
+4. DQM yang belum dievaluasi bukan berarti gagal atau datanya salah.
+5. Angka agregat dipakai untuk menentukan fokus pendampingan. Keputusan terhadap sekolah tetap harus melihat profil, indikator, dokumen, kewenangan, dan kondisi sebenarnya.
+6. Bila ada angka yang berubah setelah tanggal pengambilan data, arahkan peserta untuk mengecek sumber resmi terbaru.
+
+PEMBUKAAN (SEBELUM SLIDE 1)
+“Terima kasih sudah berkenan berkunjung ke Kabupaten Wonogiri. Pada kesempatan ini kami ingin berbagi praktik sederhana dalam membaca dan memanfaatkan data pendidikan. Yang kami tampilkan bukan hanya capaian angka, tetapi bagaimana data itu kami gunakan untuk memetakan masalah, menentukan prioritas pembinaan, dan mengarahkan sekolah ke aplikasi sumber yang tepat. Tentu ini masih terus berkembang, dan kami juga ingin bertukar pengalaman dengan teman-teman dari Kabupaten Semarang.”
+
+SLIDE 1 — KUALITAS DATA PENDIDIKAN KABUPATEN WONOGIRI
+Inti: Perkenalkan dashboard/pusat informasi yang menyatukan gambaran IKD, DQM, statistik pendidikan, dan akses pemeriksaan sekolah.
+Narasi:
+“Ini adalah halaman pembuka alat bantu analisis kualitas data pendidikan Wonogiri. Pengguna bisa mencari sekolah menggunakan NPSN atau nama sekolah, kemudian melihat profil, skor, dan panduan penanganan. Pada snapshot 8 Desember 2026, skor IKD resmi wilayah tercatat 88,20% dan peringkat pertama dari 35 kabupaten/kota di Jawa Tengah. Rata-rata DQM sekolah naungan kabupaten 94,20. Dua angka ini tidak untuk dibandingkan langsung karena sumber, komponen, dan cara pengukurannya berbeda.”
+Sorot: 1.769 sekolah dalam data DQM kabupaten; 746 SD; 910 PAUD; 34 SMP pada ringkasan halaman pembuka; 33 indikator DQM.
+Transisi: “Sebelum masuk ke kualitas data, kita lihat dulu skala dan kewenangan layanan pendidikannya.”
+
+SLIDE 2 — STATISTIK PENDIDIKAN KABUPATEN WONOGIRI
+Inti: Memahami besaran data menurut kewenangan.
+Narasi:
+“Data pendidikan tidak semuanya berada dalam satu kewenangan. Di sini kami pisahkan naungan kabupaten—PAUD, SD, SMP, dan nonformal—dengan naungan provinsi—SMA, SMK, dan SLB. Pada semester ganjil 2026/2027, data menampilkan 1.785 satuan pendidikan naungan kabupaten dengan 119.913 peserta didik, serta 76 satuan pendidikan naungan provinsi dengan 34.260 peserta didik. Pemisahan ini penting supaya pembinaan dan tindak lanjut tidak salah alamat.”
+Sorot: tabel jenjang, jumlah sekolah, peserta didik, guru, tendik, dan komposisi peserta didik.
+Catatan: jumlah agregat dapat berbeda dari cakupan IKD/DQM karena sumber dan cakupan pengukuran berbeda.
+
+SLIDE 3 — SEKOLAH MENURUT KECAMATAN DAN JENJANG
+Inti: Data sekolah membantu melihat pemerataan akses dan konteks wilayah.
+Narasi:
+“Slide ini memperlihatkan persebaran satuan pendidikan per kecamatan dan jenjang. Dari 25 kecamatan, ada 14 kecamatan tanpa SMA Negeri, 18 tanpa SMK Negeri, dan 9 kecamatan tidak memiliki keduanya. Informasi seperti ini memberi konteks saat membaca kebutuhan layanan. Tidak adanya sekolah negeri pada jenjang tertentu bukan otomatis berarti tidak ada layanan sama sekali, karena perlu melihat juga sekolah swasta dan akses ke wilayah sekitar.”
+Sorot: tabel kecamatan dan komposisi PAUD sampai nonformal.
+Transisi: “Setelah melihat sebaran layanan, kita masuk ke salah satu ukuran kualitas data yang bersifat resmi.”
+
+SLIDE 4 — WONOGIRI PERINGKAT 1 DI JAWA TENGAH
+Inti: Tampilkan capaian IKD resmi dan ruang perbaikannya.
+Narasi:
+“Berdasarkan rekap IKD resmi per 8 Desember 2026, Wonogiri berada di peringkat pertama dari 35 kabupaten/kota dengan nilai 88,20%. Namun peringkat bukan alasan untuk berhenti melakukan pembenahan. Jika dilihat komponennya, kelengkapan 91,82%, validitas 86,49%, dan kemutakhiran 86,88%. Validitas merupakan komponen terendah sehingga menjadi salah satu fokus pembinaan.”
+Tekankan: capaian wilayah adalah hasil agregat; sekolah tetap perlu melihat komponen dan objek data masing-masing.
+Jangan menyebut peringkat sebagai ukuran tunggal keberhasilan.
+
+SLIDE 5 — MENGAPA DATA PENDIDIKAN PENTING?
+Inti: Hubungkan data dengan layanan publik.
+Narasi:
+“Data bukan sekadar kewajiban pengisian aplikasi. Data peserta didik membantu memastikan siapa yang harus dilayani. Data guru dan rombongan belajar membantu membaca kebutuhan tenaga pendidik. Data sarana prasarana membantu melihat kondisi fasilitas dan kebutuhan perbaikan. Ketika data benar, analisis lebih dapat dipercaya dan keputusan layanan menjadi lebih terarah.”
+Tekankan: data merupakan salah satu bahan pertimbangan kebijakan; satu indikator DQM tidak otomatis menentukan bantuan untuk sekolah.
+
+SLIDE 6 — TUJUAN DAN URUTAN PEMBAHASAN
+Inti: Jelaskan alur kerja yang ingin dibangun.
+Narasi:
+“Alurnya sederhana: temukan sekolah, pahami hasil evaluasinya, perbaiki melalui aplikasi sumber, lalu verifikasi kembali. Kita tidak berhenti pada daftar sekolah dengan skor rendah. Setiap sekolah diharapkan pulang dengan satu atau dua masalah prioritas, tahu aplikasi yang digunakan, siapa penanggung jawabnya, dan kapan diperiksa ulang.”
+Ajak peserta mengikuti urutan ini saat praktik.
+
+SLIDE 7 — PERBEDAAN IKD DAN DQM
+Inti: Ini slide kunci; pastikan audiens memahami perbedaan.
+Narasi:
+“IKD atau Indeks Kualitas Data adalah nilai resmi dari dashboard IKD Dapodik. Komponennya tiga: kelengkapan, validitas, dan kemutakhiran. Sementara DQM atau Data Quality Monitoring menampilkan hasil evaluasi indikator sekolah dengan status lolos, gagal, atau belum dievaluasi. Pada data yang kami olah, DQM dibaca melalui empat dimensi: kelengkapan, koherensi, keunikan, dan validitas.”
+“Jadi skor IKD tidak dihitung dari DQM. Angka 88,20% dan 94,20 tidak boleh dikurangkan atau dipakai untuk menyimpulkan kualitas naik atau turun. Kita harus membaca definisi, cakupan, dan tanggal datanya.”
+Transisi: “Berikut kerangka resmi IKD yang menjadi dasar pemeriksaan objek data.”
+
+SLIDE 8 — PENGUKURAN IKD DAPODIK
+Inti: Tiga komponen dan tujuh objek.
+Narasi:
+“Dalam kerangka IKD, ada tiga komponen penilaian: kelengkapan, validitas, dan kemutakhiran. Penilaian diterapkan pada tujuh objek: sekolah, pendidik dan tenaga kependidikan, peserta didik, rombongan belajar, tanah, bangunan, dan ruang. Dengan kerangka ini, pemeriksaan tidak hanya berpusat pada identitas sekolah atau peserta didik, tetapi juga menyentuh data sarana prasarana.”
+Penjelasan ringkas:
+- Kelengkapan: apakah elemen yang dipersyaratkan sudah diisi.
+- Validitas: apakah nilainya benar, unik, dan konsisten.
+- Kemutakhiran: apakah data sudah diperbarui pada semester berjalan.
+
+SLIDE 9 — INDIKATOR KUALITAS DATA SEKOLAH
+Inti: Identitas dan informasi pokok sekolah.
+Narasi:
+“Pada objek sekolah, contoh kelengkapan meliputi email, nomor telepon, SK izin, tanggal SK, koordinat, alamat, nama yayasan untuk sekolah swasta, waktu penyelenggaraan, serta data kepala sekolah. Setelah terisi, nilainya juga harus valid. Jadi mengisi kolom saja belum cukup; format, kesesuaian dokumen, dan kondisi aktual perlu diperiksa.”
+Catatan: slide memuat daftar subindikator. Tidak perlu membacakan satu per satu; tunjukkan bahwa setiap elemen mempunyai aspek kelengkapan dan validitas.
+
+SLIDE 10 — INDIKATOR DATA PENDIDIK DAN TENDIK
+Inti: Data GTK harus lengkap dan didukung dokumen.
+Narasi:
+“Untuk pendidik dan tendik, unsur yang diperiksa antara lain tanggal lahir, NIK, NUPTK, NIP, kontak, SK pengangkatan, TMT, riwayat gaji berkala, kepangkatan, nama ibu kandung, NPWP, dan pendidikan formal. Dokumen riwayat kepegawaian perlu sesuai dengan data yang dicatat. Jika ada perbedaan, telusuri dokumen dan jalur pembaruan yang berwenang, jangan sekadar mengubah agar indikator lolos.”
+
+SLIDE 11 — INDIKATOR DATA PESERTA DIDIK
+Inti: Identitas peserta didik harus akurat.
+Narasi:
+“Pada peserta didik, yang diperiksa antara lain NIS, NIK, NISN, koordinat, tanggal dan tempat lahir, serta elemen tertentu seperti email dan nomor telepon untuk jenjang yang dipersyaratkan. Validitas juga melihat keunikan NIK/NISN, kesesuaian usia, dan ketentuan khusus peserta didik SLB. Untuk masalah identitas, sekolah harus mencocokkan dokumen yang sah dan menelusuri sumber resmi.”
+Tekankan privasi: jangan menyebarkan NIK atau NISN individu dalam forum terbuka.
+
+SLIDE 12 — INDIKATOR ROMBONGAN BELAJAR
+Inti: Keanggotaan dan kewajaran rombel.
+Narasi:
+“Di objek rombongan belajar, kelengkapan yang ditampilkan adalah anggota rombongan belajar. Validitas melihat jumlah peserta didik per rombel dan jumlah rombel per satuan pendidikan sesuai standar. Data rombel perlu menggambarkan kondisi pembelajaran yang sebenarnya, bukan hanya disusun untuk memenuhi angka.”
+Tambahkan: pembaruan data prasarana rombongan belajar mengikuti semester berjalan sebagaimana dicantumkan dalam materi.
+
+SLIDE 13 — INDIKATOR TANAH
+Inti: Legalitas dan kewajaran data tanah.
+Narasi:
+“Data tanah tidak cukup hanya mencantumkan nomor sertifikat. Perlu dilihat kewajaran luas lahan, kesesuaian luas tapak bangunan dengan luas tanah, format dan keunikan nomor sertifikat, luas lahan tersedia, serta status kepemilikan khusus sekolah negeri. Jika ada ketidaksesuaian, cek dokumen dan kondisi aset sebelum melakukan pembaruan.”
+
+SLIDE 14 — INDIKATOR BANGUNAN
+Inti: Relasi data bangunan dengan ruang.
+Narasi:
+“Setiap bangunan perlu terhubung dengan data ruang. Validitas melihat apakah luas tapak bangunan lebih besar daripada total luas ruang di lantai satu dan apakah kondisi kerusakan bangunan sesuai dengan akumulasi kondisi ruang. Artinya, data bangunan dan ruang harus saling masuk akal.”
+
+SLIDE 15 — INDIKATOR RUANG
+Inti: Kelengkapan ruang dan konsistensi ukuran.
+Narasi:
+“Objek ruang mencakup kepemilikan minimal satu ruang kelas, meja dan kursi, komputer di ruang komputer, buku perpustakaan, APE untuk PAUD, dimensi panjang-lebar, dan luas ruang. Validitas memeriksa hasil perkalian panjang dan lebar, kewajaran luas, posisi lantai, rasio ruang kelas terhadap rombel, serta konsistensi jumlah ruang dari semester sebelumnya. Pembaruan sarpras perlu mengikuti kondisi riil sekolah.”
+
+SLIDE 16 — CAKUPAN DATA IKD DAN DQM KABUPATEN
+Inti: Jumlah sekolah yang dinilai tidak persis sama.
+Narasi:
+“Pada tanggal pengambilan yang sama, data IKD tersedia untuk 1.765 sekolah, sedangkan data DQM mencakup 1.769 sekolah. Rata-rata DQM 94,20 dan ada 1.242 sekolah yang memiliki sedikitnya satu indikator gagal. Perbedaan jumlah sekolah ini perlu dipahami karena cakupan dan ketersediaan data masing-masing sumber tidak selalu sama.”
+“Skor resmi wilayah IKD tetap 88,20%. Tabel analisis sekolah menampilkan rata-rata sekolah yang datanya tersedia, bukan pengganti skor resmi wilayah. Indikator belum dievaluasi juga tidak boleh dianggap gagal.”
+
+SLIDE 17 — RATA-RATA IKD SEKOLAH MENURUT JENJANG
+Inti: Gunakan jenjang untuk mengarahkan pendampingan.
+Narasi:
+“Jika dilihat dari rata-rata nilai sekolah, PAUD 87,50% dari 910 sekolah, SD 89,04% dari 746 sekolah, dan SMP 88,76% dari 109 sekolah. Pada data ini, PAUD memiliki rata-rata terendah. Ini bisa menjadi salah satu dasar memilih fokus pendampingan, tetapi langkah berikutnya tetap memeriksa komponen dan sekolah satu per satu.”
+“Perlu dibedakan: angka ini adalah rata-rata IKD sekolah per jenjang, bukan skor IKD resmi wilayah.”
+
+SLIDE 18 — TIGA IKD TERTINGGI DAN SEPULUH TERENDAH
+Inti: Daftar peringkat sebagai pintu masuk pemeriksaan.
+Narasi:
+“Daftar ini membantu menemukan sekolah dengan nilai tinggi dan sekolah yang perlu ditelusuri lebih lanjut. Tiga nilai tertinggi yang ditampilkan adalah TK Dharma Wanita Kerjo Lor 1, SD Negeri 2 Kulurejo, dan TK Dharma Wanita Trukan. Pada sisi terendah, daftar menampilkan sekolah dengan nilai IKD paling rendah yang tersedia.”
+“Peringkat bukan untuk memberi label kepada sekolah. Gunakan sebagai daftar kerja untuk membuka profil, melihat komponen yang rendah, dan memahami penyebabnya. Jangan langsung menyimpulkan kondisi sekolah hanya dari satu angka.”
+
+SLIDE 19 — PRIORITAS KECAMATAN BERDASARKAN IKD
+Inti: Membaca pola wilayah, bukan hanya individu sekolah.
+Narasi:
+“Slide ini mengurutkan kecamatan dengan rata-rata IKD sekolah terendah. Batuwarno dan Jatiroto berada pada posisi awal daftar. Kolom DQM ditampilkan sebagai informasi tambahan mengenai hasil evaluasi di kecamatan yang sama. Jumlah sekolah yang memiliki nilai IKD dan DQM dapat berbeda, sehingga N pada kedua kolom tidak selalu sama.”
+“Informasi wilayah berguna untuk mengelompokkan pendampingan. Namun, jenis masalah tetap harus diperiksa di sekolah masing-masing.”
+
+SLIDE 20 — 50 SD DENGAN IKD TERENDAH
+Inti: Daftar operasional untuk tindak lanjut sekolah.
+Narasi:
+“Di sini tersedia daftar 50 SD dengan IKD terendah berdasarkan nilai resmi yang tersedia. Contoh teratas pada daftar ini adalah SD Negeri 1 Duren, SD Negeri 2 Sambirejo, SD Negeri 1 Waru, dan SD Negeri 1 Jeblogan. Nilai IKD dan DQM ditampilkan terpisah. Sekolah yang belum memiliki nilai IKD masih bisa dicari untuk melihat DQM dan profil Dapodik.”
+“Jangan mencampur daftar 50 SD terendah IKD dengan daftar 50 SD terendah DQM; keduanya memakai ukuran yang berbeda.”
+
+SLIDE 21 — CARA MEMBACA SKOR DAN STATUS DQM
+Inti: Pahami pembilang, penyebut, dan status.
+Narasi:
+“Contoh ini memperlihatkan 18 indikator lolos dari 19 indikator yang sudah dievaluasi, satu gagal, dan 14 belum dievaluasi. Skor contoh 94,7 mengikuti perbandingan indikator lolos terhadap indikator yang dievaluasi. Status lolos berarti sudah dinilai dan memenuhi aturan. Gagal berarti sudah dinilai tetapi belum memenuhi aturan. Belum dievaluasi berarti belum ada keputusan lolos atau gagal.”
+“Jadi jangan menganggap indikator yang belum dievaluasi sebagai kesalahan. Fokus tindak lanjut diarahkan pada indikator yang benar-benar gagal.”
+
+SLIDE 22 — DQM SEKOLAH NAUNGAN KABUPATEN
+Inti: Potret umum hasil evaluasi DQM.
+Narasi:
+“Untuk kelompok sekolah naungan kabupaten, data DQM mencakup 1.769 sekolah dengan rata-rata 94,20. Terdapat 1.947 kejadian indikator gagal. Angka 1.947 adalah jumlah kejadian indikator, bukan jumlah sekolah, karena satu sekolah bisa memiliki lebih dari satu indikator gagal. Distribusi kategori yang ditampilkan: 527 sangat baik, 1.173 baik, dan 69 cukup baik.”
+“Rata-rata ini merupakan rata-rata sederhana antar sekolah pada tanggal pengambilan data. Jenis indikator yang dinilai bisa berbeda menurut jenis sekolah.”
+
+SLIDE 23 — TEMUAN DQM YANG PERLU DITANGANI
+Inti: Temuan terbanyak dan aplikasi sumbernya.
+Narasi:
+“Enam temuan dengan jumlah sekolah gagal terbanyak pada seluruh naungan kabupaten adalah koherensi akreditasi 840 sekolah, kelengkapan foto profil 829, kelengkapan ID yayasan 233, email satuan pendidikan 133, validitas format email 133, dan nomor SK izin operasional 28.”
+“Slide ini juga mengarahkan aplikasi sumber: koherensi akreditasi ke Sispena; foto profil dan SK izin operasional ke Verval SP; ID yayasan ke Verval Yayasan; email ke Dapodik. Persentase dihitung dari sekolah yang dievaluasi pada indikator tersebut, bukan selalu dari seluruh sekolah.”
+“Pesan pentingnya: jangan memperbaiki semua masalah dari satu aplikasi. Temukan indikatornya, lalu masuk ke sumber yang tepat.”
+
+SLIDE 24 — HASIL DQM PADA 746 SD
+Inti: Fokus khusus jenjang SD.
+Narasi:
+“Pada kelompok 746 SD, rata-rata DQM tercatat 96,4. Sebanyak 412 SD masih memiliki sedikitnya satu indikator gagal, sedangkan 334 SD tidak memiliki indikator gagal pada indikator yang sudah dievaluasi. Dua temuan yang paling sering muncul adalah koherensi akreditasi pada 335 SD dan kelengkapan foto profil pada 156 SD.”
+“Angka ini menunjukkan bahwa rata-rata yang tinggi tetap bisa berjalan bersama adanya sekolah yang mempunyai temuan spesifik. Karena itu, rata-rata tidak boleh menggantikan pemeriksaan per sekolah.”
+
+SLIDE 25 — EMPAT DIMENSI DQM PADA SD
+Inti: Temukan dimensi yang paling membutuhkan perhatian.
+Narasi:
+“Rata-rata empat dimensi DQM untuk 746 SD adalah kelengkapan 97,9; koherensi 77,5; keunikan 100,0; dan validitas 99,5. Koherensi terlihat paling rendah. Koherensi memeriksa keselarasan antar data atau antar sumber. Salah satu temuan dominan adalah koherensi akreditasi.”
+“Jika ada perbedaan data akreditasi, jangan langsung mengubah data tanpa memeriksa rujukan resmi yang menjadi dasar.”
+
+SLIDE 26 — INDIKATOR DQM YANG PALING SERING GAGAL PADA SD
+Inti: Ubah statistik menjadi langkah pembinaan.
+Narasi:
+“Pada SD, koherensi akreditasi menjadi temuan paling banyak, yaitu 335 sekolah, disusul foto profil 156 sekolah. Temuan lain terkait nomor dan tanggal SK izin operasional serta email satuan pendidikan, dengan jumlah lebih kecil.”
+“Prioritas tindakannya: pertama, periksa kesesuaian akreditasi dengan sumber resmi; kedua, lengkapi foto profil pada layanan referensi satuan pendidikan; ketiga, cek nomor dan tanggal SK izin operasional serta dokumen pendukung. Masalah yang sering muncul bisa dibahas secara kolektif, tetapi perbaikannya tetap berdasarkan kondisi masing-masing sekolah.”
+
+SLIDE 27 — PRIORITAS KECAMATAN BERDASARKAN DQM SD
+Inti: Tentukan lokasi pendampingan yang efisien.
+Narasi:
+“Delapan kecamatan dengan rata-rata DQM SD terendah pada data ini dimulai dari Baturetno 93,0, Jatisrono 94,7, Bulukerto 94,9, dan Jatiroto 95,0. Angka dalam tanda kurung menunjukkan jumlah SD yang masuk perhitungan. Ini adalah rata-rata skor sekolah, bukan rata-rata indikator.”
+“Untuk pembinaan, lihat jumlah sekolah, cari indikator yang sama-sama gagal, kelompokkan kebutuhan, lalu verifikasi setelah pembaruan diproses.”
+
+SLIDE 28 — 50 SD SKOR DQM TERENDAH
+Inti: Daftar prioritas berbasis DQM, berbeda dari IKD.
+Narasi:
+“Daftar ini menunjukkan 50 SD dengan skor DQM terendah. Contoh yang tampil pada urutan awal adalah SD Negeri 1 Conto dan SD Negeri 2 Baturetno dengan skor 73,7 dan masing-masing lima indikator gagal. Berikutnya ada sekolah dengan skor 78,9 dan beberapa indikator gagal.”
+“Gunakan daftar untuk membuka indikator sekolah dan menentukan tindak lanjutnya. Jangan menyamakan urutan ini dengan daftar 50 SD terendah berdasarkan IKD pada slide sebelumnya.”
+
+SLIDE 29 — BATAS CAKUPAN DQM SEKOLAH
+Inti: DQM tidak menjawab semua persoalan data.
+Narasi:
+“Penting dipahami bahwa skor DQM yang ditampilkan tidak mencakup seluruh persoalan identitas peserta didik dan PTK. Pada data ini, sebagian indikator identitas peserta didik dan PTK belum dievaluasi. Karena itu, pemeriksaan NIK, NISN, kesesuaian Dukcapil, data induk GTK, dan proses NUPTK tetap harus dilakukan melalui layanan terkait.”
+“Jangan menyimpulkan bahwa data PD atau PTK sudah aman hanya karena skor DQM sekolah tinggi.”
+
+SLIDE 30 — REKAP RESIDU PESERTA DIDIK
+Inti: Gambaran masalah identitas dari rekap VervalPD.
+Narasi:
+“Rekap VervalPD per 13 Desember 2026 mencatat 299 satuan pendidikan yang muncul dalam rekap residu. Di antara jenis residu yang ditampilkan ada tempat lahir 277, NIK Dukcapil 238, residu validasi 187, NIK ganda 132, tanggal lahir 114, desa/kelurahan 111, ibu kandung 103, NISN 92, dan nama 82.”
+“Angka pada grafik adalah jumlah catatan per jenis residu, bukan jumlah anak unik. Satu peserta didik bisa muncul pada lebih dari satu jenis residu. Jadi batang tidak boleh dijumlahkan untuk menghasilkan total siswa bermasalah.”
+
+SLIDE 31 — FILTER RESIDU MENURUT JENJANG
+Inti: Gunakan filter untuk memfokuskan analisis.
+Narasi:
+“Pada halaman eksplorasi ini, residu dapat difilter menurut jenjang. Data hanya mencakup satuan pendidikan yang muncul dalam rekap residu, bukan seluruh sekolah. Perlu diingat juga tanggal DQM adalah 8 Desember, sedangkan rekap residu VervalPD 13 Desember 2026.”
+“Gunakan grafik untuk melihat jenis masalah yang perlu didalami, kemudian periksa rincian sekolah di VervalPD. Data agregat ini untuk menentukan pendampingan, bukan untuk mengambil tindakan terhadap identitas siswa tanpa verifikasi.”
+
+SLIDE 32 — BAGAIMANA OPERATOR MENUNTASKAN RESIDU PD?
+Inti: Prosedur aman dan berbasis dokumen.
+Narasi:
+“Langkahnya empat: identifikasi jenis residu; cocokkan bukti dengan dokumen kependudukan dan sumber resmi; lakukan perbaikan melalui Dapodik, manajemen sekolah, atau VervalPD sesuai jenis masalah dan kewenangan; lalu verifikasi hasil pemadanan dan sinkronisasi.”
+“Untuk NISN kosong, ganda, atau tidak sesuai, telusuri status dan riwayat sekolah terlebih dahulu. Untuk NIK tidak padan atau ganda, cocokkan NIK, nama, tempat dan tanggal lahir, serta data orang tua dengan dokumen kependudukan. Hindari membuat identitas baru atau mengubah data hanya agar lolos validasi.”
+Tekankan kerahasiaan NIK/NISN.
+
+SLIDE 33 — NUPTK TERBIT MELALUI DATA DAN BERKAS YANG VALID
+Inti: Dua jalur sesuai status PTK.
+Narasi:
+“Untuk NUPTK, pertama periksa apakah PTK sudah terdaftar di Verval PTK. Jika belum terdaftar, siapkan identitas, ijazah, dan SK pengangkatan atau penugasan sesuai status. Koordinasi jalurnya berbeda antara sekolah negeri dan swasta. Jika sudah terdaftar tetapi belum memiliki NUPTK, pastikan identitas dan NIK padan, data induk lengkap, kemudian ajukan melalui Verval PTK dengan berkas yang sesuai.”
+“Prasyarat yang ditampilkan antara lain NPSN aktif, NIK valid/padan, ijazah sesuai, dan SK/penugasan sesuai status. Status indikator NUPTK yang belum dievaluasi di DQM bukan berarti jumlah PTK yang belum memiliki NUPTK.”
+
+SLIDE 34 — 2.527 CATATAN ANAK TIDAK SEKOLAH
+Inti: Tunjukkan konteks layanan di luar skor kualitas data sekolah.
+Narasi:
+“Data ATS Wonogiri per 8 Desember 2026 mencatat 2.527 catatan, terdiri dari 596 DO, 1.129 lulus tidak melanjutkan, dan 802 belum pernah bersekolah. Data ini membantu mengarahkan koordinasi lintas wilayah untuk konfirmasi status pendidikan dan tindak lanjut bersama dinas serta perangkat desa atau kecamatan.”
+“Data ATS disajikan terpisah dan tidak memengaruhi perhitungan skor IKD maupun DQM. Angka ini merupakan catatan agregat, bukan daftar identitas anak untuk dibagikan.”
+
+SLIDE 35 — PERBANDINGAN DATA MENURUT NAUNGAN
+Inti: Jangan mencampur kewenangan dan ketersediaan indikator.
+Narasi:
+“Slide ini memberi konteks perbandingan data kabupaten, provinsi, dan Kemenag. Untuk naungan kabupaten, IKD tersedia pada 1.765 sekolah dengan rata-rata IKD sekolah 88,23% dan DQM 1.769 sekolah dengan rata-rata 94,20. Untuk provinsi, data DQM 76 sekolah dengan rata-rata 96,80; IKD belum tersedia pada rekap ini. Untuk Kemenag, DQM 185 sekolah dengan rata-rata 57,76; IKD juga belum tersedia.”
+“Nilai DQM tidak boleh dipakai untuk mengisi kekosongan IKD. Fokus pembinaan utama pada paparan ini adalah sekolah naungan kabupaten.”
+
+SLIDE 36 — LIMA SUMBER, CAKUPAN BERBEDA
+Inti: Jelaskan integrasi data dan tanggal snapshot.
+Narasi:
+“Analisis ini menggabungkan lima sumber: IKD resmi, DQM, master sekolah, residu peserta didik, dan ATS. Masing-masing mempunyai cakupan serta tanggal pengambilan berbeda. Karena itu, pencocokan dilakukan berdasarkan NPSN dan tanggal sumber harus selalu dicantumkan.”
+“Capaian IKD antarperiode juga tidak selalu dapat dibandingkan langsung karena variabel penilaian dapat disesuaikan pada setiap semester. Perubahan angka persentase belum tentu berarti kualitas data memburuk.”
+
+SLIDE 37 — PENCARIAN SEKOLAH DAN PEMERIKSAAN SUMBER
+Inti: Demo cara menggunakan alat bantu.
+Narasi:
+“Untuk praktik, kita mulai dari NPSN atau nama sekolah. Setelah hasil pencarian muncul, pastikan nama dan identitas sekolah sesuai. Di halaman ini tersedia dua jalur pemeriksaan yang berbeda: Profil Dapodik untuk identitas, rombel, peserta didik, PTK, dan sarpras; serta Profil DQM untuk skor, dimensi, dan indikator kualitas data.”
+Contoh yang ditampilkan: NPSN 20311621. Gunakan sekolah contoh atau sekolah yang disepakati peserta.
+Catatan demo: jangan menampilkan data pribadi peserta didik atau PTK di layar publik.
+
+SLIDE 38 — APLIKASI UNTUK MENINDAKLANJUTI TEMUAN
+Inti: Arahkan perbaikan ke aplikasi sumber.
+Narasi:
+“Prinsipnya, perbaikan dilakukan pada aplikasi atau layanan yang menjadi sumber data. Dapodik untuk data pokok seperti email, waktu penyelenggaraan, listrik, dan internet. Verval SP untuk foto profil, legalitas izin operasional, alamat, dan koordinat. Sispena untuk pemeriksaan konsistensi data akreditasi sesuai kewenangan. Verval Yayasan untuk identitas yayasan.”
+“Profil Sekolah Dapodik dapat dipakai untuk membandingkan data publik dengan kondisi aktual. Jika kendala memerlukan kewenangan dinas atau pusat, sekolah perlu mengoordinasikannya melalui jalur yang berlaku.”
+
+SLIDE 39 — PRAKTIK PEMERIKSAAN DATA SEKOLAH, 20 MENIT
+Inti: Ajak peserta melakukan praktik terstruktur.
+Narasi:
+“Kita praktik selama 20 menit. Lima menit pertama mencari sekolah dan memastikan NPSN, nama, serta kecamatan. Lima menit berikutnya membaca skor dan mencatat indikator gagal maupun belum dievaluasi. Lima menit ketiga menentukan aplikasi sumber dan dokumen yang diperlukan. Lima menit terakhir menyusun rencana tindak lanjut, penanggung jawab, dan target pemeriksaan ulang.”
+“Catatan minimal yang dibawa pulang: NPSN, indikator prioritas, aplikasi perbaikan, tindak lanjut, penanggung jawab, dan target verifikasi. Jangan mengubah data tanpa dokumen atau kewenangan yang tepat.”
+
+SLIDE 40 — RENCANA TINDAK LANJUT 30 HARI
+Inti: Pastikan paparan berujung pada pekerjaan yang terukur.
+Narasi:
+“Contoh rencana 30 hari dibagi menjadi empat tahap. Hari 1–7 pemetaan masalah dan penanggung jawab. Hari 8–14 perbaikan serta pelengkapan bukti pada aplikasi sumber. Hari 15–21 verifikasi status pemrosesan dan sinkronisasi. Hari 22–30 evaluasi hasil, membandingkan dengan kondisi awal, dan mencatat hambatan.”
+“Keberhasilan bukan hanya kenaikan skor. Ukuran yang lebih nyata adalah temuan gagal yang benar-benar sudah diperbaiki di sumber data dan dapat diverifikasi.”
+
+SLIDE 41 — DAFTAR PEMERIKSAAN SEBELUM TINDAK LANJUT
+Inti: Ringkas keluaran yang harus dimiliki setiap sekolah.
+Narasi:
+“Sebelum tindak lanjut, pastikan empat hal sudah jelas: posisi data sekolah, masalah utama yang benar-benar gagal, aplikasi yang tepat, dan waktu pemeriksaan ulang. Catat hasilnya supaya pembinaan tidak berhenti pada arahan lisan.”
+“Ingat, angka dalam paparan menggunakan IKD dan DQM per 8 Desember 2026. Untuk tindak lanjut sekarang, tetap cek sumber resmi terbaru.”
+
+SLIDE 42 — KLINIK TERBUKA DAN DISKUSI
+Inti: Tutup dengan ajakan berbagi dan membedah kasus nyata.
+Narasi:
+“Kita bisa mulai dari satu NPSN dan satu masalah data yang paling perlu diselesaikan. Silakan pilih sekolah atau indikator yang ingin didiskusikan. Harapannya, teman-teman tidak hanya membawa pulang gambaran capaian Wonogiri, tetapi juga alur kerja yang bisa disesuaikan dengan kondisi di Kabupaten Semarang.”
+Pertanyaan pemantik:
+- Apakah di Kabupaten Semarang sudah ada pemetaan IKD dan DQM per sekolah?
+- Bagaimana mekanisme menyampaikan temuan dari dashboard ke operator sekolah?
+- Indikator atau aplikasi sumber apa yang paling sering membutuhkan pendampingan?
+- Bagaimana dinas memantau apakah perbaikan benar-benar selesai?
+Penutup:
+“Terima kasih. Bagi kami, kualitas data bukan pekerjaan satu kali menjelang cut-off. Ini proses rutin yang membutuhkan kerja sama dinas, pengawas, kepala sekolah, dan operator. Tujuan akhirnya bukan sekadar skor yang baik, tetapi data yang dapat dipercaya untuk mendukung layanan pendidikan.”
+
+ALUR DEMO YANG DISARANKAN
+1. Buka halaman utama dan jelaskan perbedaan kartu IKD wilayah dan rata-rata DQM.
+2. Cari satu sekolah dengan NPSN yang disepakati.
+3. Buka Profil Dapodik untuk melihat sumber data pokok.
+4. Buka Profil DQM untuk melihat skor, dimensi, dan status indikator.
+5. Pilih satu indikator gagal, lalu tunjukkan aplikasi sumber yang disarankan.
+6. Susun tindak lanjut: bukti yang perlu dicek, pihak yang bertanggung jawab, dan waktu verifikasi.
+7. Tegaskan bahwa perubahan harus dilakukan di aplikasi sumber dan hasilnya dicek kembali setelah proses evaluasi/pembaruan.
+
+KALIMAT KUNCI YANG PERLU DIINGAT
+- “IKD dan DQM berbeda; jangan dibandingkan langsung.”
+- “Belum dievaluasi bukan berarti gagal.”
+- “Angka agregat membantu menentukan fokus, tetapi keputusan tetap berdasarkan pemeriksaan sekolah.”
+- “Satu sekolah bisa memiliki lebih dari satu indikator gagal.”
+- “Jumlah residu bukan jumlah anak unik.”
+- “Perbaikan dilakukan di aplikasi sumber yang tepat.”
+- “Jangan mengubah data hanya agar lolos validasi.”
+- “Keberhasilan adalah perbaikan yang terverifikasi, bukan sekadar kenaikan skor.”
+
+CATATAN JIKA DITANYA TENTANG REPLIKASI DI KABUPATEN SEMARANG
+Jawaban yang aman:
+“Pendekatan ini bisa diadaptasi, tetapi tidak harus menyalin seluruh dashboard atau indikator analisis Wonogiri. Langkah awalnya adalah menyepakati sumber data dan tanggal snapshot, memisahkan IKD dengan DQM, mencocokkan sekolah menggunakan NPSN, lalu menyusun daftar indikator gagal beserta aplikasi sumber dan mekanisme pendampingan. Setelah itu baru dibuat tampilan ringkas sesuai kebutuhan dinas.”
+Jika ditanya teknologi:
+“Alat bantu ini berfungsi sebagai lapisan analisis dan navigasi. Data tetap berasal dari sumber resmi yang dicantumkan. Jadi dashboard tidak menggantikan Dapodik, Verval SP, Sispena, VervalPD, atau layanan resmi lainnya.”
+Jika ditanya validitas angka:
+“Sampaikan tanggal snapshot dan sumber setiap dataset. Untuk keputusan operasional, kami selalu menganjurkan pengecekan ulang ke aplikasi resmi karena status dapat berubah setelah sinkronisasi atau evaluasi.”
+
+SELESAI
