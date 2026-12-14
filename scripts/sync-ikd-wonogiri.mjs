@@ -143,6 +143,20 @@ async function loadFromExistingJsonFallback(endpoint) {
   return null;
 }
 
+let cachedApiToken = null;
+async function getApiToken() {
+  if (cachedApiToken) return cachedApiToken;
+  const res = await fetch(`${BASE_URL}/env.js`, {
+    headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' },
+  });
+  if (!res.ok) throw new Error(`Gagal mengambil env.js: HTTP ${res.status}`);
+  const txt = await res.text();
+  const match = txt.match(/VITE_API_TOKEN:\s*"([^"]+)"/);
+  if (!match) throw new Error('VITE_API_TOKEN tidak ditemukan di env.js');
+  cachedApiToken = match[1];
+  return cachedApiToken;
+}
+
 async function fetchIkdData(endpoint, params = {}, referer = `${BASE_URL}/ikd`) {
   const url = new URL(`${BASE_URL}/api/${endpoint}`);
   for (const [key, val] of Object.entries(params)) {
@@ -157,6 +171,8 @@ async function fetchIkdData(endpoint, params = {}, referer = `${BASE_URL}/ikd`) 
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0',
   ];
 
+  const token = await getApiToken().catch(() => null);
+
   for (let i = 0; i < userAgents.length; i += 1) {
     const res = await fetch(url.toString(), {
       method: 'GET',
@@ -165,6 +181,7 @@ async function fetchIkdData(endpoint, params = {}, referer = `${BASE_URL}/ikd`) 
         'Accept-Language': 'id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7',
         'Referer': referer,
         'User-Agent': userAgents[i],
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
       },
     });
 
