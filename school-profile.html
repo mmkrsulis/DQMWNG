@@ -1,154 +1,264 @@
 <!DOCTYPE html>
-<html lang="id" dir="ltr">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IKD/DQM Wonogiri — Profil Sekolah</title>
-    <link rel="stylesheet" href="assets/dapo-design.css">
-    <link rel="stylesheet" href="assets/flat.css">
-    <script type="module" src="assets/normalization.js"></script>
-    <script type="module" src="assets/revision.js"></script>
-    <script type="module" src="assets/county.js"></script>
-    <script type="module" src="assets/popup-polish.js"></script>
-    <script type="module" src="data/ikd-details.js"></script>
-    <script type="module" src="assets/ats-live.js"></script>
-  </head>
-  <body>
-    <header class="topbar" id="chrome-peek">
-      <div class="logo">IKD/DQM Wonogiri</div>
-      <nav>
-        <a href="index.html">Kembali ke Presentasi</a>
-        <a href="?npsn=">Profil Sekolah</a>
-      </nav>
-    </header>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>IKD/DQM Wonogiri — Profil Sekolah</title>
+<style>
+  :root{
+    --paper:#f4f8fc;--ink:#10303f;--sub:#587382;--line:#d0dee4;--teal:#008f93;--blue:#097ab5;
+    --radius:12px;--shadow:0 6px 20px #13374c14;
+    font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);min-height:100vh}
+  header.top{background:#06a99f;color:#fff;padding:14px 3vw;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  header.top h1{font-size:1.05rem;margin:0;letter-spacing:-.01em}
+  header.top nav{display:flex;gap:8px;flex-wrap:wrap}
+  header.top a{color:#fff;text-decoration:none;background:#ffffff22;border:1px solid #ffffff55;padding:7px 12px;border-radius:8px;font-size:.82rem;font-weight:700}
+  header.top a:hover{background:#ffffff33}
+  main{max-width:1240px;margin:0 auto;padding:20px 3vw 60px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin-bottom:16px}
+  .hero{background:#0d2438;color:#eaf4f9}
+  .hero .eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#7fd1c8;margin:0 0 6px}
+  .hero h2{font-size:clamp(1.4rem,3vw,2.2rem);margin:0 0 10px;letter-spacing:-.02em}
+  .badges{display:flex;gap:7px;flex-wrap:wrap}
+  .badge,.pill{display:inline-flex;padding:5px 11px;border-radius:100px;font-size:.78rem;font-weight:700}
+  .badge{background:#134a5e;color:#bfe9ff;border:1px solid #2a6b80}
+  .pill{background:#ffffff1a;color:#e6f2f8;border:1px solid #ffffff33}
+  .badge.good{background:#0d3d33;color:#8ff0d2;border-color:#1f6b58}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}
+  .tile{background:#122f45;border:1px solid #2a4a61;border-radius:12px;padding:14px}
+  .tile strong{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+  .tile span{font-size:.74rem;color:#9db8c9;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+  .tile .accent{color:#7fe3d4}.tile .mid{color:#f4cf8a}.tile .lowc{color:#f0a08f}
+  h3.sec{font-size:1rem;margin:0 0 4px}
+  .sub{color:var(--sub);font-size:.82rem;margin:0 0 14px}
+  .tablewrap{overflow:auto;border:1px solid var(--line);border-radius:10px}
+  table{border-collapse:collapse;width:100%;font-size:.85rem;min-width:640px}
+  th,td{padding:9px 12px;border-bottom:1px solid #e8eff2;text-align:left}
+  th{background:#e6f4f4;color:#155064;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .score{display:inline-flex;align-items:center;gap:8px;min-width:130px}
+  .score b{width:52px;text-align:right;font-variant-numeric:tabular-nums}
+  .bar{flex:1;height:8px;border-radius:99px;background:#e3ecef;overflow:hidden;min-width:56px}
+  .bar i{display:block;height:100%;border-radius:99px}
+  .low{background:linear-gradient(90deg,#d8685d,#f0a08f)}
+  .mid{background:linear-gradient(90deg,#e0a63f,#f4cf8a)}
+  .high{background:linear-gradient(90deg,#0aa596,#62d9c4)}
+  .na{color:#8aa0ac;font-style:italic}
+  .residu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px}
+  .residu-cell{padding:10px 12px;border:1px solid #bdd3e3;border-radius:10px;background:#eef7fc}
+  .residu-cell.bad{background:#fdf0f0;border-color:#e7b4ad}
+  .residu-cell .lb{font-size:.72rem;color:var(--sub);font-weight:700}
+  .residu-cell .vl{font-size:1.1rem;font-weight:800;font-variant-numeric:tabular-nums}
+  .residu-cell .vl.ok{color:#1fad7e}.residu-cell .vl.bad{color:#ef4343}
+  .note{color:var(--sub);font-size:.75rem;line-height:1.6}
+  .error{display:none}
+  .error.show{display:block}
+  .empty-note{color:var(--sub)}
+  @media(max-width:640px){ header.top nav a{flex:1;text-align:center} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Profil Sekolah · IKD/DQM Wonogiri</h1>
+    <div class="meta" style="font-size:.78rem;opacity:.92" id="snapshot">Snapshot per sekolah</div>
+  </div>
+  <nav>
+    <a href="analisis.html">← Halaman Analisis</a>
+    <a href="index.html">Kembali ke Presentasi</a>
+  </nav>
+</header>
 
-    <main class="content">
-      <!-- School profile section -->
-      <section id="school-profile" style="display:none; margin:20px 0;">
-        <div style="background:#0d2438;border:1px solid #537087;border-radius:24px;padding:25px; margin-bottom:20px;">
-          <h1 id="profile-name" style="font-size:clamp(1.35rem,2.5vw,2.4rem);letter-spacing:-.04em;margin:0 0 10px 0;">—</h1>
-          <div id="profile-meta" style="display:flex;gap:7px;flex-wrap:wrap;"></div>
-        </div>
-        <div id="profile-grid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:20px 0;"></div>
-        <div id="residu-section" style="margin-top:20px;"></div>
-      </section>
+<main>
+  <div class="panel error" id="error-box">
+    <h3 class="sec" id="error-title">NPSN tidak ditemukan</h3>
+    <p class="sub" id="error-text"></p>
+    <p class="sub">Buka <a href="analisis.html">Halaman Analisis</a> lalu klik tombol Profil pada sekolah yang diinginkan.</p>
+  </div>
 
-      <!-- In-depth section -->
-      <section id="in-depth" style="display:none;margin:20px 0;"></section>
+  <div id="profile-wrap" style="display:none">
+    <section class="panel hero">
+      <p class="eyebrow">Profil Sekolah</p>
+      <h2 id="profile-name">—</h2>
+      <div class="badges" id="profile-meta"></div>
+      <div class="tiles" id="profile-tiles"></div>
+    </section>
 
-      <!-- Slide area -->
-      <div id="slide-area"></div>
-    </main>
+    <section class="panel">
+      <h3 class="sec">Rincian IKD per objek</h3>
+      <p class="sub" id="ikd-sub">Skor 0–100 per komponen (kelengkapan, validitas, kemutakhiran) dan total.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr>
+            <th>Objek</th><th class="num">Kelengkapan</th><th class="num">Validitas</th><th class="num">Kemutakhiran</th><th class="num">Total objek</th>
+          </tr></thead>
+          <tbody id="ikd-rows"></tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:10px">“—” berarti belum tersedia untuk objek tersebut, bukan skor 0.</p>
+    </section>
 
-    <script type="module">
-      // Resolve NPSN from query string
-      const urlParams = new URLSearchParams(window.location.search);
-      let npsnFromQuery = urlParams.get('npsn');
-      if (!npsnFromQuery) {
-        // fallback: use first school
-        const first = CLINIC_SCHOOLS?.[0];
-        if (first) npsnFromQuery = String(first.n).padStart(8, '0');
-      }
-      const targetNpsn = (npsnFromQuery || '').trim().toUpperCase();
+    <section class="panel" id="residu-panel">
+      <h3 class="sec">Residu VervalPD</h3>
+      <div id="residu-body"><p class="empty-note">Memuat…</p></div>
+    </section>
+  </div>
 
-      // Initialize CLINIC_BY_NPSN if needed
-      if (typeof CLINIC_BY_NPSN === 'undefined') {
-        const S = window.MONITOR_SNAPSHOT?.schools || {};
-        CLINIC_BY_NPSN = new Map([...Object.values(window.MONITOR_SNAPSHOT.master),...S].map(s=>[s.n,s]));
-        CLINIC_SCHOOLS = [...CLINIC_BY_NPSN.values()];
-      }
+  <footer class="note" style="margin-top:6px">
+    Sumber: snapshot IKD/DQM per sekolah dari dashboard resmi (bukan data real-time).
+    Klik “Halaman Analisis” untuk melihat peringkat sekolah per komponen dan objek.
+  </footer>
+</main>
 
-      // Render profile
-      function renderProfile(sch) {
-        const profile = document.getElementById('school-profile');
-        const grid = document.getElementById('profile-grid');
-        const meta = document.getElementById('profile-meta');
-        const residuSection = document.getElementById('residu-section');
+<script src="data/monitoring.js"></script>
+<script src="data/ikd-details.js"></script>
+<script src="data/ikd-analysis.js"></script>
+<script>
+(function () {
+  "use strict";
+  function el(id) { return document.getElementById(id); }
+  function fmt(v, d) {
+    if (v === null || v === undefined || isNaN(v)) return "—";
+    return Number(v).toLocaleString("id-ID", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
+  }
+  function kelas(v) { return v < 60 ? "low" : v <= 85 ? "mid" : "high"; }
+  function scoreCell(v) {
+    if (v === null || v === undefined || isNaN(v)) return '<span class="na">—</span>';
+    return '<span class="score"><b>' + fmt(v, 2) + '</b><span class="bar"><i class="' + kelas(v) + '" style="width:' + Math.max(1, Math.min(100, v)) + '%"></i></span></span>';
+  }
+  function fieldsFor(target) {
+    var M = window.MONITOR_SNAPSHOT || {};
+    var schools = M.schools || {};
+    var master = M.master || {};
+    var ana = null;
+    var A = window.IKD_ANALYSIS;
+    if (A && Array.isArray(A.sekolah)) {
+      ana = A.sekolah.find(function (s) { return String(s.n) === target; }) || null;
+    }
+    var sch = schools[target] || null;
+    var mst = master[target] || null;
+    var det = (window.ikdDetails && window.ikdDetails[target]) || null;
+    return { M: M, sch: sch, mst: mst, ana: ana, det: det, anaRaw: A || null };
+  }
 
-        profile.style.display = 'block';
+  var params = new URLSearchParams(window.location.search);
+  var raw = (params.get("npsn") || "").trim().toUpperCase();
+  var target = raw;
+  if (target && !fieldsFor(target).sch && !fieldsFor(target).mst && !fieldsFor(target).ana) {
+    var padded = target.padStart(8, "0");
+    if (fieldsFor(padded).sch || fieldsFor(padded).mst || fieldsFor(padded).ana) target = padded;
+  }
 
-        // Meta
-        meta.innerHTML = [
-          `<span class="badge">NPSN ${sch.n}</span>`,
-          `<span class="pill">${sch.level}</span>`,
-          `<span class="pill">${sch.district}</span>`,
-          `<span class="pill">Pembina: ${AUTH_LABEL[authorityOf(sch)]}</span>`,
-          `<span class="badge good">DQM ${window.MONITOR_SNAPSHOT.dqmDates?.[sch.n] || sch.computed || "Belum tersedia"}</span>`
-        ].join(' ');
+  function showError(title, text) {
+    el("error-title").textContent = title;
+    el("error-text").textContent = text;
+    el("error-box").className = "panel error show";
+    el("profile-wrap").style.display = "none";
+  }
 
-        // Metrics grid
-        const score = sch.score ?? 0;
-        grid.innerHTML = [
-          `<div class="metric-tile"><strong class="accent">${dec(score,1)}</strong><span>Skor DQM</span></div>`,
-          `<div class="metric-tile"><strong>${sch.evaluated ?? '-'}</strong><span>Dievaluasi</span></div>`,
-          `<div class="metric-tile"><strong class="${score >= 70 ? 'accent' : 'rose'}">${dec((sch.pass ?? 0),1)}</strong><span>Lolos</span></div>`,
-          `<div class="metric-tile"><strong class="${score < 70 ? 'rose' : 'accent'}">${dec((sch.fail ?? 0),1)}</strong><span>Gagal</span></div>`,
-          `<div class="metric-tile"><strong class="goldtext">${dec((sch.unevaluated ?? 0),1)}</strong><span>Belum dievaluasi</span></div>`
-        ].join('');
+  if (!raw) {
+    showError("Belum ada NPSN dipilih", "Halaman profil membutuhkan parameter ?npsn=. Pilih sekolah dari Halaman Analisis terlebih dahulu.");
+    return;
+  }
 
-        // Residui block
-        const residu = window.MONITOR_SNAPSHOT.residu;
-        let residuHtml = '';
-        if (residu && Array.isArray(residu.records)) {
-          const rr = residu.records.find(r => String(r.npsn || r.n || '').trim().toUpperCase() === sch.n);
-          if (rr) {
-            const rkeys = ['nisn','nik_dukcapil','nik_ganda','nama','tempat_lahir','tanggal_lahir','ibu_kandung','desa_kelurahan','residu_validasi'];
-            const labels = residu.labels || rkeys;
-            const vals = rkeys.map(k => Number(rr.r && rr.r[k] || 0));
-            const totalFlags = vals.reduce((a,b)=>a+b,0);
-            const snap = residu.snapshot;
-            const eyeLbl = snap ? ` · rekap per ${snap.split('-').reverse().join('/')}` : '';
-            let cells = labels.map((lb,i)=>`<div style="padding:8px 10px;border:1px solid #bdd3e3;border-radius:10px;background:${vals[i]>0?'#fdf0f0':'#eef7fc'}"><div style="font-size:.72rem;opacity:.75">${lb}</div><strong style="font-size:1.05rem;color:${vals[i]>0?'#ef4343':'#1fad7e}'}>${vals[i]}</strong></div>`).join('');
-            residuHtml = `<span class="eyebrow">Residu VervalPD${eyeLbl}</span><h3 style="margin:2px 0 0;font-size:1rem">${totalFlags} baris residu pada sekolah ini</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px">${cells}</div><p class="note" style="margin-top:8px;font-size:.78rem;color:#9eb5c7">Angka adalah baris residu per indikator, bukan jumlah anak unik. Perbaikan dilakukan di VervalPD pada satuan pendidikan ini.</p>`;
-          }
-        }
-        if (!residuHtml) residuHtml = '<p class="note">Tidak ada data residu untuk NPSN ini.</p>';
-        residuSection.innerHTML = residuHtml;
-      }
+  var F = fieldsFor(target);
+  var M = F.M, sch = F.sch, mst = F.mst, ana = F.ana, det = F.det;
+  var found = !!(sch || mst || ana || det);
 
-      // Show in-depth
-      function showInDepth(npsn) {
-        const wrap = document.getElementById('indepth-7entity-wrap');
-        if (wrap) wrap.remove();
-        if (typeof renderInDepthSections === 'function') {
-          renderInDepthSections(npsn);
-        } else {
-          document.getElementById('in-depth').innerHTML = `<p>Detail in-depth untuk NPSN ${npsn} sedang dimuat...</p>`;
-          document.getElementById('in-depth').style.display = 'block';
-        }
-        document.getElementById('school-profile').style.display = 'block';
-        document.getElementById('slide-area').style.display = 'none';
-      }
+  if (!found) {
+    showError("Sekolah NPSN " + target + " tidak ditemukan", "NPSN tersebut tidak ada dalam snapshot IKD/DQM Kabupaten Wonogiri saat ini. Periksa kembali nomornya.");
+    return;
+  }
 
-      // Main
-      document.addEventListener('DOMContentLoaded', () => {
-        if (targetNpsn) {
-          const rec = CLINIC_BY_NPSN.get(targetNpsn);
-          if (rec) renderProfile(rec);
-          else alert('Sekolah NPSN ' + targetNpsn + ' tidak ditemukan.');
-          showInDepth(targetNpsn);
-        } else {
-          // No NPSN: show first school
-          const first = CLINIC_SCHOOLS?.[0];
-          if (first) {
-            renderProfile(first);
-            showInDepth(first.n);
-          }
-        }
+  var nama = (sch && sch.name) || (mst && mst.name) || (ana && ana.nama) || target;
+  var jenjang = (sch && sch.level) || (ana && ana.jenjang) || (mst && mst.level) || "—";
+  var kecamatan = (sch && sch.district) || (ana && ana.kec) || (mst && mst.district) || "—";
+  var pembina = (mst && mst.ministry) || "";
+  var dqmDate = (M.dqmDates && M.dqmDates[target]) || "";
 
-        // Nav links
-        document.querySelectorAll('a[href*="npsn="]').forEach(a => {
-          a.onclick = e => {
-            e.preventDefault();
-            const code = a.href.split('npsn=')[1]?.split('&')[0];
-            if (code) {
-              const rec = CLINIC_BY_NPSN.get(code);
-              if (rec) { renderProfile(rec); showInDepth(code); }
-              else alert('Sekolah NPSN ' + code + ' tidak ditemukan.');
-            }
-          };
-        });
-      });
-    </script>
-  </body>
+  document.title = nama + " (" + target + ") — Profil Sekolah IKD/DQM Wonogiri";
+  el("profile-name").textContent = nama;
+
+  var snap = "";
+  if (M.retrievedAt) {
+    snap = new Date(M.retrievedAt).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+  } else if (F.anaRaw && F.anaRaw.syncedAt) {
+    snap = new Date(F.anaRaw.syncedAt).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+  }
+  el("snapshot").textContent = "Snapshot per sekolah" + (snap ? " · " + snap : "");
+
+  var badges = ['<span class="badge">NPSN ' + target + "</span>"];
+  if (jenjang !== "—") badges.push('<span class="pill">' + jenjang + "</span>");
+  if (kecamatan !== "—") badges.push('<span class="pill">Kec. ' + kecamatan + "</span>");
+  if (pembina) badges.push('<span class="pill">Pembina: ' + pembina + "</span>");
+  if (dqmDate) badges.push('<span class="badge good">DQM ' + dqmDate + "</span>");
+  el("profile-meta").innerHTML = badges.join("");
+
+  // Ubin skor utama (IKD sekolah)
+  var tiles = [];
+  if (sch) {
+    tiles.push({ label: "Skor IKD sekolah", val: sch.score, cls: "accent" });
+    tiles.push({ label: "Kelengkapan", val: sch.complete, cls: "" });
+    tiles.push({ label: "Validitas", val: sch.valid, cls: "" });
+    tiles.push({ label: "Kemutakhiran", val: sch.current, cls: "" });
+  }
+  el("profile-tiles").innerHTML = tiles.map(function (t) {
+    return '<div class="tile"><strong class="' + t.cls + '">' + fmt(t.val, 2) + "</strong><span>" + t.label + "</span></div>";
+  }).join("");
+
+  // Tabel rincian per objek
+  var OBJEK = ["sekolah", "pd", "ptk", "rombel", "tanah", "bangunan", "ruang"];
+  var NAMA_OBJEK = { sekolah: "Sekolah", pd: "Peserta didik", ptk: "Pendidik & tendik", rombel: "Rombongan belajar", tanah: "Tanah", bangunan: "Bangunan", ruang: "Ruang" };
+  var rowsHtml = "";
+  if (det) {
+    rowsHtml = OBJEK.map(function (o) {
+      var k = det.kelengkapan ? det.kelengkapan[o] : null;
+      var v = det.validitas ? det.validitas[o] : null;
+      var m = det.mutakhir ? det.mutakhir[o] : null;
+      var t = det.total ? det.total[o] : null;
+      return "<tr><td>" + NAMA_OBJEK[o] + '</td><td class="num">' + scoreCell(k) + '</td><td class="num">' + scoreCell(v) + '</td><td class="num">' + scoreCell(m) + '</td><td class="num">' + scoreCell(t) + "</td></tr>";
+    }).join("");
+  } else if (ana) {
+    // Fallback dari data analisis: kx/vx/mx sejajar OBJEK
+    rowsHtml = OBJEK.map(function (o, i) {
+      var k = ana.kx ? ana.kx[i] : null;
+      var v = ana.vx ? ana.vx[i] : null;
+      var m = ana.mx ? ana.mx[i] : null;
+      return "<tr><td>" + NAMA_OBJEK[o] + '</td><td class="num">' + scoreCell(k) + '</td><td class="num">' + scoreCell(v) + '</td><td class="num">' + scoreCell(m) + '</td><td class="num"><span class="na">—</span></td></tr>';
+    }).join("");
+  }
+  el("ikd-rows").innerHTML = rowsHtml || '<tr><td colspan="5" class="empty-note">Rincian per objek belum tersedia untuk sekolah ini.</td></tr>';
+
+  // Residu VervalPD
+  var residu = M.residu || {};
+  var rr = null;
+  if (Array.isArray(residu.records)) {
+    rr = residu.records.find(function (r) { return String(r.n || r.npsn || "") === target; }) || null;
+  }
+  if (rr && rr.r) {
+    var keys = ["nisn", "nik_dukcapil", "nik_ganda", "nama", "tempat_lahir", "tanggal_lahir", "ibu_kandung", "desa_kelurahan", "residu_validasi"];
+    var labels = residu.labels && residu.labels.length === keys.length ? residu.labels : keys;
+    var vals = keys.map(function (k) { return Number(rr.r[k] || 0); });
+    var total = vals.reduce(function (a, b) { return a + b; }, 0);
+    var cells = labels.map(function (lb, i) {
+      var bad = vals[i] > 0;
+      return '<div class="residu-cell' + (bad ? " bad" : "") + '"><div class="lb">' + lb + '</div><div class="vl ' + (bad ? "bad" : "ok") + '">' + vals[i] + "</div></div>";
+    }).join("");
+    var eye = residu.snapshot ? " · rekap per " + String(residu.snapshot).split("-").reverse().join("/") : "";
+    el("residu-body").innerHTML =
+      '<p class="sub" style="color:var(--ink)"><strong>' + total + " baris residu</strong> pada sekolah ini" + eye + "</p>" +
+      '<div class="residu-grid">' + cells + "</div>" +
+      '<p class="note" style="margin-top:10px">Angka adalah baris residu per indikator, bukan jumlah anak unik. Perbaikan dilakukan di VervalPD pada satuan pendidikan ini.</p>';
+  } else {
+    el("residu-body").innerHTML = '<p class="empty-note">Tidak ada data residu untuk NPSN ini.</p>';
+  }
+
+  el("error-box").className = "panel error";
+  el("profile-wrap").style.display = "block";
+})();
+</script>
+</body>
 </html>
