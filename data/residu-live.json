@@ -4,56 +4,56 @@
     "schema_version": "1.0.0",
     "source_origin": "https://vervalpd.data.kemendikdasmen.go.id/index.php/Ckabupaten/rekap_data_residu",
     "source_staging": "https://docs.google.com/spreadsheets/d/1HZ2hBHOawj9thFiZBLGP5nA31UprFfS0Ez8Lyrr_lFQ/edit#gid=1660030125",
-    "source_updated_at": "10/12/2026 09:26:32",
-    "fetched_at_utc": "2026-12-15T17:02:48.689Z",
-    "fetched_at_wib": "2026-12-16T00:02:48+07:00",
-    "record_count": 299,
+    "source_updated_at": "16/12/2026 11:31:34",
+    "fetched_at_utc": "2026-12-16T10:18:20.282Z",
+    "fetched_at_wib": "2026-12-16T17:18:20+07:00",
+    "record_count": 301,
     "validation": {
       "duplicate_npsn_ignored": 0,
       "skipped_non_binaan_jenjang": 0,
-      "skipped_empty_or_invalid": 21
+      "skipped_empty_or_invalid": 20
     }
   },
   "summary": {
-    "total_sekolah_terdata": 299,
-    "sekolah_dengan_residu": 299,
+    "total_sekolah_terdata": 301,
+    "sekolah_dengan_residu": 301,
     "sekolah_bersih_residu": 0,
     "indikator": {
-      "nisn": 92,
-      "nik_dukcapil": 238,
-      "nik_ganda": 132,
-      "nama": 82,
+      "nisn": 108,
+      "nik_dukcapil": 247,
+      "nik_ganda": 134,
+      "nama": 84,
       "tempat_lahir": 277,
-      "tanggal_lahir": 114,
-      "ibu_kandung": 103,
-      "desa_kelurahan": 111,
-      "residu_validasi": 187
+      "tanggal_lahir": 118,
+      "ibu_kandung": 107,
+      "desa_kelurahan": 115,
+      "residu_validasi": 188
     },
     "by_jenjang": {
       "TK": {
-        "sekolah": 39,
-        "sekolah_bermasalah": 39,
-        "total_flag": 319
+        "sekolah": 40,
+        "sekolah_bermasalah": 40,
+        "total_flag": 241
       },
       "KB": {
-        "sekolah": 67,
-        "sekolah_bermasalah": 67,
-        "total_flag": 354
+        "sekolah": 71,
+        "sekolah_bermasalah": 71,
+        "total_flag": 493
       },
       "SD": {
         "sekolah": 152,
         "sekolah_bermasalah": 152,
-        "total_flag": 518
+        "total_flag": 510
       },
       "SMP": {
-        "sekolah": 33,
-        "sekolah_bermasalah": 33,
-        "total_flag": 97
+        "sekolah": 31,
+        "sekolah_bermasalah": 31,
+        "total_flag": 89
       },
       "SPS": {
-        "sekolah": 4,
-        "sekolah_bermasalah": 4,
-        "total_flag": 38
+        "sekolah": 3,
+        "sekolah_bermasalah": 3,
+        "total_flag": 35
       },
       "TPA": {
         "sekolah": 4,
@@ -63,9 +63,9 @@
     },
     "by_kecamatan": {
       "Kec. Baturetno": {
-        "sekolah": 13,
-        "sekolah_bermasalah": 13,
-        "total_flag": 53
+        "sekolah": 12,
+        "sekolah_bermasalah": 12,
+        "total_flag": 51
       },
       "Kec. Batuwarno": {
         "sekolah": 2,
@@ -73,9 +73,9 @@
         "total_flag": 5
       },
       "Kec. Bulukerto": {
-        "sekolah": 15,
-        "sekolah_bermasalah": 15,
-        "total_flag": 49
+        "sekolah": 14,
+        "sekolah_bermasalah": 14,
+        "total_flag": 46
       },
       "Kec. Eromoko": {
         "sekolah": 10,
@@ -83,34 +83,34 @@
         "total_flag": 85
       },
       "Kec. Girimarto": {
-        "sekolah": 14,
-        "sekolah_bermasalah": 14,
-        "total_flag": 62
+        "sekolah": 16,
+        "sekolah_bermasalah": 16,
+        "total_flag": 77
       },
       "Kec. Giritontro": {
         "sekolah": 9,
         "sekolah_bermasalah": 9,
-        "total_flag": 58
+        "total_flag": 59
       },
       "Kec. Giriwoyo": {
         "sekolah": 11,
         "sekolah_bermasalah": 11,
-        "total_flag": 46
+        "total_flag": 45
       },
       "Kec. Jatipurno": {
         "sekolah": 10,
         "sekolah_bermasalah": 10,
-        "total_flag": 32
+        "total_flag": 37
       },
       "Kec. Jatiroto": {
-        "sekolah": 6,
-        "sekolah_bermasalah": 6,
-        "total_flag": 16
+        "sekolah": 7,
+        "sekolah_bermasalah": 7,
+        "total_flag": 17
       },
       "Kec. Jatisrono": {
-        "sekolah": 21,
-        "sekolah_bermasalah": 21,
-        "total_flag": 75
+        "sekolah": 20,
+        "sekolah_bermasalah": 20,
+        "total_flag": 86
       },
       "Kec. Karangtengah": {
         "sekolah": 5,
@@ -120,22 +120,22 @@
       "Kec. Kismantoro": {
         "sekolah": 12,
         "sekolah_bermasalah": 12,
-        "total_flag": 41
+        "total_flag": 39
       },
       "Kec. Manyaran": {
         "sekolah": 8,
         "sekolah_bermasalah": 8,
-        "total_flag": 26
+        "total_flag": 24
       },
       "Kec. Ngadirojo": {
-        "sekolah": 21,
-        "sekolah_bermasalah": 21,
+        "sekolah": 22,
+        "sekolah_bermasalah": 22,
         "total_flag": 78
       },
       "Kec. Nguntoronadi": {
         "sekolah": 6,
         "sekolah_bermasalah": 6,
-        "total_flag": 14
+        "total_flag": 34
       },
       "Kec. Paranggupito": {
         "sekolah": 3,
@@ -143,9 +143,9 @@
         "total_flag": 8
       },
       "Kec. Pracimantoro": {
-        "sekolah": 9,
-        "sekolah_bermasalah": 9,
-        "total_flag": 30
+        "sekolah": 10,
+        "sekolah_bermasalah": 10,
+        "total_flag": 38
       },
       "Kec. Puhpelem": {
         "sekolah": 6,
@@ -153,39 +153,39 @@
         "total_flag": 10
       },
       "Kec. Purwantoro": {
-        "sekolah": 11,
-        "sekolah_bermasalah": 11,
-        "total_flag": 48
+        "sekolah": 12,
+        "sekolah_bermasalah": 12,
+        "total_flag": 136
       },
       "Kec. Selogiri": {
-        "sekolah": 8,
-        "sekolah_bermasalah": 8,
-        "total_flag": 19
+        "sekolah": 9,
+        "sekolah_bermasalah": 9,
+        "total_flag": 21
       },
       "Kec. Sidoharjo": {
         "sekolah": 24,
         "sekolah_bermasalah": 24,
-        "total_flag": 301
+        "total_flag": 214
       },
       "Kec. Slogohimo": {
-        "sekolah": 23,
-        "sekolah_bermasalah": 23,
-        "total_flag": 58
+        "sekolah": 22,
+        "sekolah_bermasalah": 22,
+        "total_flag": 57
       },
       "Kec. Tirtomoyo": {
-        "sekolah": 18,
-        "sekolah_bermasalah": 18,
-        "total_flag": 65
+        "sekolah": 17,
+        "sekolah_bermasalah": 17,
+        "total_flag": 55
       },
       "Kec. Wonogiri": {
-        "sekolah": 26,
-        "sekolah_bermasalah": 26,
-        "total_flag": 86
+        "sekolah": 27,
+        "sekolah_bermasalah": 27,
+        "total_flag": 87
       },
       "Kec. Wuryantoro": {
-        "sekolah": 8,
-        "sekolah_bermasalah": 8,
-        "total_flag": 33
+        "sekolah": 7,
+        "sekolah_bermasalah": 7,
+        "total_flag": 31
       }
     }
   },
@@ -208,7 +208,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "70055142",
@@ -228,7 +228,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805825",
@@ -248,7 +248,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311605",
@@ -268,7 +268,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311748",
@@ -288,7 +288,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 8,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311768",
@@ -308,7 +308,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310930",
@@ -328,7 +328,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20341332",
@@ -341,14 +341,14 @@
         "nik_dukcapil": 0,
         "nik_ganda": 1,
         "nama": 0,
-        "tempat_lahir": 5,
+        "tempat_lahir": 4,
         "tanggal_lahir": 1,
         "ibu_kandung": 1,
         "desa_kelurahan": 1,
         "residu_validasi": 0
       },
-      "total_flag_indikator": 9,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 8,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311597",
@@ -368,7 +368,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 11,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20360115",
@@ -388,7 +388,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20341320",
@@ -408,27 +408,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "20311061",
-      "nama": "SMP KANISIUS ST ALOYSIUS BATURETNO",
-      "jenjang": "SMP",
-      "status": "Swasta",
-      "kecamatan": "Kec. Baturetno",
-      "residu": {
-        "nisn": 0,
-        "nik_dukcapil": 0,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 1
-      },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311057",
@@ -448,7 +428,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805740",
@@ -468,7 +448,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311754",
@@ -488,7 +468,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806020",
@@ -508,7 +488,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69901808",
@@ -528,7 +508,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806133",
@@ -548,7 +528,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806085",
@@ -568,7 +548,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311569",
@@ -588,7 +568,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311586",
@@ -608,7 +588,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311396",
@@ -618,17 +598,17 @@
       "kecamatan": "Kec. Bulukerto",
       "residu": {
         "nisn": 0,
-        "nik_dukcapil": 1,
+        "nik_dukcapil": 0,
         "nik_ganda": 2,
-        "nama": 1,
+        "nama": 0,
         "tempat_lahir": 1,
         "tanggal_lahir": 1,
         "ibu_kandung": 1,
         "desa_kelurahan": 1,
         "residu_validasi": 1
       },
-      "total_flag_indikator": 9,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 7,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311465",
@@ -648,7 +628,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311820",
@@ -668,7 +648,7 @@
         "residu_validasi": 4
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311813",
@@ -688,7 +668,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311827",
@@ -708,7 +688,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311730",
@@ -728,7 +708,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310812",
@@ -748,7 +728,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311259",
@@ -768,27 +748,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "20311071",
-      "nama": "SMP NEGERI 3 BULUKERTO",
-      "jenjang": "SMP",
-      "status": "Negeri",
-      "kecamatan": "Kec. Bulukerto",
-      "residu": {
-        "nisn": 0,
-        "nik_dukcapil": 0,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 1
-      },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805622",
@@ -808,7 +768,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 16,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805768",
@@ -828,7 +788,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 16,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805839",
@@ -848,7 +808,7 @@
         "residu_validasi": 4
       },
       "total_flag_indikator": 30,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805759",
@@ -868,7 +828,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311468",
@@ -888,7 +848,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311693",
@@ -908,7 +868,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310908",
@@ -928,7 +888,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310861",
@@ -948,7 +908,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311055",
@@ -968,7 +928,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311017",
@@ -988,7 +948,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805906",
@@ -1008,7 +968,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806121",
@@ -1028,7 +988,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69906326",
@@ -1048,7 +1008,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806103",
@@ -1068,7 +1028,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "69907186",
+      "nama": "AMALIA",
+      "jenjang": "KB",
+      "status": "Swasta",
+      "kecamatan": "Kec. Girimarto",
+      "residu": {
+        "nisn": 0,
+        "nik_dukcapil": 1,
+        "nik_ganda": 1,
+        "nama": 0,
+        "tempat_lahir": 1,
+        "tanggal_lahir": 1,
+        "ibu_kandung": 1,
+        "desa_kelurahan": 1,
+        "residu_validasi": 1
+      },
+      "total_flag_indikator": 7,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805951",
@@ -1088,7 +1068,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "69805970",
+      "nama": "KB PERMATA BUNDA",
+      "jenjang": "KB",
+      "status": "Swasta",
+      "kecamatan": "Kec. Girimarto",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 1,
+        "nik_ganda": 1,
+        "nama": 0,
+        "tempat_lahir": 1,
+        "tanggal_lahir": 1,
+        "ibu_kandung": 1,
+        "desa_kelurahan": 1,
+        "residu_validasi": 1
+      },
+      "total_flag_indikator": 8,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806093",
@@ -1108,7 +1108,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805873",
@@ -1128,7 +1128,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806065",
@@ -1148,7 +1148,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20339082",
@@ -1168,7 +1168,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20339083",
@@ -1188,7 +1188,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20339084",
@@ -1208,7 +1208,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20339095",
@@ -1228,7 +1228,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20339104",
@@ -1248,7 +1248,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 13,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311225",
@@ -1268,7 +1268,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311614",
@@ -1288,7 +1288,7 @@
         "residu_validasi": 6
       },
       "total_flag_indikator": 26,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311428",
@@ -1308,7 +1308,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311447",
@@ -1325,10 +1325,10 @@
         "tanggal_lahir": 0,
         "ibu_kandung": 0,
         "desa_kelurahan": 0,
-        "residu_validasi": 0
+        "residu_validasi": 1
       },
-      "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 3,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311661",
@@ -1348,7 +1348,7 @@
         "residu_validasi": 6
       },
       "total_flag_indikator": 20,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310958",
@@ -1368,7 +1368,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310774",
@@ -1388,7 +1388,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310829",
@@ -1408,7 +1408,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311024",
@@ -1428,7 +1428,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311224",
@@ -1448,7 +1448,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805912",
@@ -1468,7 +1468,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805958",
@@ -1488,7 +1488,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806057",
@@ -1508,7 +1508,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805652",
@@ -1518,7 +1518,7 @@
       "kecamatan": "Kec. Giriwoyo",
       "residu": {
         "nisn": 0,
-        "nik_dukcapil": 3,
+        "nik_dukcapil": 2,
         "nik_ganda": 0,
         "nama": 0,
         "tempat_lahir": 0,
@@ -1527,8 +1527,8 @@
         "desa_kelurahan": 0,
         "residu_validasi": 0
       },
-      "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 2,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "70004809",
@@ -1548,7 +1548,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69909136",
@@ -1568,7 +1568,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69909143",
@@ -1588,7 +1588,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805715",
@@ -1608,7 +1608,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311577",
@@ -1628,7 +1628,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 16,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311784",
@@ -1648,7 +1648,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311006",
@@ -1668,7 +1668,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "20357860",
+      "nama": "TK DHARMA WANITA TAWANGREJO III",
+      "jenjang": "TK",
+      "status": "Swasta",
+      "kecamatan": "Kec. Jatipurno",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 1,
+        "nik_ganda": 1,
+        "nama": 0,
+        "tempat_lahir": 1,
+        "tanggal_lahir": 1,
+        "ibu_kandung": 1,
+        "desa_kelurahan": 1,
+        "residu_validasi": 1
+      },
+      "total_flag_indikator": 8,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806186",
@@ -1688,7 +1708,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311415",
@@ -1708,27 +1728,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "20311375",
-      "nama": "SD Negeri 1 Kembang",
-      "jenjang": "SD",
-      "status": "Negeri",
-      "kecamatan": "Kec. Jatipurno",
-      "residu": {
-        "nisn": 2,
-        "nik_dukcapil": 0,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311774",
@@ -1748,7 +1748,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311727",
@@ -1768,7 +1768,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310887",
@@ -1788,7 +1788,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310869",
@@ -1808,7 +1808,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311348",
@@ -1828,7 +1828,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311344",
@@ -1848,7 +1848,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311241",
@@ -1857,7 +1857,7 @@
       "status": "Negeri",
       "kecamatan": "Kec. Jatipurno",
       "residu": {
-        "nisn": 1,
+        "nisn": 0,
         "nik_dukcapil": 2,
         "nik_ganda": 0,
         "nama": 2,
@@ -1867,8 +1867,8 @@
         "desa_kelurahan": 0,
         "residu_validasi": 4
       },
-      "total_flag_indikator": 9,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 8,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805964",
@@ -1888,7 +1888,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805868",
@@ -1908,7 +1908,27 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "69805909",
+      "nama": "BHAKTI PERTIWI II",
+      "jenjang": "KB",
+      "status": "Swasta",
+      "kecamatan": "Kec. Jatiroto",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 0,
+        "nik_ganda": 0,
+        "nama": 0,
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 0
+      },
+      "total_flag_indikator": 1,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311367",
@@ -1928,7 +1948,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311760",
@@ -1948,7 +1968,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311822",
@@ -1968,7 +1988,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69864637",
@@ -1988,27 +2008,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "20357686",
-      "nama": "TK AISYIYAH",
-      "jenjang": "TK",
-      "status": "Swasta",
-      "kecamatan": "Kec. Jatisrono",
-      "residu": {
-        "nisn": 1,
-        "nik_dukcapil": 2,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 2,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357987",
@@ -2028,7 +2028,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358142",
@@ -2048,7 +2048,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805930",
@@ -2057,18 +2057,38 @@
       "status": "Swasta",
       "kecamatan": "Kec. Jatisrono",
       "residu": {
-        "nisn": 1,
-        "nik_dukcapil": 1,
-        "nik_ganda": 1,
+        "nisn": 3,
+        "nik_dukcapil": 3,
+        "nik_ganda": 3,
         "nama": 0,
-        "tempat_lahir": 1,
-        "tanggal_lahir": 1,
-        "ibu_kandung": 1,
-        "desa_kelurahan": 1,
-        "residu_validasi": 1
+        "tempat_lahir": 3,
+        "tanggal_lahir": 3,
+        "ibu_kandung": 3,
+        "desa_kelurahan": 3,
+        "residu_validasi": 3
       },
-      "total_flag_indikator": 8,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 24,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "69985450",
+      "nama": "KB CITRA SUHADA",
+      "jenjang": "KB",
+      "status": "Swasta",
+      "kecamatan": "Kec. Jatisrono",
+      "residu": {
+        "nisn": 0,
+        "nik_dukcapil": 1,
+        "nik_ganda": 0,
+        "nama": 0,
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 0
+      },
+      "total_flag_indikator": 1,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806030",
@@ -2088,7 +2108,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805999",
@@ -2108,7 +2128,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 9,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806087",
@@ -2128,7 +2148,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311426",
@@ -2148,27 +2168,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 8,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "20311425",
-      "nama": "SD Negeri 1 Jatisrono",
-      "jenjang": "SD",
-      "status": "Negeri",
-      "kecamatan": "Kec. Jatisrono",
-      "residu": {
-        "nisn": 1,
-        "nik_dukcapil": 0,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311484",
@@ -2188,7 +2188,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311781",
@@ -2208,7 +2208,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311848",
@@ -2228,7 +2228,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311681",
@@ -2248,7 +2248,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311704",
@@ -2268,7 +2268,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310919",
@@ -2288,7 +2288,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310757",
@@ -2308,7 +2308,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311337",
@@ -2328,7 +2328,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311353",
@@ -2348,7 +2348,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20341430",
@@ -2368,7 +2368,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20353955",
@@ -2388,7 +2388,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69913505",
@@ -2408,7 +2408,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805778",
@@ -2428,7 +2428,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69907214",
@@ -2448,7 +2448,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805836",
@@ -2468,7 +2468,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805877",
@@ -2488,7 +2488,7 @@
         "residu_validasi": 3
       },
       "total_flag_indikator": 28,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311634",
@@ -2508,7 +2508,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806130",
@@ -2528,7 +2528,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805886",
@@ -2548,7 +2548,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806037",
@@ -2568,7 +2568,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69917490",
@@ -2577,7 +2577,7 @@
       "status": "Swasta",
       "kecamatan": "Kec. Kismantoro",
       "residu": {
-        "nisn": 1,
+        "nisn": 0,
         "nik_dukcapil": 1,
         "nik_ganda": 1,
         "nama": 0,
@@ -2587,8 +2587,8 @@
         "desa_kelurahan": 1,
         "residu_validasi": 1
       },
-      "total_flag_indikator": 8,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 7,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311385",
@@ -2608,7 +2608,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311392",
@@ -2628,7 +2628,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311489",
@@ -2648,7 +2648,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311838",
@@ -2668,7 +2668,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310805",
@@ -2677,7 +2677,7 @@
       "status": "Negeri",
       "kecamatan": "Kec. Kismantoro",
       "residu": {
-        "nisn": 2,
+        "nisn": 1,
         "nik_dukcapil": 0,
         "nik_ganda": 0,
         "nama": 0,
@@ -2687,8 +2687,8 @@
         "desa_kelurahan": 1,
         "residu_validasi": 0
       },
-      "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 5,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310753",
@@ -2708,7 +2708,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311210",
@@ -2728,7 +2728,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311217",
@@ -2748,7 +2748,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358082",
@@ -2768,7 +2768,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805647",
@@ -2788,7 +2788,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805727",
@@ -2808,7 +2808,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311726",
@@ -2828,7 +2828,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310941",
@@ -2848,7 +2848,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311252",
@@ -2868,7 +2868,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311270",
@@ -2879,16 +2879,16 @@
       "residu": {
         "nisn": 0,
         "nik_dukcapil": 1,
-        "nik_ganda": 1,
+        "nik_ganda": 0,
         "nama": 1,
         "tempat_lahir": 0,
         "tanggal_lahir": 0,
         "ibu_kandung": 0,
         "desa_kelurahan": 0,
-        "residu_validasi": 1
+        "residu_validasi": 0
       },
-      "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 2,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311030",
@@ -2908,7 +2908,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357941",
@@ -2928,7 +2928,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 12,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69913169",
@@ -2948,7 +2948,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357851",
@@ -2968,7 +2968,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 11,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357948",
@@ -2988,7 +2988,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357951",
@@ -3008,7 +3008,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357858",
@@ -3028,7 +3028,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357990",
@@ -3048,7 +3048,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69909233",
@@ -3068,7 +3068,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 16,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805833",
@@ -3088,7 +3088,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806190",
@@ -3108,7 +3108,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311401",
@@ -3128,7 +3128,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "20341070",
+      "nama": "SD Negeri 1 Kerjo Kidul",
+      "jenjang": "SD",
+      "status": "Negeri",
+      "kecamatan": "Kec. Ngadirojo",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 0,
+        "nik_ganda": 0,
+        "nama": 0,
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 0
+      },
+      "total_flag_indikator": 1,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311467",
@@ -3148,7 +3168,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311831",
@@ -3168,7 +3188,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311675",
@@ -3188,27 +3208,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "20311646",
-      "nama": "SD Negeri 2 Kerjo Kidul",
-      "jenjang": "SD",
-      "status": "Negeri",
-      "kecamatan": "Kec. Ngadirojo",
-      "residu": {
-        "nisn": 1,
-        "nik_dukcapil": 0,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311645",
@@ -3228,7 +3228,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "20310944",
+      "nama": "SD Negeri 3 Gemawang",
+      "jenjang": "SD",
+      "status": "Negeri",
+      "kecamatan": "Kec. Ngadirojo",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 0,
+        "nik_ganda": 0,
+        "nama": 0,
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 0
+      },
+      "total_flag_indikator": 1,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310803",
@@ -3248,7 +3268,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310776",
@@ -3257,7 +3277,7 @@
       "status": "Negeri",
       "kecamatan": "Kec. Ngadirojo",
       "residu": {
-        "nisn": 1,
+        "nisn": 0,
         "nik_dukcapil": 0,
         "nik_ganda": 0,
         "nama": 0,
@@ -3267,8 +3287,8 @@
         "desa_kelurahan": 0,
         "residu_validasi": 0
       },
-      "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 1,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311275",
@@ -3288,7 +3308,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69909197",
@@ -3308,7 +3328,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311208",
@@ -3328,7 +3348,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20362236",
@@ -3348,7 +3368,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805654",
@@ -3358,17 +3378,17 @@
       "kecamatan": "Kec. Nguntoronadi",
       "residu": {
         "nisn": 0,
-        "nik_dukcapil": 1,
-        "nik_ganda": 0,
+        "nik_dukcapil": 3,
+        "nik_ganda": 3,
         "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
+        "tempat_lahir": 3,
+        "tanggal_lahir": 3,
+        "ibu_kandung": 3,
+        "desa_kelurahan": 3,
+        "residu_validasi": 3
       },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 21,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805695",
@@ -3388,7 +3408,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20340756",
@@ -3408,7 +3428,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311636",
@@ -3428,7 +3448,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311351",
@@ -3448,7 +3468,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311384",
@@ -3468,7 +3488,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311206",
@@ -3488,7 +3508,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311082",
@@ -3508,7 +3528,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805795",
@@ -3528,7 +3548,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805639",
@@ -3548,7 +3568,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311393",
@@ -3568,7 +3588,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311852",
@@ -3588,7 +3608,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "20311834",
+      "nama": "SD Negeri 2 Gebangharjo",
+      "jenjang": "SD",
+      "status": "Negeri",
+      "kecamatan": "Kec. Pracimantoro",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 1,
+        "nik_ganda": 1,
+        "nama": 0,
+        "tempat_lahir": 1,
+        "tanggal_lahir": 1,
+        "ibu_kandung": 1,
+        "desa_kelurahan": 1,
+        "residu_validasi": 1
+      },
+      "total_flag_indikator": 8,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311274",
@@ -3608,7 +3648,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311297",
@@ -3628,7 +3668,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311081",
@@ -3648,7 +3688,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311097",
@@ -3668,7 +3708,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69767580",
@@ -3688,7 +3728,7 @@
         "residu_validasi": 9
       },
       "total_flag_indikator": 9,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806185",
@@ -3708,7 +3748,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69906375",
@@ -3728,7 +3768,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69906377",
@@ -3748,7 +3788,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311756",
@@ -3768,7 +3808,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310984",
@@ -3788,7 +3828,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310754",
@@ -3808,7 +3848,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358050",
@@ -3828,7 +3868,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69763335",
@@ -3848,7 +3888,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806021",
@@ -3868,7 +3908,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806001",
@@ -3888,7 +3928,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 14,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806091",
@@ -3908,7 +3948,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "69806053",
+      "nama": "TUNAS BAKTI",
+      "jenjang": "KB",
+      "status": "Swasta",
+      "kecamatan": "Kec. Purwantoro",
+      "residu": {
+        "nisn": 12,
+        "nik_dukcapil": 11,
+        "nik_ganda": 11,
+        "nama": 0,
+        "tempat_lahir": 11,
+        "tanggal_lahir": 11,
+        "ibu_kandung": 11,
+        "desa_kelurahan": 11,
+        "residu_validasi": 11
+      },
+      "total_flag_indikator": 89,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311755",
@@ -3928,7 +3988,7 @@
         "residu_validasi": 3
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311824",
@@ -3948,7 +4008,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20340766",
@@ -3968,7 +4028,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310972",
@@ -3988,7 +4048,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310877",
@@ -3997,7 +4057,7 @@
       "status": "Negeri",
       "kecamatan": "Kec. Purwantoro",
       "residu": {
-        "nisn": 1,
+        "nisn": 0,
         "nik_dukcapil": 1,
         "nik_ganda": 0,
         "nama": 1,
@@ -4007,8 +4067,8 @@
         "desa_kelurahan": 0,
         "residu_validasi": 0
       },
-      "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 2,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311079",
@@ -4028,7 +4088,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805662",
@@ -4048,7 +4108,27 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "70044904",
+      "nama": "KB ABDI TRISNO SIWI",
+      "jenjang": "KB",
+      "status": "Swasta",
+      "kecamatan": "Kec. Selogiri",
+      "residu": {
+        "nisn": 2,
+        "nik_dukcapil": 0,
+        "nik_ganda": 0,
+        "nama": 0,
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 0
+      },
+      "total_flag_indikator": 2,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805679",
@@ -4068,7 +4148,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805713",
@@ -4088,7 +4168,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69916202",
@@ -4108,7 +4188,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806101",
@@ -4128,7 +4208,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311352",
@@ -4148,7 +4228,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311637",
@@ -4168,7 +4248,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310790",
@@ -4188,7 +4268,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 10,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358053",
@@ -4197,7 +4277,7 @@
       "status": "Negeri",
       "kecamatan": "Kec. Sidoharjo",
       "residu": {
-        "nisn": 4,
+        "nisn": 6,
         "nik_dukcapil": 2,
         "nik_ganda": 2,
         "nama": 0,
@@ -4205,10 +4285,10 @@
         "tanggal_lahir": 2,
         "ibu_kandung": 2,
         "desa_kelurahan": 2,
-        "residu_validasi": 2
+        "residu_validasi": 3
       },
-      "total_flag_indikator": 18,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 21,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69965848",
@@ -4228,7 +4308,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357725",
@@ -4248,7 +4328,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358047",
@@ -4268,7 +4348,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 12,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357958",
@@ -4288,7 +4368,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "77882912",
@@ -4297,18 +4377,18 @@
       "status": "Swasta",
       "kecamatan": "Kec. Sidoharjo",
       "residu": {
-        "nisn": 20,
-        "nik_dukcapil": 19,
-        "nik_ganda": 19,
-        "nama": 0,
-        "tempat_lahir": 20,
-        "tanggal_lahir": 19,
-        "ibu_kandung": 19,
-        "desa_kelurahan": 19,
-        "residu_validasi": 19
+        "nisn": 21,
+        "nik_dukcapil": 20,
+        "nik_ganda": 4,
+        "nama": 4,
+        "tempat_lahir": 4,
+        "tanggal_lahir": 4,
+        "ibu_kandung": 4,
+        "desa_kelurahan": 4,
+        "residu_validasi": 4
       },
-      "total_flag_indikator": 154,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 69,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357967",
@@ -4328,7 +4408,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805805",
@@ -4348,7 +4428,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 14,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69902778",
@@ -4368,7 +4448,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 14,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806071",
@@ -4388,7 +4468,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 14,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805811",
@@ -4408,7 +4488,7 @@
         "residu_validasi": 3
       },
       "total_flag_indikator": 21,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805606",
@@ -4428,7 +4508,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 8,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311414",
@@ -4448,7 +4528,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311381",
@@ -4468,7 +4548,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311472",
@@ -4488,7 +4568,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311469",
@@ -4508,7 +4588,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311782",
@@ -4528,7 +4608,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311854",
@@ -4548,7 +4628,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311674",
@@ -4568,7 +4648,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310940",
@@ -4588,7 +4668,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310928",
@@ -4608,7 +4688,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310989",
@@ -4628,7 +4708,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "70024021",
@@ -4648,7 +4728,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311094",
@@ -4658,17 +4738,17 @@
       "kecamatan": "Kec. Sidoharjo",
       "residu": {
         "nisn": 0,
-        "nik_dukcapil": 2,
-        "nik_ganda": 1,
-        "nama": 2,
+        "nik_dukcapil": 1,
+        "nik_ganda": 0,
+        "nama": 1,
         "tempat_lahir": 0,
         "tanggal_lahir": 0,
         "ibu_kandung": 0,
         "desa_kelurahan": 0,
-        "residu_validasi": 2
+        "residu_validasi": 0
       },
-      "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 2,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358194",
@@ -4688,7 +4768,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20358195",
@@ -4708,7 +4788,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357994",
@@ -4728,7 +4808,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69915065",
@@ -4748,7 +4828,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805956",
@@ -4768,27 +4848,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "69805962",
-      "nama": "DELIMA",
-      "jenjang": "KB",
-      "status": "Swasta",
-      "kecamatan": "Kec. Slogohimo",
-      "residu": {
-        "nisn": 0,
-        "nik_dukcapil": 1,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "70056017",
@@ -4808,7 +4868,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69904640",
@@ -4828,7 +4888,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311410",
@@ -4848,7 +4908,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20340808",
@@ -4868,7 +4928,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311449",
@@ -4888,7 +4948,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311799",
@@ -4908,7 +4968,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311797",
@@ -4928,7 +4988,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311846",
@@ -4948,7 +5008,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311818",
@@ -4968,7 +5028,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311668",
@@ -4988,7 +5048,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311627",
@@ -5008,7 +5068,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311642",
@@ -5028,7 +5088,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310920",
@@ -5048,7 +5108,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310915",
@@ -5068,7 +5128,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310755",
@@ -5088,7 +5148,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20340769",
@@ -5108,7 +5168,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311076",
@@ -5128,7 +5188,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357824",
@@ -5148,7 +5208,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69806005",
@@ -5168,27 +5228,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "69909210",
-      "nama": "POS PAUD NGESTI RAHAYU",
-      "jenjang": "SPS",
-      "status": "Swasta",
-      "kecamatan": "Kec. Tirtomoyo",
-      "residu": {
-        "nisn": 0,
-        "nik_dukcapil": 3,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69909214",
@@ -5208,7 +5248,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311592",
@@ -5228,7 +5268,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311618",
@@ -5248,7 +5288,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311403",
@@ -5268,7 +5308,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311809",
@@ -5288,7 +5328,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311764",
@@ -5308,7 +5348,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311869",
@@ -5328,7 +5368,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310933",
@@ -5348,7 +5388,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310880",
@@ -5368,7 +5408,7 @@
         "residu_validasi": 2
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310873",
@@ -5388,7 +5428,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 9,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311296",
@@ -5408,7 +5448,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311294",
@@ -5418,17 +5458,17 @@
       "kecamatan": "Kec. Tirtomoyo",
       "residu": {
         "nisn": 0,
-        "nik_dukcapil": 1,
-        "nik_ganda": 2,
+        "nik_dukcapil": 0,
+        "nik_ganda": 1,
         "nama": 1,
-        "tempat_lahir": 1,
-        "tanggal_lahir": 1,
-        "ibu_kandung": 1,
-        "desa_kelurahan": 1,
-        "residu_validasi": 2
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 1
       },
-      "total_flag_indikator": 10,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 3,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311062",
@@ -5448,7 +5488,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311009",
@@ -5468,7 +5508,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311023",
@@ -5488,7 +5528,27 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
+    },
+    {
+      "npsn": "20357819",
+      "nama": "TK PERTIWI DHARMA WANITA",
+      "jenjang": "TK",
+      "status": "Swasta",
+      "kecamatan": "Kec. Wonogiri",
+      "residu": {
+        "nisn": 1,
+        "nik_dukcapil": 0,
+        "nik_ganda": 0,
+        "nama": 0,
+        "tempat_lahir": 0,
+        "tanggal_lahir": 0,
+        "ibu_kandung": 0,
+        "desa_kelurahan": 0,
+        "residu_validasi": 0
+      },
+      "total_flag_indikator": 1,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69909653",
@@ -5508,7 +5568,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805634",
@@ -5528,7 +5588,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 14,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69955462",
@@ -5548,7 +5608,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "70056011",
@@ -5568,7 +5628,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805835",
@@ -5588,7 +5648,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805862",
@@ -5608,7 +5668,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "70063767",
@@ -5628,7 +5688,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311580",
@@ -5648,7 +5708,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311451",
@@ -5668,7 +5728,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 10,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311843",
@@ -5688,7 +5748,7 @@
         "residu_validasi": 3
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20340752",
@@ -5708,7 +5768,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311711",
@@ -5728,7 +5788,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310922",
@@ -5748,7 +5808,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310921",
@@ -5768,7 +5828,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311001",
@@ -5788,7 +5848,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 6,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20310820",
@@ -5808,7 +5868,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311341",
@@ -5828,7 +5888,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20340754",
@@ -5848,7 +5908,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311598",
@@ -5868,7 +5928,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311216",
@@ -5888,7 +5948,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311093",
@@ -5908,7 +5968,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311087",
@@ -5928,7 +5988,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311086",
@@ -5948,7 +6008,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311069",
@@ -5968,7 +6028,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20338509",
@@ -5988,7 +6048,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311038",
@@ -6008,7 +6068,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20357687",
@@ -6028,7 +6088,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 7,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805693",
@@ -6048,7 +6108,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805724",
@@ -6058,7 +6118,7 @@
       "kecamatan": "Kec. Wuryantoro",
       "residu": {
         "nisn": 0,
-        "nik_dukcapil": 5,
+        "nik_dukcapil": 4,
         "nik_ganda": 0,
         "nama": 0,
         "tempat_lahir": 0,
@@ -6067,8 +6127,8 @@
         "desa_kelurahan": 0,
         "residu_validasi": 0
       },
-      "total_flag_indikator": 5,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "total_flag_indikator": 4,
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69805690",
@@ -6088,7 +6148,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 3,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "69956773",
@@ -6108,27 +6168,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 8,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
-    },
-    {
-      "npsn": "69805651",
-      "nama": "KB. SEKAR NAGARI",
-      "jenjang": "KB",
-      "status": "Swasta",
-      "kecamatan": "Kec. Wuryantoro",
-      "residu": {
-        "nisn": 0,
-        "nik_dukcapil": 1,
-        "nik_ganda": 0,
-        "nama": 0,
-        "tempat_lahir": 0,
-        "tanggal_lahir": 0,
-        "ibu_kandung": 0,
-        "desa_kelurahan": 0,
-        "residu_validasi": 0
-      },
-      "total_flag_indikator": 1,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311288",
@@ -6148,7 +6188,7 @@
         "residu_validasi": 0
       },
       "total_flag_indikator": 2,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     },
     {
       "npsn": "20311289",
@@ -6168,7 +6208,7 @@
         "residu_validasi": 1
       },
       "total_flag_indikator": 4,
-      "waktu_pembaruan_sumber": "10/12/2026 09:26:32"
+      "waktu_pembaruan_sumber": "16/12/2026 11:31:34"
     }
   ]
 }
