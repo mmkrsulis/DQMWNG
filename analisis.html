@@ -26,6 +26,13 @@
   .btn.primary{background:linear-gradient(135deg,#206dcb,#7945d3);border-color:transparent;color:#ffffff}
   .btn.ghost{background:transparent}
   .btn:hover{filter:brightness(1.05)}
+  /* Tombol tema: salinan aturan #theme-toggle presentasi (assets/county.css) */
+  #theme-toggle{position:relative;width:44px;height:44px;padding:9px!important;display:inline-flex;align-items:center;justify-content:center;background:var(--paper)!important;border:1px solid var(--line);flex-shrink:0}
+  #theme-toggle svg{width:25px;height:25px}
+  #theme-toggle::after{content:attr(data-tooltip);position:absolute;right:0;top:calc(100% + 10px);padding:9px 12px;background:var(--ink);color:var(--paper);white-space:nowrap;font-size:12px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .15s;z-index:1000}
+  #theme-toggle:hover::after,#theme-toggle:focus-visible::after{opacity:1}
+  .theme-notice{position:fixed;right:24px;bottom:72px;z-index:2000;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:8px;box-shadow:0 4px 18px #0002;opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .15s,transform .15s}
+  .theme-notice.visible{opacity:1;transform:translateY(0)}
   .wrap{max-width:1420px;margin:0 auto;padding:26px 3.5vw 60px;display:flex;flex-direction:column;gap:16px}
   .eyebrow{color:var(--teal);text-transform:uppercase;font-size:.78rem;letter-spacing:.19em;font-weight:800;margin:0}
   .slide-title{font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.06;letter-spacing:-.045em;margin:6px 0;font-weight:850}
@@ -85,7 +92,7 @@
   <div class="brand"><div class="logo">D</div><div class="brandtext"><strong>IKD / DQM WONOGIRI</strong><small>Materi pembinaan · bukan layanan resmi Dapodik</small></div></div>
   <div class="tools">
     <a class="btn ghost" href="index.html">← Kembali ke Presentasi</a>
-    <button class="btn" id="theme-toggle" type="button" aria-label="Ubah tema">Tema gelap</button>
+    <button class="btn" id="theme-toggle" type="button" aria-label="Aktifkan tema gelap" title="Aktifkan tema gelap" data-tooltip="Aktifkan tema gelap" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z" fill="#6554d9"/><path d="M18 3v4m-2-2h4" stroke="#e89a13" stroke-width="1.7" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -250,17 +257,37 @@
 })();
 </script>
 <script>
+// Port dari applyTheme presentasi (assets/county.js): ikon bulan/matahari yang sama,
+// tooltip data-tooltip, aria-pressed, dan notifikasi toast "Tema gelap/terang aktif".
 (function () {
   var tt = document.getElementById("theme-toggle");
   if (!tt) return;
-  function sync() { tt.textContent = document.documentElement.dataset.theme === "dark" ? "Tema terang" : "Tema gelap"; }
+  var notice = document.createElement("div");
+  notice.className = "theme-notice";
+  notice.setAttribute("role", "status");
+  document.body.appendChild(notice);
+  var timer;
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    var dark = theme === "dark", label = dark ? "Aktifkan tema terang" : "Aktifkan tema gelap";
+    tt.innerHTML = dark
+      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="#ffbf36"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" stroke="#ffbf36" stroke-width="2" stroke-linecap="round"/></svg>'
+      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z" fill="#6554d9"/><path d="M18 3v4m-2-2h4" stroke="#e89a13" stroke-width="1.7" stroke-linecap="round"/></svg>';
+    tt.setAttribute("aria-label", label);
+    tt.title = label;
+    tt.dataset.tooltip = label;
+    tt.setAttribute("aria-pressed", String(dark));
+    try { localStorage.setItem("wonogiri-theme", theme); } catch (e) {}
+  }
+  applyTheme(document.documentElement.dataset.theme || "light");
   tt.addEventListener("click", function () {
-    var dark = document.documentElement.dataset.theme !== "dark";
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
-    try { localStorage.setItem("wonogiri-theme", dark ? "dark" : "light"); } catch (e) {}
-    sync();
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(next);
+    notice.textContent = next === "dark" ? "Tema gelap aktif" : "Tema terang aktif";
+    notice.classList.add("visible");
+    clearTimeout(timer);
+    timer = setTimeout(function () { notice.classList.remove("visible"); }, 1800);
   });
-  sync();
 })();
 </script>
 </body>

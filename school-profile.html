@@ -26,6 +26,13 @@
   .btn.primary{background:linear-gradient(135deg,#206dcb,#7945d3);border-color:transparent;color:#ffffff}
   .btn.ghost{background:transparent}
   .btn:hover{filter:brightness(1.05)}
+  /* Tombol tema: salinan aturan #theme-toggle presentasi (assets/county.css) */
+  #theme-toggle{position:relative;width:44px;height:44px;padding:9px!important;display:inline-flex;align-items:center;justify-content:center;background:var(--paper)!important;border:1px solid var(--line);flex-shrink:0}
+  #theme-toggle svg{width:25px;height:25px}
+  #theme-toggle::after{content:attr(data-tooltip);position:absolute;right:0;top:calc(100% + 10px);padding:9px 12px;background:var(--ink);color:var(--paper);white-space:nowrap;font-size:12px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .15s;z-index:1000}
+  #theme-toggle:hover::after,#theme-toggle:focus-visible::after{opacity:1}
+  .theme-notice{position:fixed;right:24px;bottom:72px;z-index:2000;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:8px;box-shadow:0 4px 18px #0002;opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .15s,transform .15s}
+  .theme-notice.visible{opacity:1;transform:translateY(0)}
   .wrap{max-width:1420px;margin:0 auto;padding:26px 3.5vw 60px;display:flex;flex-direction:column;gap:16px}
   .eyebrow{color:var(--teal);text-transform:uppercase;font-size:.78rem;letter-spacing:.19em;font-weight:800;margin:0}
   .slide-title{font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.06;letter-spacing:-.045em;margin:6px 0;font-weight:850}
@@ -64,6 +71,12 @@
   .residu-cell .vl.ok{color:var(--teal)}
   .residu-cell .vl.bad{color:var(--rose)}
   .empty-note{color:var(--sub)}
+  /* Rekomendasi tindak lanjut: kotak per prioritas seperti modal presentasi */
+  .remedies{display:grid;gap:10px;margin-top:10px}
+  .remedy{padding:12px;border:1px solid var(--line-strong);border-radius:12px;background:var(--paper)}
+  .remedy strong{display:block;font-size:.88rem;margin-bottom:4px}
+  .remedy p{margin:0;font-size:.81rem;color:var(--sub);line-height:1.5}
+  .insight{padding:14px 17px;border:1px solid var(--line-strong);border-left:4px solid var(--teal);border-radius:12px;background:var(--mint);color:var(--ink);line-height:1.55;font-size:.91rem;margin-top:10px}
   .error{display:none}
   .error.show{display:block}
   @media(max-width:720px){
@@ -82,7 +95,7 @@
   <div class="tools">
     <a class="btn primary" href="analisis.html">← Halaman Analisis</a>
     <a class="btn ghost" href="index.html">Presentasi</a>
-    <button class="btn" id="theme-toggle" type="button" aria-label="Ubah tema">Tema gelap</button>
+    <button class="btn" id="theme-toggle" type="button" aria-label="Aktifkan tema gelap" title="Aktifkan tema gelap" data-tooltip="Aktifkan tema gelap" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z" fill="#6554d9"/><path d="M18 3v4m-2-2h4" stroke="#e89a13" stroke-width="1.7" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -120,6 +133,11 @@
     <section class="card" id="residu-panel">
       <h3>Residu VervalPD</h3>
       <div id="residu-body"><p class="empty-note">Memuat…</p></div>
+    </section>
+
+    <section class="card" id="rekomendasi-panel">
+      <p class="eyebrow">Rekomendasi Tindak Lanjut</p>
+      <div id="rekomendasi-body"><p class="empty-note">Memuat…</p></div>
     </section>
   </div>
 
@@ -272,23 +290,93 @@
     el("residu-body").innerHTML = '<p class="empty-note">Tidak ada data residu untuk NPSN ini.</p>';
   }
 
+  // Rekomendasi Tindak Lanjut — port dari renderInDepthSections presentasi (assets/county.js):
+  // per entitas bila dimensi terendah <98 dibuat prioritas dengan panduannya, diurut dari skor terendah;
+  // residu VervalPD selalu menjadi prioritas pertama.
+  var ENTITIES = [
+    ["sekolah", "Sekolah", "Periksa profil kelembagaan, SK pendirian/operasional, sanitasi, dan koordinat lintang-bujur pada menu Sekolah Dapodik."],
+    ["tanah", "Tanah", "Lengkapi sertifikat tanah, nomor sertifikat, luas lahan, NJOP, dan kepemilikan pada menu Sarpras > Tanah."],
+    ["bangunan", "Bangunan", "Pastikan data luas tapak, kondisi bangunan, tahun bangun, dan IMB/PBG terisi valid di menu Sarpras > Bangunan."],
+    ["ruang", "Ruang", "Perbarui kondisi kerusakan ruang (atap, dinding, lantai, kusen) serta ukuran ruang kelas/penunjang di Sarpras > Ruang."],
+    ["ptk", "PTK", "Lakukan pemadanan NIK/NUPTK di VervalPTK serta mutakhirkan riwayat pendidikan, kepangkatan, dan tugas tambahan guru/tendik."],
+    ["pd", "Peserta Didik", "Tuntaskan residu NISN, NIK, nama ibu kandung, dan tanggal lahir di VervalPD serta lengkapi data periodik tinggi/berat badan & jarak tempuh."],
+    ["rombel", "Rombongan Belajar", "Pastikan seluruh peserta didik masuk rombel aktif, wali kelas terisi, dan pembelajaran/jadwal mengajar sinkron dengan kurikulum."]
+  ];
+  function fmtPct(v) {
+    if (v === null || v === undefined || isNaN(Number(v))) return "-";
+    return Number(v).toLocaleString("id-ID", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "%";
+  }
+  var remedies = [];
+  if (det) {
+    ENTITIES.forEach(function (ent) {
+      var key = ent[0], label = ent[1], guide = ent[2];
+      var k = det.kelengkapan ? det.kelengkapan[key] : null;
+      var v = det.validitas ? det.validitas[key] : null;
+      var m = det.mutakhir ? det.mutakhir[key] : null;
+      var t = det.total ? det.total[key] : null;
+      var dims = [k, v, m].filter(function (x) { return typeof x === "number"; });
+      var low = dims.length ? Math.min.apply(null, dims) : t;
+      if (typeof low === "number" && low < 98) {
+        var w = [];
+        if (typeof k === "number" && k < 98) w.push("Kelengkapan " + fmtPct(k));
+        if (typeof v === "number" && v < 98) w.push("Validitas " + fmtPct(v));
+        if (typeof m === "number" && m < 98) w.push("Kemutakhiran " + fmtPct(m));
+        remedies.push({ score: low, title: "Prioritas Entitas " + label + " (" + (w.join(" | ") || "Skor " + fmtPct(t)) + ")", desc: guide });
+      }
+    });
+    remedies.sort(function (a, b) { return a.score - b.score; });
+  } else if (sch) {
+    if ((sch.complete !== null && sch.complete !== undefined ? sch.complete : 100) < 98) remedies.push({ score: sch.complete, title: "Tingkatkan Kelengkapan Data (" + fmtPct(sch.complete) + ")", desc: "Isi seluruh atribut wajib pada entitas Sekolah, Sarpras, PTK, Peserta Didik, dan Rombel." });
+    if ((sch.valid !== null && sch.valid !== undefined ? sch.valid : 100) < 98) remedies.push({ score: sch.valid, title: "Perbaiki Validitas Data (" + fmtPct(sch.valid) + ")", desc: "Padankan NIK/NISN di VervalPD & VervalPTK serta cek anomali isian Dapodik." });
+    if ((sch.current !== null && sch.current !== undefined ? sch.current : 100) < 98) remedies.push({ score: sch.current, title: "Mutakhirkan Data Semester (" + fmtPct(sch.current) + ")", desc: "Perbarui data periodik peserta didik & kondisi sarpras semester berjalan." });
+  }
+  var residuRowsAll = (M.residu && Array.isArray(M.residu.records))
+    ? M.residu.records.filter(function (r) { return String(r.n || r.npsn || "").trim().toUpperCase() === target; })
+    : [];
+  if (residuRowsAll.length) {
+    remedies.unshift({ score: 0, title: "Tuntaskan Residu VervalPD (" + residuRowsAll.length + " catatan)", desc: "Buka vervalpd.data.kemdikdasmen.go.id untuk memadankan identitas peserta didik residu." });
+  }
+  el("rekomendasi-body").innerHTML = remedies.length
+    ? '<div class="remedies">' + remedies.map(function (r) { return '<div class="remedy"><strong>' + r.title + "</strong><p>" + r.desc + "</p></div>"; }).join("") + "</div>"
+    : '<div class="insight">Seluruh dimensi IKD sekolah ini sudah optimal (&gt;= 98%).</div>';
+
   el("error-box").className = "card error";
   var wrap = el("profile-wrap");
   wrap.style.display = "flex";
 })();
 </script>
 <script>
+// Port dari applyTheme presentasi (assets/county.js): ikon bulan/matahari yang sama,
+// tooltip data-tooltip, aria-pressed, dan notifikasi toast "Tema gelap/terang aktif".
 (function () {
   var tt = document.getElementById("theme-toggle");
   if (!tt) return;
-  function sync() { tt.textContent = document.documentElement.dataset.theme === "dark" ? "Tema terang" : "Tema gelap"; }
+  var notice = document.createElement("div");
+  notice.className = "theme-notice";
+  notice.setAttribute("role", "status");
+  document.body.appendChild(notice);
+  var timer;
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    var dark = theme === "dark", label = dark ? "Aktifkan tema terang" : "Aktifkan tema gelap";
+    tt.innerHTML = dark
+      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="#ffbf36"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" stroke="#ffbf36" stroke-width="2" stroke-linecap="round"/></svg>'
+      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z" fill="#6554d9"/><path d="M18 3v4m-2-2h4" stroke="#e89a13" stroke-width="1.7" stroke-linecap="round"/></svg>';
+    tt.setAttribute("aria-label", label);
+    tt.title = label;
+    tt.dataset.tooltip = label;
+    tt.setAttribute("aria-pressed", String(dark));
+    try { localStorage.setItem("wonogiri-theme", theme); } catch (e) {}
+  }
+  applyTheme(document.documentElement.dataset.theme || "light");
   tt.addEventListener("click", function () {
-    var dark = document.documentElement.dataset.theme !== "dark";
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
-    try { localStorage.setItem("wonogiri-theme", dark ? "dark" : "light"); } catch (e) {}
-    sync();
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(next);
+    notice.textContent = next === "dark" ? "Tema gelap aktif" : "Tema terang aktif";
+    notice.classList.add("visible");
+    clearTimeout(timer);
+    timer = setTimeout(function () { notice.classList.remove("visible"); }, 1800);
   });
-  sync();
 })();
 </script>
 </body>
