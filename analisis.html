@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>IKD/DQM Wonogiri — Analisis Komponen Sekolah</title>
+<style>
+  :root{
+    --paper:#f4f8fc;--ink:#10303f;--sub:#587382;--line:#d0dee4;--teal:#008f93;--blue:#097ab5;
+    --rose:#c2473b;--gold:#b7731f;--mint:#d9f6ef;--sky:#dceefb;--peach:#ffe9d9;--lilac:#ece5fb;
+    --radius:12px;--shadow:0 6px 20px #13374c14;
+    font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);min-height:100vh}
+  header.top{background:#06a99f;color:#fff;padding:14px 3vw;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  header.top h1{font-size:1.05rem;margin:0;letter-spacing:-.01em}
+  header.top .meta{font-size:.78rem;opacity:.92}
+  header.top a{color:#fff;text-decoration:none;background:#ffffff22;border:1px solid #ffffff55;padding:7px 12px;border-radius:8px;font-size:.82rem;font-weight:700}
+  header.top a:hover{background:#ffffff33}
+  main{max-width:1240px;margin:0 auto;padding:20px 3vw 60px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:16px}
+  .controls{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+  .field{display:flex;flex-direction:column;gap:5px;min-width:190px}
+  .field span{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
+  select,input[type=search]{font:inherit;padding:10px 12px;border:1px solid #b9cfd8;border-radius:9px;background:#f7fbfd;color:var(--ink);min-width:190px}
+  select:focus,input:focus{outline:2px solid var(--teal);outline-offset:1px}
+  .chiprow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:100px;background:var(--mint);border:1px solid #9fd8cc;font-size:.78rem;font-weight:700;color:#056d68}
+  .chip.blue{background:var(--sky);border-color:#a9cbe8;color:#0a5c86}
+  .chip.rose{background:#fdeae7;border-color:#e7b4ad;color:#a13a30}
+  .chip.gold{background:#fff3df;border-color:#ead0a0;color:#8d5f18}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .tab{border:1px solid #bfd4dc;background:#fff;color:#25566b;border-radius:100px;padding:6px 13px;font-size:.78rem;font-weight:700;cursor:pointer}
+  .tab.active{background:var(--teal);border-color:var(--teal);color:#fff}
+  .tablewrap{overflow:auto;max-height:64vh;border:1px solid var(--line);border-radius:10px;background:#fff}
+  table{border-collapse:collapse;width:100%;font-size:.85rem;white-space:nowrap}
+  th,td{padding:9px 12px;border-bottom:1px solid #e8eff2;text-align:left}
+  th{position:sticky;top:0;background:#e6f4f4;color:#155064;z-index:1;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em}
+  tbody tr:hover td{background:#f1faf9}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .score{display:inline-flex;align-items:center;gap:8px;min-width:150px}
+  .score b{width:52px;text-align:right;font-variant-numeric:tabular-nums}
+  .bar{flex:1;height:8px;border-radius:99px;background:#e3ecef;overflow:hidden;min-width:70px}
+  .bar i{display:block;height:100%;border-radius:99px}
+  .low{background:linear-gradient(90deg,#d8685d,#f0a08f)}
+  .mid{background:linear-gradient(90deg,#e0a63f,#f4cf8a)}
+  .high{background:linear-gradient(90deg,#0aa596,#62d9c4)}
+  .na{color:#8aa0ac;font-style:italic}
+  .rank{color:var(--sub);width:34px}
+  .npsn{font-variant-numeric:tabular-nums;color:#25566b}
+  .link{color:var(--blue);font-weight:700;text-decoration:none}
+  .link:hover{text-decoration:underline}
+  .empty{padding:30px;text-align:center;color:var(--sub)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.74rem;color:var(--sub);margin-top:10px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+  footer.note{color:var(--sub);font-size:.75rem;line-height:1.6}
+  @media(max-width:640px){ .field{min-width:100%} select,input[type=search]{width:100%} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Analisis Komponen IKD · Kabupaten Wonogiri</h1>
+    <div class="meta" id="snapshot">Snapshot IKD per sekolah</div>
+  </div>
+  <a href="index.html">← Kembali ke Presentasi</a>
+</header>
+
+<main>
+  <div class="panel">
+    <div class="controls">
+      <label class="field"><span>Komponen</span>
+        <select id="komponen">
+          <option value="mx">Kemutakhiran</option>
+          <option value="vx">Validitas</option>
+          <option value="kx">Kelengkapan</option>
+        </select>
+      </label>
+      <label class="field"><span>Objek data</span>
+        <select id="objek">
+          <option value="1">Peserta didik</option>
+          <option value="0">Sekolah</option>
+          <option value="2">Pendidik &amp; tendik</option>
+          <option value="3">Rombongan belajar</option>
+          <option value="4">Tanah</option>
+          <option value="5">Bangunan</option>
+          <option value="6">Ruang</option>
+        </select>
+      </label>
+      <label class="field"><span>Jenjang</span>
+        <select id="jenjang"><option value="all">Semua jenjang</option></select>
+      </label>
+      <label class="field" style="flex:1"><span>Cari NPSN / nama sekolah</span>
+        <input type="search" id="cari" placeholder="Contoh: 20311768 atau Temon" autocomplete="off"/>
+      </label>
+      <label class="field" style="min-width:auto"><span>Urutan</span>
+        <select id="urutan">
+          <option value="asc">Terendah dulu</option>
+          <option value="desc">Tertinggi dulu</option>
+        </select>
+      </label>
+    </div>
+    <div class="chiprow" id="chips"></div>
+    <div class="tabs" id="tabs"></div>
+  </div>
+
+  <div class="panel" style="padding:0;overflow:hidden">
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th>#</th><th>Skor</th><th>NPSN</th><th>Nama sekolah</th><th>Jenjang</th><th>Kecamatan</th><th>Sumber</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span><i style="background:#d8685d"></i>Skor rendah (&lt; 60)</span>
+    <span><i style="background:#e0a63f"></i>Sedang (60–85)</span>
+    <span><i style="background:#0aa596"></i>Baik (&gt; 85)</span>
+    <span>Skor kosong (“—”) berarti belum tersedia, bukan 0.</span>
+  </div>
+
+  <footer class="note" style="margin-top:14px">
+    Sumber: rincian IKD per sekolah dari dashboard IKD Dapodik (snapshot bertanggal, bukan data real-time).
+    Nama, jenjang, dan kecamatan dari daftar referensi sekolah. Klik tautan pada kolom Sumber untuk membuka profil sekolah.
+  </footer>
+</main>
+
+<script src="data/ikd-analysis.js"></script>
+<script>
+(function () {
+  "use strict";
+  var D = window.IKD_ANALYSIS;
+  if (!D) { document.getElementById("rows").innerHTML = '<tr><td colspan="7" class="empty">Data analisis belum dimuat.</td></tr>'; return; }
+
+  var NAMA_OBJEK = { 0: "Sekolah", 1: "Peserta didik", 2: "Pendidik & tendik", 3: "Rombongan belajar", 4: "Tanah", 5: "Bangunan", 6: "Ruang" };
+  var el = function (id) { return document.getElementById(id); };
+
+  // Snapshot tanggal
+  if (D.syncedAt) {
+    var tgl = new Date(D.syncedAt).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+    el("snapshot").textContent = "Snapshot IKD per sekolah · " + tgl + " · " + D.sekolah.length.toLocaleString("id-ID") + " sekolah";
+  }
+
+  // Isi filter jenjang dari data
+  var jenjangSet = {};
+  D.sekolah.forEach(function (s) { if (s.jenjang) jenjangSet[s.jenjang] = true; });
+  Object.keys(jenjangSet).sort().forEach(function (j) {
+    var o = document.createElement("option"); o.value = j; o.textContent = j; el("jenjang").appendChild(o);
+  });
+
+  function fmt(n) { return n.toLocaleString("id-ID"); }
+  function kelas(v) { return v < 60 ? "low" : v <= 85 ? "mid" : "high"; }
+
+  var lastRows = [];
+
+  function render() {
+    var komp = el("komponen").value;
+    var idx = Number(el("objek").value);
+    var jenjang = el("jenjang").value;
+    var q = el("cari").value.trim().toLowerCase();
+    var asc = el("urutan").value === "asc";
+
+    var rows = D.sekolah.filter(function (s) {
+      if (jenjang !== "all" && s.jenjang !== jenjang) return false;
+      if (q && !(s.n.indexOf(q) >= 0 || String(s.nama).toLowerCase().indexOf(q) >= 0)) return false;
+      return true;
+    });
+
+    var withValue = rows.map(function (s) { return { s: s, v: (s[komp] || [])[idx] }; })
+      .filter(function (r) { return r.v !== null && r.v !== undefined; });
+    var missing = rows.length - withValue.length;
+    var avg = withValue.length ? withValue.reduce(function (a, r) { return a + r.v; }, 0) / withValue.length : null;
+
+    withValue.sort(function (a, b) { return asc ? a.v - b.v : b.v - a.v; });
+    lastRows = withValue;
+
+    // Ringkasan
+    var chips = [];
+    chips.push('<span class="chip blue">' + NAMA_OBJEK[idx] + ' · ' + el("komponen").selectedOptions[0].textContent + '</span>');
+    chips.push('<span class="chip">' + fmt(withValue.length) + ' sekolah bernilai</span>');
+    if (avg !== null) chips.push('<span class="chip gold">Rata-rata ' + avg.toFixed(2) + '</span>');
+    if (missing) chips.push('<span class="chip rose">' + fmt(missing) + ' belum tersedia</span>');
+    if (withValue.length) {
+      chips.push('<span class="chip rose">Terendah ' + withValue[asc ? 0 : withValue.length - 1].v.toFixed(2) + '</span>');
+      chips.push('<span class="chip">Tertinggi ' + withValue[asc ? withValue.length - 1 : 0].v.toFixed(2) + '</span>');
+    }
+    el("chips").innerHTML = chips.join("");
+
+    // Tabel
+    var html = withValue.map(function (r, i) {
+      var v = r.v;
+      return '<tr>' +
+        '<td class="rank">' + (i + 1) + '</td>' +
+        '<td><span class="score"><b>' + v.toFixed(2) + '</b><span class="bar"><i class="' + kelas(v) + '" style="width:' + Math.max(1, Math.min(100, v)) + '%"></i></span></span></td>' +
+        '<td class="npsn">' + r.s.n + '</td>' +
+        '<td>' + (r.s.nama || "—") + '</td>' +
+        '<td>' + (r.s.jenjang || "—") + '</td>' +
+        '<td>' + (r.s.kec || "—") + '</td>' +
+        '<td><a class="link" href="school-profile.html?npsn=' + r.s.n + '" target="_blank" rel="noopener">Profil ↗</a></td>' +
+        '</tr>';
+    }).join("");
+    el("rows").innerHTML = html || '<tr><td colspan="7" class="empty">Tidak ada sekolah yang cocok dengan filter.</td></tr>';
+
+    // Tab cepat: 5 sekolah terendah
+    el("tabs").innerHTML = withValue.slice(0, 5).map(function (r) {
+      return '<button class="tab" data-npsn="' + r.s.n + '">' + (r.s.nama || r.s.n) + ' · ' + r.v.toFixed(1) + '</button>';
+    }).join("");
+  }
+
+  ["komponen", "objek", "jenjang", "urutan"].forEach(function (id) { el(id).onchange = render; });
+  el("cari").oninput = render;
+  el("tabs").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-npsn]");
+    if (b) window.open("school-profile.html?npsn=" + b.dataset.npsn, "_blank", "noopener");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
