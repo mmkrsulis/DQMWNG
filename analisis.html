@@ -1,74 +1,102 @@
 <!DOCTYPE html>
 <html lang="id" data-theme="light">
 <head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("wonogiri-theme")==="dark"?"dark":"light";}catch{}</script>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>IKD/DQM Wonogiri — Analisis Komponen Sekolah</title>
 <style>
-  :root{
-    --paper:#f4f8fc;--ink:#10303f;--sub:#587382;--line:#d0dee4;--teal:#008f93;--blue:#097ab5;
-    --rose:#c2473b;--gold:#b7731f;--mint:#d9f6ef;--sky:#dceefb;--peach:#ffe9d9;--lilac:#ece5fb;
-    --radius:12px;--shadow:0 6px 20px #13374c14;
-    font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
-  }
+  /* Bahasa desain mengikuti presentasi (index.html): token dari flat.css/dapo-design.css,
+     komponen .topbar/.btn/.card/.badge/.pill/.tablewrap dengan gaya dasar versi token. */
+  :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);min-height:100vh}
-  header.top{background:#06a99f;color:#fff;padding:14px 3vw;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  header.top h1{font-size:1.05rem;margin:0;letter-spacing:-.01em}
-  header.top .meta{font-size:.78rem;opacity:.92}
-  header.top a{color:#fff;text-decoration:none;background:#ffffff22;border:1px solid #ffffff55;padding:7px 12px;border-radius:8px;font-size:.82rem;font-weight:700}
-  header.top a:hover{background:#ffffff33}
-  main{max-width:1240px;margin:0 auto;padding:20px 3vw 60px}
-  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:16px}
+  html,body{margin:0}
+  body{background:var(--page);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  button{cursor:pointer;font:inherit}
+  button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .topbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 3.5vw;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:40;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:13px;min-width:0}
+  .logo{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#206dcb,#7945d3);font-size:19px;font-weight:900;color:#ffffff;flex:none}
+  .brandtext{display:flex;flex-direction:column;gap:1px;white-space:nowrap}
+  .brandtext strong{font-size:.93rem}
+  .brandtext small{font-size:.69rem;color:var(--sub)}
+  .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .btn{border:1px solid var(--line-strong);background:var(--paper);color:var(--ink);border-radius:11px;padding:11px 15px;font-weight:700;font-size:.85rem;display:inline-flex;align-items:center;gap:7px;justify-content:center}
+  .btn.primary{background:linear-gradient(135deg,#206dcb,#7945d3);border-color:transparent;color:#ffffff}
+  .btn.ghost{background:transparent}
+  .btn:hover{filter:brightness(1.05)}
+  .wrap{max-width:1420px;margin:0 auto;padding:26px 3.5vw 60px;display:flex;flex-direction:column;gap:16px}
+  .eyebrow{color:var(--teal);text-transform:uppercase;font-size:.78rem;letter-spacing:.19em;font-weight:800;margin:0}
+  .slide-title{font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.06;letter-spacing:-.045em;margin:6px 0;font-weight:850}
+  .slide-sub{color:var(--sub);font-size:clamp(.88rem,1.1vw,1.02rem);max-width:950px;line-height:1.55;margin:0}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;min-width:0}
+  .card h3{margin:0 0 11px;font-size:1.1rem}
+  .note{font-size:.78rem;color:var(--sub);line-height:1.55}
+  .badge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:100px;background:var(--mint);border:1px solid var(--line-strong);color:var(--teal);font-weight:800;font-size:.73rem}
+  .badge.warn{background:var(--peach);color:var(--gold-ink);border-color:var(--gold)}
+  .badge.bad{background:color-mix(in srgb,var(--rose) 12%,var(--paper));border-color:var(--rose);color:var(--rose)}
+  .badge.good{background:var(--mint);border-color:var(--teal);color:var(--teal)}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:100px;font-size:.78rem;font-weight:700;color:var(--ink);background:var(--sky);border:1px solid var(--line-strong)}
+  button.pill{cursor:pointer;font:inherit}
+  button.pill:hover{border-color:var(--teal);color:var(--teal)}
   .controls{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
   .field{display:flex;flex-direction:column;gap:5px;min-width:190px}
-  .field span{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
-  select,input[type=search]{font:inherit;padding:10px 12px;border:1px solid #b9cfd8;border-radius:9px;background:#f7fbfd;color:var(--ink);min-width:190px}
-  select:focus,input:focus{outline:2px solid var(--teal);outline-offset:1px}
+  .field>span{font-size:.67rem;color:var(--sub);letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+  select,input[type=search]{font:inherit;padding:10px 12px;border:1px solid var(--line-strong);border-radius:9px;background:var(--paper);color:var(--ink);min-width:190px;font-weight:600}
+  select:focus,input:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px color-mix(in srgb,var(--teal) 25%,transparent)}
   .chiprow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-  .chip{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:100px;background:var(--mint);border:1px solid #9fd8cc;font-size:.78rem;font-weight:700;color:#056d68}
-  .chip.blue{background:var(--sky);border-color:#a9cbe8;color:#0a5c86}
-  .chip.rose{background:#fdeae7;border-color:#e7b4ad;color:#a13a30}
-  .chip.gold{background:#fff3df;border-color:#ead0a0;color:#8d5f18}
   .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-  .tab{border:1px solid #bfd4dc;background:#fff;color:#25566b;border-radius:100px;padding:6px 13px;font-size:.78rem;font-weight:700;cursor:pointer}
-  .tab.active{background:var(--teal);border-color:var(--teal);color:#fff}
-  .tablewrap{overflow:auto;max-height:64vh;border:1px solid var(--line);border-radius:10px;background:#fff}
-  table{border-collapse:collapse;width:100%;font-size:.85rem;white-space:nowrap}
-  th,td{padding:9px 12px;border-bottom:1px solid #e8eff2;text-align:left}
-  th{position:sticky;top:0;background:#e6f4f4;color:#155064;z-index:1;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em}
-  tbody tr:hover td{background:#f1faf9}
+  .tablewrap{overflow:auto;max-height:64vh;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+  table{border-collapse:collapse;width:100%;font-size:.86rem;white-space:nowrap}
+  th,td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+  th{position:sticky;top:0;background:var(--wash);color:var(--sub);z-index:1;font-size:.77rem;text-transform:uppercase;letter-spacing:.055em}
+  tbody tr:hover td{background:color-mix(in srgb,var(--wash) 65%,transparent)}
   .num{text-align:right;font-variant-numeric:tabular-nums}
   .score{display:inline-flex;align-items:center;gap:8px;min-width:150px}
   .score b{width:52px;text-align:right;font-variant-numeric:tabular-nums}
-  .bar{flex:1;height:8px;border-radius:99px;background:#e3ecef;overflow:hidden;min-width:70px}
+  .bar{flex:1;height:8px;border-radius:99px;background:var(--chart-track);overflow:hidden;min-width:70px}
   .bar i{display:block;height:100%;border-radius:99px}
-  .low{background:linear-gradient(90deg,#d8685d,#f0a08f)}
-  .mid{background:linear-gradient(90deg,#e0a63f,#f4cf8a)}
-  .high{background:linear-gradient(90deg,#0aa596,#62d9c4)}
-  .na{color:#8aa0ac;font-style:italic}
+  .low{background:linear-gradient(90deg,var(--rose),#f0a08f)}
+  .mid{background:linear-gradient(90deg,var(--gold),#f5d08a)}
+  .high{background:linear-gradient(90deg,#206dcb,#7945d3)}
+  .na{color:var(--sub);font-style:italic}
   .rank{color:var(--sub);width:34px}
-  .npsn{font-variant-numeric:tabular-nums;color:#25566b}
-  .link{color:var(--blue);font-weight:700;text-decoration:none}
+  .npsn{font-variant-numeric:tabular-nums;color:var(--sub);font-weight:600}
+  .link{color:var(--teal);font-weight:800}
   .link:hover{text-decoration:underline}
-  .empty{padding:30px;text-align:center;color:var(--sub)}
-  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.74rem;color:var(--sub);margin-top:10px}
+  .empty{padding:25px;text-align:center;color:var(--sub)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.74rem;color:var(--sub)}
   .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
-  footer.note{color:var(--sub);font-size:.75rem;line-height:1.6}
-  @media(max-width:640px){ .field{min-width:100%} select,input[type=search]{width:100%} }
+  @media(max-width:720px){
+    .brandtext small{display:none}
+    .field{min-width:100%}
+    select,input[type=search]{width:100%}
+    .topbar{padding:10px 4vw}
+  }
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"/>
+<link rel="stylesheet" href="assets/flat.css"/>
+<link rel="stylesheet" href="assets/opening-slide.css"/>
+<link rel="stylesheet" href="assets/dapo-design.css"/>
 </head>
 <body>
-<header class="top">
-  <div>
-    <h1>Analisis Komponen IKD · Kabupaten Wonogiri</h1>
-    <div class="meta" id="snapshot">Snapshot IKD per sekolah</div>
+<header class="topbar" id="main-header">
+  <div class="brand"><div class="logo">D</div><div class="brandtext"><strong>IKD / DQM WONOGIRI</strong><small>Materi pembinaan · bukan layanan resmi Dapodik</small></div></div>
+  <div class="tools">
+    <a class="btn ghost" href="index.html">← Kembali ke Presentasi</a>
+    <button class="btn" id="theme-toggle" type="button" aria-label="Ubah tema">Tema gelap</button>
   </div>
-  <a href="index.html">← Kembali ke Presentasi</a>
 </header>
 
-<main>
-  <div class="panel">
+<main class="wrap">
+  <div>
+    <p class="eyebrow">Analisis komponen IKD per sekolah</p>
+    <h1 class="slide-title">Sekolah mana yang paling tertinggal?</h1>
+    <p class="slide-sub" id="snapshot">Snapshot IKD per sekolah</p>
+  </div>
+
+  <section class="card">
     <div class="controls">
       <label class="field"><span>Komponen</span>
         <select id="komponen">
@@ -103,10 +131,10 @@
     </div>
     <div class="chiprow" id="chips"></div>
     <div class="tabs" id="tabs"></div>
-  </div>
+  </section>
 
-  <div class="panel" style="padding:0;overflow:hidden">
-    <div class="tablewrap">
+  <section class="card" style="padding:0;overflow:hidden">
+    <div class="tablewrap" style="border:0;border-radius:0;max-height:64vh">
       <table>
         <thead><tr>
           <th>#</th><th>Skor</th><th>NPSN</th><th>Nama sekolah</th><th>Jenjang</th><th>Kecamatan</th><th>Sumber</th>
@@ -114,19 +142,19 @@
         <tbody id="rows"></tbody>
       </table>
     </div>
-  </div>
+  </section>
 
   <div class="legend">
-    <span><i style="background:#d8685d"></i>Skor rendah (&lt; 60)</span>
-    <span><i style="background:#e0a63f"></i>Sedang (60–85)</span>
-    <span><i style="background:#0aa596"></i>Baik (&gt; 85)</span>
+    <span><i style="background:#ef4343"></i>Skor rendah (&lt; 60)</span>
+    <span><i style="background:#f59f0a"></i>Sedang (60–85)</span>
+    <span><i style="background:linear-gradient(90deg,#206dcb,#7945d3)"></i>Baik (&gt; 85)</span>
     <span>Skor kosong (“—”) berarti belum tersedia, bukan 0.</span>
   </div>
 
-  <footer class="note" style="margin-top:14px">
+  <p class="note" style="margin:0">
     Sumber: rincian IKD per sekolah dari dashboard IKD Dapodik (snapshot bertanggal, bukan data real-time).
     Nama, jenjang, dan kecamatan dari daftar referensi sekolah. Klik tautan pada kolom Sumber untuk membuka profil sekolah.
-  </footer>
+  </p>
 </main>
 
 <script src="data/ikd-analysis.js"></script>
@@ -178,15 +206,15 @@
     withValue.sort(function (a, b) { return asc ? a.v - b.v : b.v - a.v; });
     lastRows = withValue;
 
-    // Ringkasan
+    // Ringkasan — memakai kelas badge/pill presentasi
     var chips = [];
-    chips.push('<span class="chip blue">' + NAMA_OBJEK[idx] + ' · ' + el("komponen").selectedOptions[0].textContent + '</span>');
-    chips.push('<span class="chip">' + fmt(withValue.length) + ' sekolah bernilai</span>');
-    if (avg !== null) chips.push('<span class="chip gold">Rata-rata ' + avg.toFixed(2) + '</span>');
-    if (missing) chips.push('<span class="chip rose">' + fmt(missing) + ' belum tersedia</span>');
+    chips.push('<span class="pill">' + NAMA_OBJEK[idx] + ' · ' + el("komponen").selectedOptions[0].textContent + '</span>');
+    chips.push('<span class="badge">' + fmt(withValue.length) + ' sekolah bernilai</span>');
+    if (avg !== null) chips.push('<span class="badge warn">Rata-rata ' + avg.toFixed(2) + '</span>');
+    if (missing) chips.push('<span class="badge bad">' + fmt(missing) + ' belum tersedia</span>');
     if (withValue.length) {
-      chips.push('<span class="chip rose">Terendah ' + withValue[asc ? 0 : withValue.length - 1].v.toFixed(2) + '</span>');
-      chips.push('<span class="chip">Tertinggi ' + withValue[asc ? withValue.length - 1 : 0].v.toFixed(2) + '</span>');
+      chips.push('<span class="badge bad">Terendah ' + withValue[asc ? 0 : withValue.length - 1].v.toFixed(2) + '</span>');
+      chips.push('<span class="badge good">Tertinggi ' + withValue[asc ? withValue.length - 1 : 0].v.toFixed(2) + '</span>');
     }
     el("chips").innerHTML = chips.join("");
 
@@ -205,9 +233,9 @@
     }).join("");
     el("rows").innerHTML = html || '<tr><td colspan="7" class="empty">Tidak ada sekolah yang cocok dengan filter.</td></tr>';
 
-    // Tab cepat: 5 sekolah terendah
+    // Tab cepat: 5 sekolah terendah (kelas pill presentasi)
     el("tabs").innerHTML = withValue.slice(0, 5).map(function (r) {
-      return '<button class="tab" data-npsn="' + r.s.n + '">' + (r.s.nama || r.s.n) + ' · ' + r.v.toFixed(1) + '</button>';
+      return '<button type="button" class="pill" data-npsn="' + r.s.n + '">' + (r.s.nama || r.s.n) + ' · ' + r.v.toFixed(1) + '</button>';
     }).join("");
   }
 
@@ -219,6 +247,20 @@
   });
 
   render();
+})();
+</script>
+<script>
+(function () {
+  var tt = document.getElementById("theme-toggle");
+  if (!tt) return;
+  function sync() { tt.textContent = document.documentElement.dataset.theme === "dark" ? "Tema terang" : "Tema gelap"; }
+  tt.addEventListener("click", function () {
+    var dark = document.documentElement.dataset.theme !== "dark";
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    try { localStorage.setItem("wonogiri-theme", dark ? "dark" : "light"); } catch (e) {}
+    sync();
+  });
+  sync();
 })();
 </script>
 </body>

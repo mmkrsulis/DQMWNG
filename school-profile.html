@@ -1,95 +1,111 @@
 <!DOCTYPE html>
 <html lang="id" data-theme="light">
 <head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("wonogiri-theme")==="dark"?"dark":"light";}catch{}</script>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>IKD/DQM Wonogiri — Profil Sekolah</title>
 <style>
-  :root{
-    --paper:#f4f8fc;--ink:#10303f;--sub:#587382;--line:#d0dee4;--teal:#008f93;--blue:#097ab5;
-    --radius:12px;--shadow:0 6px 20px #13374c14;
-    font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
-  }
+  /* Bahasa desain mengikuti presentasi (index.html): token dari flat.css/dapo-design.css,
+     komponen .topbar/.btn/.card/.badge/.pill/.tablewrap/.metric-tile dengan gaya dasar versi token. */
+  :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);min-height:100vh}
-  header.top{background:#06a99f;color:#fff;padding:14px 3vw;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  header.top h1{font-size:1.05rem;margin:0;letter-spacing:-.01em}
-  header.top nav{display:flex;gap:8px;flex-wrap:wrap}
-  header.top a{color:#fff;text-decoration:none;background:#ffffff22;border:1px solid #ffffff55;padding:7px 12px;border-radius:8px;font-size:.82rem;font-weight:700}
-  header.top a:hover{background:#ffffff33}
-  main{max-width:1240px;margin:0 auto;padding:20px 3vw 60px}
-  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin-bottom:16px}
-  .hero{background:#0d2438;color:#eaf4f9}
-  .hero .eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#7fd1c8;margin:0 0 6px}
-  .hero h2{font-size:clamp(1.4rem,3vw,2.2rem);margin:0 0 10px;letter-spacing:-.02em}
-  .badges{display:flex;gap:7px;flex-wrap:wrap}
-  .badge,.pill{display:inline-flex;padding:5px 11px;border-radius:100px;font-size:.78rem;font-weight:700}
-  .badge{background:#134a5e;color:#bfe9ff;border:1px solid #2a6b80}
-  .pill{background:#ffffff1a;color:#e6f2f8;border:1px solid #ffffff33}
-  .badge.good{background:#0d3d33;color:#8ff0d2;border-color:#1f6b58}
-  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}
-  .tile{background:#122f45;border:1px solid #2a4a61;border-radius:12px;padding:14px}
-  .tile strong{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
-  .tile span{font-size:.74rem;color:#9db8c9;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
-  .tile .accent{color:#7fe3d4}.tile .mid{color:#f4cf8a}.tile .lowc{color:#f0a08f}
-  h3.sec{font-size:1rem;margin:0 0 4px}
-  .sub{color:var(--sub);font-size:.82rem;margin:0 0 14px}
-  .tablewrap{overflow:auto;border:1px solid var(--line);border-radius:10px}
-  table{border-collapse:collapse;width:100%;font-size:.85rem;min-width:640px}
-  th,td{padding:9px 12px;border-bottom:1px solid #e8eff2;text-align:left}
-  th{background:#e6f4f4;color:#155064;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em}
+  html,body{margin:0}
+  body{background:var(--page);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  button{cursor:pointer;font:inherit}
+  button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .topbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 3.5vw;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:40;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:13px;min-width:0}
+  .logo{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#206dcb,#7945d3);font-size:19px;font-weight:900;color:#ffffff;flex:none}
+  .brandtext{display:flex;flex-direction:column;gap:1px;white-space:nowrap}
+  .brandtext strong{font-size:.93rem}
+  .brandtext small{font-size:.69rem;color:var(--sub)}
+  .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .btn{border:1px solid var(--line-strong);background:var(--paper);color:var(--ink);border-radius:11px;padding:11px 15px;font-weight:700;font-size:.85rem;display:inline-flex;align-items:center;gap:7px;justify-content:center}
+  .btn.primary{background:linear-gradient(135deg,#206dcb,#7945d3);border-color:transparent;color:#ffffff}
+  .btn.ghost{background:transparent}
+  .btn:hover{filter:brightness(1.05)}
+  .wrap{max-width:1420px;margin:0 auto;padding:26px 3.5vw 60px;display:flex;flex-direction:column;gap:16px}
+  .eyebrow{color:var(--teal);text-transform:uppercase;font-size:.78rem;letter-spacing:.19em;font-weight:800;margin:0}
+  .slide-title{font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.06;letter-spacing:-.045em;margin:6px 0;font-weight:850}
+  .slide-sub{color:var(--sub);font-size:clamp(.88rem,1.1vw,1.02rem);max-width:950px;line-height:1.55;margin:0}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;min-width:0}
+  .card h3{margin:0 0 11px;font-size:1.1rem}
+  .note{font-size:.78rem;color:var(--sub);line-height:1.55}
+  .badge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:100px;background:var(--mint);border:1px solid var(--line-strong);color:var(--teal);font-weight:800;font-size:.73rem}
+  .badge.good{background:var(--mint);border-color:var(--teal);color:var(--teal)}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:100px;font-size:.78rem;font-weight:700;color:var(--ink);background:var(--sky);border:1px solid var(--line-strong)}
+  .badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+  .tile{background:var(--wash);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .tile strong{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .tile strong.accent{color:var(--teal)}
+  .tile span{font-size:.72rem;color:var(--sub);text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+  .tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+  table{border-collapse:collapse;width:100%;font-size:.86rem;min-width:640px}
+  th,td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+  th{background:var(--wash);color:var(--sub);font-size:.77rem;text-transform:uppercase;letter-spacing:.055em}
+  tbody tr:hover td{background:color-mix(in srgb,var(--wash) 65%,transparent)}
   td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
   .score{display:inline-flex;align-items:center;gap:8px;min-width:130px}
   .score b{width:52px;text-align:right;font-variant-numeric:tabular-nums}
-  .bar{flex:1;height:8px;border-radius:99px;background:#e3ecef;overflow:hidden;min-width:56px}
+  .bar{flex:1;height:8px;border-radius:99px;background:var(--chart-track);overflow:hidden;min-width:56px}
   .bar i{display:block;height:100%;border-radius:99px}
-  .low{background:linear-gradient(90deg,#d8685d,#f0a08f)}
-  .mid{background:linear-gradient(90deg,#e0a63f,#f4cf8a)}
-  .high{background:linear-gradient(90deg,#0aa596,#62d9c4)}
-  .na{color:#8aa0ac;font-style:italic}
+  .low{background:linear-gradient(90deg,var(--rose),#f0a08f)}
+  .mid{background:linear-gradient(90deg,var(--gold),#f5d08a)}
+  .high{background:linear-gradient(90deg,#206dcb,#7945d3)}
+  .na{color:var(--sub);font-style:italic}
   .residu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px}
-  .residu-cell{padding:10px 12px;border:1px solid #bdd3e3;border-radius:10px;background:#eef7fc}
-  .residu-cell.bad{background:#fdf0f0;border-color:#e7b4ad}
+  .residu-cell{background:var(--wash);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .residu-cell.bad{background:color-mix(in srgb,var(--rose) 10%,var(--paper));border-color:var(--rose)}
   .residu-cell .lb{font-size:.72rem;color:var(--sub);font-weight:700}
   .residu-cell .vl{font-size:1.1rem;font-weight:800;font-variant-numeric:tabular-nums}
-  .residu-cell .vl.ok{color:#1fad7e}.residu-cell .vl.bad{color:#ef4343}
-  .note{color:var(--sub);font-size:.75rem;line-height:1.6}
+  .residu-cell .vl.ok{color:var(--teal)}
+  .residu-cell .vl.bad{color:var(--rose)}
+  .empty-note{color:var(--sub)}
   .error{display:none}
   .error.show{display:block}
-  .empty-note{color:var(--sub)}
-  @media(max-width:640px){ header.top nav a{flex:1;text-align:center} }
+  @media(max-width:720px){
+    .brandtext small{display:none}
+    .topbar{padding:10px 4vw}
+  }
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"/>
+<link rel="stylesheet" href="assets/flat.css"/>
+<link rel="stylesheet" href="assets/opening-slide.css"/>
+<link rel="stylesheet" href="assets/dapo-design.css"/>
 </head>
 <body>
-<header class="top">
-  <div>
-    <h1>Profil Sekolah · IKD/DQM Wonogiri</h1>
-    <div class="meta" style="font-size:.78rem;opacity:.92" id="snapshot">Snapshot per sekolah</div>
+<header class="topbar" id="main-header">
+  <div class="brand"><div class="logo">D</div><div class="brandtext"><strong>IKD / DQM WONOGIRI</strong><small>Materi pembinaan · bukan layanan resmi Dapodik</small></div></div>
+  <div class="tools">
+    <a class="btn primary" href="analisis.html">← Halaman Analisis</a>
+    <a class="btn ghost" href="index.html">Presentasi</a>
+    <button class="btn" id="theme-toggle" type="button" aria-label="Ubah tema">Tema gelap</button>
   </div>
-  <nav>
-    <a href="analisis.html">← Halaman Analisis</a>
-    <a href="index.html">Kembali ke Presentasi</a>
-  </nav>
 </header>
 
-<main>
-  <div class="panel error" id="error-box">
-    <h3 class="sec" id="error-title">NPSN tidak ditemukan</h3>
-    <p class="sub" id="error-text"></p>
-    <p class="sub">Buka <a href="analisis.html">Halaman Analisis</a> lalu klik tombol Profil pada sekolah yang diinginkan.</p>
-  </div>
+<main class="wrap">
+  <section class="card error" id="error-box">
+    <p class="eyebrow" style="color:var(--rose)">Profil Sekolah</p>
+    <h1 class="slide-title" style="font-size:clamp(1.5rem,2.6vw,2.2rem)" id="error-title">NPSN tidak ditemukan</h1>
+    <p class="slide-sub" id="error-text"></p>
+    <p class="slide-sub" style="margin-top:8px">Buka <a href="analisis.html" style="color:var(--teal);font-weight:800">Halaman Analisis</a> lalu klik tombol Profil pada sekolah yang diinginkan.</p>
+  </section>
 
-  <div id="profile-wrap" style="display:none">
-    <section class="panel hero">
+  <div id="profile-wrap" style="display:none;flex-direction:column;gap:16px">
+    <section class="card">
       <p class="eyebrow">Profil Sekolah</p>
-      <h2 id="profile-name">—</h2>
+      <h1 class="slide-title" id="profile-name">—</h1>
+      <p class="slide-sub" id="snapshot">Snapshot per sekolah</p>
       <div class="badges" id="profile-meta"></div>
       <div class="tiles" id="profile-tiles"></div>
     </section>
 
-    <section class="panel">
-      <h3 class="sec">Rincian IKD per objek</h3>
-      <p class="sub" id="ikd-sub">Skor 0–100 per komponen (kelengkapan, validitas, kemutakhiran) dan total.</p>
+    <section class="card">
+      <h3>Rincian IKD per objek</h3>
+      <p class="slide-sub" id="ikd-sub" style="margin-bottom:14px">Skor 0–100 per komponen (kelengkapan, validitas, kemutakhiran) dan total.</p>
       <div class="tablewrap">
         <table>
           <thead><tr>
@@ -101,16 +117,16 @@
       <p class="note" style="margin-top:10px">“—” berarti belum tersedia untuk objek tersebut, bukan skor 0.</p>
     </section>
 
-    <section class="panel" id="residu-panel">
-      <h3 class="sec">Residu VervalPD</h3>
+    <section class="card" id="residu-panel">
+      <h3>Residu VervalPD</h3>
       <div id="residu-body"><p class="empty-note">Memuat…</p></div>
     </section>
   </div>
 
-  <footer class="note" style="margin-top:6px">
+  <p class="note" style="margin:0">
     Sumber: snapshot IKD/DQM per sekolah dari dashboard resmi (bukan data real-time).
     Klik “Halaman Analisis” untuk melihat peringkat sekolah per komponen dan objek.
-  </footer>
+  </p>
 </main>
 
 <script src="data/monitoring.js"></script>
@@ -155,7 +171,7 @@
   function showError(title, text) {
     el("error-title").textContent = title;
     el("error-text").textContent = text;
-    el("error-box").className = "panel error show";
+    el("error-box").className = "card error show";
     el("profile-wrap").style.display = "none";
   }
 
@@ -249,15 +265,30 @@
     }).join("");
     var eye = residu.snapshot ? " · rekap per " + String(residu.snapshot).split("-").reverse().join("/") : "";
     el("residu-body").innerHTML =
-      '<p class="sub" style="color:var(--ink)"><strong>' + total + " baris residu</strong> pada sekolah ini" + eye + "</p>" +
+      '<p class="slide-sub" style="color:var(--ink)"><strong>' + total + " baris residu</strong> pada sekolah ini" + eye + "</p>" +
       '<div class="residu-grid">' + cells + "</div>" +
       '<p class="note" style="margin-top:10px">Angka adalah baris residu per indikator, bukan jumlah anak unik. Perbaikan dilakukan di VervalPD pada satuan pendidikan ini.</p>';
   } else {
     el("residu-body").innerHTML = '<p class="empty-note">Tidak ada data residu untuk NPSN ini.</p>';
   }
 
-  el("error-box").className = "panel error";
-  el("profile-wrap").style.display = "block";
+  el("error-box").className = "card error";
+  var wrap = el("profile-wrap");
+  wrap.style.display = "flex";
+})();
+</script>
+<script>
+(function () {
+  var tt = document.getElementById("theme-toggle");
+  if (!tt) return;
+  function sync() { tt.textContent = document.documentElement.dataset.theme === "dark" ? "Tema terang" : "Tema gelap"; }
+  tt.addEventListener("click", function () {
+    var dark = document.documentElement.dataset.theme !== "dark";
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    try { localStorage.setItem("wonogiri-theme", dark ? "dark" : "light"); } catch (e) {}
+    sync();
+  });
+  sync();
 })();
 </script>
 </body>
