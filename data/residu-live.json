@@ -5,8 +5,8 @@
     "source_origin": "https://vervalpd.data.kemendikdasmen.go.id/index.php/Ckabupaten/rekap_data_residu",
     "source_staging": "https://docs.google.com/spreadsheets/d/1HZ2hBHOawj9thFiZBLGP5nA31UprFfS0Ez8Lyrr_lFQ/edit#gid=1660030125",
     "source_updated_at": "23/12/2026 08:36:15",
-    "fetched_at_utc": "2026-12-23T03:39:09.031Z",
-    "fetched_at_wib": "2026-12-23T10:39:09+07:00",
+    "fetched_at_utc": "2026-12-24T03:42:21.029Z",
+    "fetched_at_wib": "2026-12-24T10:42:21+07:00",
     "record_count": 295,
     "validation": {
       "duplicate_npsn_ignored": 0,
